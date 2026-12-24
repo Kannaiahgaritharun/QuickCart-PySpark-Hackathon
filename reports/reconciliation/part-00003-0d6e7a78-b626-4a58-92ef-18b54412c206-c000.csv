@@ -1,0 +1,2 @@
+dataset,source_records,accepted_records,rejected_records,accounted_records,difference,validation
+customers,12000,12000,0,12000,0,PASS

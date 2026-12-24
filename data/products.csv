@@ -1,0 +1,2501 @@
+product_id,product_name,category,brand,list_price,active_flag
+PRD00001,Realme Fast Charger,Mobiles & Accessories,Apple,63775.27,Y
+PRD00002,Decathlon Dumbbell Set,Sports & Fitness,Yonex,56440.78,Y
+PRD00003,Mamaearth Face Moisturizer,Beauty & Personal Care,Lakme,4976.04,Y
+PRD00004,Puma Women's Kurta,Fashion,Adidas,75295.6,Y
+PRD00005,Levi's Running Shoes,Fashion,Levi's,38119.74,Y
+PRD00006,Realme Redmi Smartphone,Mobiles & Accessories,Realme,83500.71,Y
+PRD00007,HP Inspiron Laptop,Laptops,Lenovo,1596.8,Y
+PRD00008,Lakme Face Moisturizer,Beauty & Personal Care,Mamaearth,62628.43,Y
+PRD00009,Himalaya Body Lotion,Beauty & Personal Care,Nivea,74800.79,Y
+PRD00010,LG Front Load Washing Machine,Home Appliances,Philips,60415.09,Y
+PRD00011,Puma Backpack,Fashion,Puma,32228.01,Y
+PRD00012,Tata Sampann Organic Honey 500g,Grocery,Fortune,50180.76,Y
+PRD00013,Lakme Face Moisturizer,Beauty & Personal Care,Nivea,64336.75,Y
+PRD00014,LG LED Television,Home Appliances,Whirlpool,21942.51,Y
+PRD00015,Realme Nord Smartphone,Mobiles & Accessories,Samsung,51592.95,Y
+PRD00016,Yonex Badminton Racket,Sports & Fitness,Nike,78310.96,Y
+PRD00017,Boldfit Fitness Band,Sports & Fitness,Decathlon,64118.6,Y
+PRD00018,Samsung Fast Charger,Mobiles & Accessories,Xiaomi,8247.22,Y
+PRD00019,Nike Running Shoes,Fashion,Adidas,32106.17,Y
+PRD00020,Apple Inspiron Laptop,Laptops,Dell,73492.36,Y
+PRD00021,Biba Cotton T-Shirt,Fashion,Adidas,43832.63,Y
+PRD00022,Rupa Wings of Fire,Books,Scholastic,51481.75,Y
+PRD00023,Decathlon Cricket Bat,Sports & Fitness,Boldfit,1016.09,Y
+PRD00024,Nivea Hair Oil,Beauty & Personal Care,Mamaearth,46487.88,Y
+PRD00025,HP VivoBook Laptop,Laptops,ASUS,35528.5,Y
+PRD00026,Fortune Whole Wheat Atta 5kg,Grocery,Amul,41088.89,Y
+PRD00027,Nivea Hair Oil,Beauty & Personal Care,Mamaearth,23830.11,Y
+PRD00028,Apple Bluetooth Earbuds,Mobiles & Accessories,Realme,50201.39,Y
+PRD00029,Philips Front Load Washing Machine,Home Appliances,Philips,90919.22,Y
+PRD00030,Samsung LED Television,Home Appliances,Whirlpool,6061.52,Y
+PRD00031,Puma Fitness Band,Sports & Fitness,Decathlon,30244.83,Y
+PRD00032,Tata Sampann Almonds 500g,Grocery,Aashirvaad,60616.41,Y
+PRD00033,Dove Sunflower Oil 1L,Grocery,Aashirvaad,46585.01,Y
+PRD00034,LG Front Load Washing Machine,Home Appliances,Philips,78848.82,Y
+PRD00035,Nike Football,Sports & Fitness,Nike,60790.52,Y
+PRD00036,Lenovo Wireless Mouse,Laptops,Dell,30528.33,Y
+PRD00037,HP Wireless Mouse,Laptops,Apple,19937.15,Y
+PRD00038,Penguin The Psychology of Money,Books,Penguin,91067.14,Y
+PRD00039,Philips Air Fryer,Home Appliances,LG,72234.74,Y
+PRD00040,Decathlon Badminton Racket,Sports & Fitness,Yonex,612.57,Y
+PRD00041,Maybelline Face Moisturizer,Beauty & Personal Care,Nivea,45984.37,Y
+PRD00042,Decathlon Yoga Mat,Sports & Fitness,Boldfit,36345.3,Y
+PRD00043,Rupa Atomic Habits,Books,Penguin,3104.78,Y
+PRD00044,Lakme Hair Oil,Beauty & Personal Care,Lakme,58555.62,Y
+PRD00045,Apple Protective Phone Case,Mobiles & Accessories,Xiaomi,57505.85,Y
+PRD00046,Tata Sampann Organic Honey 500g,Grocery,Tata Sampann,48221.84,Y
+PRD00047,Realme Bluetooth Earbuds,Mobiles & Accessories,Samsung,7990.16,Y
+PRD00048,Nivea Shampoo 650ml,Beauty & Personal Care,Maybelline,43363.36,Y
+PRD00049,Maybelline Hair Oil,Beauty & Personal Care,Himalaya,10050.07,Y
+PRD00050,Lakme Face Wash,Beauty & Personal Care,Himalaya,61414.22,Y
+PRD00051,Biba Casual Shirt,Fashion,Adidas,3182.2,Y
+PRD00052,Maybelline Shampoo 650ml,Beauty & Personal Care,Maybelline,3589.18,Y
+PRD00053,Levi's Backpack,Fashion,Nike,84852.46,Y
+PRD00054,Oxford The Psychology of Money,Books,Rupa,72011.07,Y
+PRD00055,Puma Dumbbell Set,Sports & Fitness,Boldfit,71475.03,Y
+PRD00056,Samsung LED Television,Home Appliances,Whirlpool,53921.61,Y
+PRD00057,Rupa Atomic Habits,Books,Rupa,41423.65,Y
+PRD00058,Puma Backpack,Fashion,Levi's,53079.53,Y
+PRD00059,Boldfit Cricket Bat,Sports & Fitness,Puma,69193.73,Y
+PRD00060,Penguin The Psychology of Money,Books,Oxford,65209.93,Y
+PRD00061,Adidas Cotton T-Shirt,Fashion,Biba,52448.73,N
+PRD00062,Dove Sunflower Oil 1L,Grocery,Amul,15170.63,Y
+PRD00063,Penguin  ikigai,Books,Rupa,66064.38,Y
+PRD00064,Nivea Body Lotion,Beauty & Personal Care,Lakme,32510.87,Y
+PRD00065,Apple Nord Smartphone,Mobiles & Accessories,Xiaomi,32644.19,Y
+PRD00066,Whirlpool Air Fryer,Home Appliances,Philips,54897.39,Y
+PRD00067,Boldfit Badminton Racket,Sports & Fitness,Nike,72613.74,Y
+PRD00068,Philips Mixer Grinder,Home Appliances,Philips,86745.36,Y
+PRD00069,Rupa Atomic Habits,Books,Oxford,84548.09,Y
+PRD00070,HP IdeaPad Laptop,Laptops,HP,9728.07,Y
+PRD00071,Prestige Refrigerator,Home Appliances,LG,71964.16,Y
+PRD00072,HarperCollins The Psychology of Money,Books,Rupa,91234.01,Y
+PRD00073,Apple Nord Smartphone,Mobiles & Accessories,Realme,77405.05,Y
+PRD00074,Maybelline Sunscreen SPF 50,Beauty & Personal Care,Mamaearth,46086.39,Y
+PRD00075,LG Steam Iron,Home Appliances,Philips,85751.24,Y
+PRD00076,HarperCollins Atomic Habits,Books,Penguin,51614.5,Y
+PRD00077,Tata Sampann Toor Dal 1kg,Grocery,Dove,76229.97,Y
+PRD00078,Oxford  ikigai,Books,Oxford,89369.55,Y
+PRD00079,Aashirvaad Sunflower Oil 1L,Grocery,Aashirvaad,37787.04,Y
+PRD00080,Decathlon Yoga Mat,Sports & Fitness,Nike,45954.53,Y
+PRD00081,Scholastic The Psychology of Money,Books,HarperCollins,27872.25,Y
+PRD00082,Puma Running Shoes,Fashion,Biba,29995.76,Y
+PRD00083,Nike Casual Shirt,Fashion,Levi's,93173.8,Y
+PRD00084,Rupa The Alchemist,Books,Oxford,43311.45,Y
+PRD00085,Amul Basmati Rice 5kg,Grocery,Aashirvaad,46337.98,Y
+PRD00086,Samsung Air Fryer,Home Appliances,Prestige,36780.79,Y
+PRD00087,Puma Badminton Racket,Sports & Fitness,Boldfit,11538.4,N
+PRD00088,Samsung Refrigerator,Home Appliances,Prestige,85666.21,N
+PRD00089,OnePlus Galaxy Smartphone,Mobiles & Accessories,Apple,48110.1,Y
+PRD00090,Mamaearth Face Wash,Beauty & Personal Care,Maybelline,77657.97,Y
+PRD00091,Yonex Dumbbell Set,Sports & Fitness,Boldfit,28112.36,Y
+PRD00092,Samsung Fast Charger,Mobiles & Accessories,OnePlus,41521.08,N
+PRD00093,Lenovo Pavilion Laptop,Laptops,ASUS,68746.02,Y
+PRD00094,Maybelline Shampoo 650ml,Beauty & Personal Care,Himalaya,17852.05,Y
+PRD00095,Dell MacBook Air,Laptops,Dell,37649.68,Y
+PRD00096,Mamaearth Sunscreen SPF 50,Beauty & Personal Care,Maybelline,24954.79,Y
+PRD00097,OnePlus iPhone,Mobiles & Accessories,Realme,48832.28,Y
+PRD00098,Penguin Wings of Fire,Books,Oxford,15331.17,Y
+PRD00099,Fortune Whole Wheat Atta 5kg,Grocery,Fortune,5477.95,Y
+PRD00100,Penguin Python Programming,Books,Rupa,76852.84,Y
+PRD00101,Apple VivoBook Laptop,Laptops,ASUS,43991.78,Y
+PRD00102,Nike Running Shoes,Fashion,Biba,64182.24,Y
+PRD00103,Nike Running Shoes,Fashion,Biba,67554.96,Y
+PRD00104,Mamaearth Shampoo 650ml,Beauty & Personal Care,Nivea,87331.65,Y
+PRD00105,LG Steam Iron,Home Appliances,LG,78730.16,Y
+PRD00106,Penguin  ikigai,Books,Penguin,68710.11,Y
+PRD00107,LG LED Television,Home Appliances,Prestige,59811.26,Y
+PRD00108,Biba Women's Kurta,Fashion,Nike,88881.45,Y
+PRD00109,HP IdeaPad Laptop,Laptops,Apple,42805.01,Y
+PRD00110,Aashirvaad Almonds 500g,Grocery,Dove,61491.53,Y
+PRD00111,OnePlus Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,44679.43,Y
+PRD00112,Samsung iPhone,Mobiles & Accessories,Realme,28429.62,Y
+PRD00113,Aashirvaad Whole Wheat Atta 5kg,Grocery,Amul,19722.23,Y
+PRD00114,Apple IdeaPad Laptop,Laptops,Lenovo,90392.55,Y
+PRD00115,Prestige Refrigerator,Home Appliances,LG,89440.6,Y
+PRD00116,Xiaomi Protective Phone Case,Mobiles & Accessories,Apple,91040.75,Y
+PRD00117,Biba Backpack,Fashion,Biba,60677.82,Y
+PRD00118,Levi's Backpack,Fashion,Levi's,2646.83,Y
+PRD00119,Mamaearth Face Wash,Beauty & Personal Care,Himalaya,50847.49,Y
+PRD00120,Nivea Hair Oil,Beauty & Personal Care,Maybelline,18842.78,N
+PRD00121,Puma Casual Shirt,Fashion,Biba,31820.42,Y
+PRD00122,Maybelline Face Moisturizer,Beauty & Personal Care,Mamaearth,2190.79,Y
+PRD00123,Dell VivoBook Laptop,Laptops,HP,46791.32,Y
+PRD00124,OnePlus iPhone,Mobiles & Accessories,Xiaomi,15687.75,Y
+PRD00125,Yonex Football,Sports & Fitness,Yonex,18329.47,Y
+PRD00126,Samsung Air Fryer,Home Appliances,Prestige,77932.46,Y
+PRD00127,Apple IdeaPad Laptop,Laptops,ASUS,68323.5,Y
+PRD00128,Yonex Dumbbell Set,Sports & Fitness,Yonex,81812.88,Y
+PRD00129,Adidas Women's Kurta,Fashion,Nike,6505.91,Y
+PRD00130,Tata Sampann Whole Wheat Atta 5kg,Grocery,Amul,27195.54,Y
+PRD00131,ASUS MacBook Air,Laptops,Lenovo,29230.34,Y
+PRD00132,Levi's Running Shoes,Fashion,Nike,58049.83,Y
+PRD00133,Lenovo Pavilion Laptop,Laptops,Lenovo,1271.34,Y
+PRD00134,Maybelline Body Lotion,Beauty & Personal Care,Lakme,45428.27,Y
+PRD00135,Aashirvaad Toor Dal 1kg,Grocery,Tata Sampann,89403.72,Y
+PRD00136,Xiaomi Galaxy Smartphone,Mobiles & Accessories,Apple,36559.56,Y
+PRD00137,Biba Casual Shirt,Fashion,Biba,26656.15,Y
+PRD00138,Prestige LED Television,Home Appliances,Samsung,4888.63,Y
+PRD00139,Philips Front Load Washing Machine,Home Appliances,Philips,22185.28,Y
+PRD00140,Scholastic The Alchemist,Books,Penguin,54045.21,Y
+PRD00141,Realme iPhone,Mobiles & Accessories,Samsung,86862.58,Y
+PRD00142,Lakme Face Moisturizer,Beauty & Personal Care,Nivea,56822.24,Y
+PRD00143,Amul Basmati Rice 5kg,Grocery,Amul,91709.54,Y
+PRD00144,Apple Bluetooth Earbuds,Mobiles & Accessories,OnePlus,57496.12,Y
+PRD00145,Samsung LED Television,Home Appliances,Whirlpool,22331.96,Y
+PRD00146,Maybelline Hair Oil,Beauty & Personal Care,Mamaearth,8099.62,Y
+PRD00147,OnePlus Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,55238.78,Y
+PRD00148,Lenovo VivoBook Laptop,Laptops,Lenovo,59167.88,Y
+PRD00149,Rupa Wings of Fire,Books,Rupa,17346.15,Y
+PRD00150,ASUS Wireless Mouse,Laptops,Apple,8957.19,Y
+PRD00151,Samsung Redmi Smartphone,Mobiles & Accessories,OnePlus,27725.99,Y
+PRD00152,Adidas Cotton T-Shirt,Fashion,Nike,27805.18,Y
+PRD00153,Himalaya Sunscreen SPF 50,Beauty & Personal Care,Maybelline,54971.26,Y
+PRD00154,Samsung Steam Iron,Home Appliances,Philips,17255.84,Y
+PRD00155,Xiaomi iPhone,Mobiles & Accessories,OnePlus,89623.36,Y
+PRD00156,Prestige Steam Iron,Home Appliances,Prestige,27200.8,N
+PRD00157,Maybelline Hair Oil,Beauty & Personal Care,Lakme,1878.77,Y
+PRD00158,HarperCollins Atomic Habits,Books,HarperCollins,89712.58,Y
+PRD00159,HP Inspiron Laptop,Laptops,Lenovo,59708.21,Y
+PRD00160,Biba Casual Shirt,Fashion,Adidas,31932.07,Y
+PRD00161,Lenovo Wireless Mouse,Laptops,Lenovo,69784.3,Y
+PRD00162,Maybelline Sunscreen SPF 50,Beauty & Personal Care,Himalaya,35711.66,Y
+PRD00163,Philips Front Load Washing Machine,Home Appliances,LG,86499.41,Y
+PRD00164,HarperCollins Wings of Fire,Books,HarperCollins,19809.49,Y
+PRD00165,Xiaomi Fast Charger,Mobiles & Accessories,Realme,81771.59,Y
+PRD00166,Nivea Face Wash,Beauty & Personal Care,Maybelline,40455.09,Y
+PRD00167,Prestige Front Load Washing Machine,Home Appliances,Philips,36274.54,Y
+PRD00168,Biba Denim Jeans,Fashion,Biba,71026.34,Y
+PRD00169,Samsung Nord Smartphone,Mobiles & Accessories,OnePlus,54993.69,Y
+PRD00170,Samsung Protective Phone Case,Mobiles & Accessories,Apple,70663.06,Y
+PRD00171,Lenovo MacBook Air,Laptops,Lenovo,51265.94,Y
+PRD00172,Adidas Denim Jeans,Fashion,Nike,67532.68,N
+PRD00173,Penguin The Psychology of Money,Books,Oxford,66855.46,Y
+PRD00174,Puma Cricket Bat,Sports & Fitness,Nike,68375.95,Y
+PRD00175,Apple Nord Smartphone,Mobiles & Accessories,OnePlus,82682.38,Y
+PRD00176,Amul Almonds 500g,Grocery,Fortune,32507.44,Y
+PRD00177,Boldfit Dumbbell Set,Sports & Fitness,Boldfit,64253.35,Y
+PRD00178,Prestige Mixer Grinder,Home Appliances,Whirlpool,10426.18,N
+PRD00179,Realme Redmi Smartphone,Mobiles & Accessories,Xiaomi,15828.78,Y
+PRD00180,Scholastic  ikigai,Books,Rupa,74014.01,Y
+PRD00181,Apple VivoBook Laptop,Laptops,Dell,50320.06,Y
+PRD00182,Decathlon Fitness Band,Sports & Fitness,Nike,94280.46,Y
+PRD00183,Whirlpool Refrigerator,Home Appliances,Whirlpool,27047.24,Y
+PRD00184,Samsung Galaxy Smartphone,Mobiles & Accessories,Realme,50934.35,Y
+PRD00185,Nike Running Shoes,Fashion,Puma,27980.38,Y
+PRD00186,Puma Casual Shirt,Fashion,Adidas,22149.56,Y
+PRD00187,Yonex Football,Sports & Fitness,Decathlon,58997.5,Y
+PRD00188,Aashirvaad Basmati Rice 5kg,Grocery,Aashirvaad,26785.62,Y
+PRD00189,Scholastic  ikigai,Books,Oxford,15919.67,N
+PRD00190,Lenovo VivoBook Laptop,Laptops,Apple,20727.19,Y
+PRD00191,Penguin The Psychology of Money,Books,Penguin,82791.46,Y
+PRD00192,Nike Dumbbell Set,Sports & Fitness,Boldfit,65346.35,Y
+PRD00193,Apple Fast Charger,Mobiles & Accessories,Realme,86076.04,Y
+PRD00194,Dell MacBook Air,Laptops,Lenovo,67961.35,Y
+PRD00195,Decathlon Dumbbell Set,Sports & Fitness,Nike,64961.81,Y
+PRD00196,Puma Cricket Bat,Sports & Fitness,Nike,20628.76,Y
+PRD00197,Lenovo MacBook Air,Laptops,ASUS,45809.59,Y
+PRD00198,Whirlpool LED Television,Home Appliances,Whirlpool,44322.8,Y
+PRD00199,Nivea Face Moisturizer,Beauty & Personal Care,Lakme,24497.48,Y
+PRD00200,Prestige LED Television,Home Appliances,Prestige,2182.19,Y
+PRD00201,LG Steam Iron,Home Appliances,Philips,12091.59,Y
+PRD00202,Decathlon Badminton Racket,Sports & Fitness,Decathlon,83714.06,Y
+PRD00203,HarperCollins Atomic Habits,Books,Penguin,52955.59,Y
+PRD00204,Lenovo Wireless Mouse,Laptops,HP,49384.45,Y
+PRD00205,Nivea Sunscreen SPF 50,Beauty & Personal Care,Lakme,11093.05,Y
+PRD00206,Whirlpool Mixer Grinder,Home Appliances,Whirlpool,83936.3,Y
+PRD00207,Lakme Hair Oil,Beauty & Personal Care,Mamaearth,73751.11,Y
+PRD00208,Nivea Sunscreen SPF 50,Beauty & Personal Care,Himalaya,13760.51,Y
+PRD00209,Xiaomi Nord Smartphone,Mobiles & Accessories,Realme,9596.51,Y
+PRD00210,Himalaya Body Lotion,Beauty & Personal Care,Mamaearth,1852.27,Y
+PRD00211,Adidas Casual Shirt,Fashion,Adidas,33765.92,Y
+PRD00212,Fortune Basmati Rice 5kg,Grocery,Fortune,58617.05,Y
+PRD00213,Levi's Running Shoes,Fashion,Adidas,32432.71,Y
+PRD00214,Xiaomi Redmi Smartphone,Mobiles & Accessories,Xiaomi,60844.19,Y
+PRD00215,Nivea Body Lotion,Beauty & Personal Care,Lakme,91073.17,Y
+PRD00216,Rupa Python Programming,Books,Oxford,34278.85,Y
+PRD00217,ASUS VivoBook Laptop,Laptops,Apple,29511.97,Y
+PRD00218,Samsung Front Load Washing Machine,Home Appliances,Samsung,71601.95,Y
+PRD00219,LG Mixer Grinder,Home Appliances,Philips,72910.64,Y
+PRD00220,Apple Inspiron Laptop,Laptops,Dell,9520.27,Y
+PRD00221,Apple Wireless Mouse,Laptops,ASUS,83807.94,Y
+PRD00222,Rupa Atomic Habits,Books,Scholastic,84498.16,Y
+PRD00223,Fortune Sunflower Oil 1L,Grocery,Fortune,48303.88,Y
+PRD00224,Yonex Badminton Racket,Sports & Fitness,Yonex,29517.04,N
+PRD00225,Decathlon Badminton Racket,Sports & Fitness,Boldfit,91262.78,Y
+PRD00226,Penguin The Alchemist,Books,Oxford,1110.22,Y
+PRD00227,HarperCollins The Psychology of Money,Books,Rupa,78347.26,Y
+PRD00228,Lakme Sunscreen SPF 50,Beauty & Personal Care,Lakme,71150.86,Y
+PRD00229,Amul Toor Dal 1kg,Grocery,Fortune,94005.45,Y
+PRD00230,Aashirvaad Whole Wheat Atta 5kg,Grocery,Tata Sampann,26296.59,N
+PRD00231,Maybelline Body Lotion,Beauty & Personal Care,Maybelline,35493.26,Y
+PRD00232,Xiaomi Bluetooth Earbuds,Mobiles & Accessories,Samsung,44498.15,Y
+PRD00233,Amul Organic Honey 500g,Grocery,Aashirvaad,91854.36,Y
+PRD00234,Amul Sunflower Oil 1L,Grocery,Aashirvaad,91855.31,Y
+PRD00235,Nike Football,Sports & Fitness,Puma,76924.76,Y
+PRD00236,Levi's Casual Shirt,Fashion,Adidas,91060.38,Y
+PRD00237,HP Inspiron Laptop,Laptops,Dell,69110.62,Y
+PRD00238,Puma Cricket Bat,Sports & Fitness,Decathlon,75565.9,Y
+PRD00239,Dell Inspiron Laptop,Laptops,Dell,64034.12,Y
+PRD00240,Lenovo Inspiron Laptop,Laptops,ASUS,59230.34,Y
+PRD00241,Yonex Fitness Band,Sports & Fitness,Puma,88383.39,Y
+PRD00242,ASUS Pavilion Laptop,Laptops,Dell,70275.43,Y
+PRD00243,Decathlon Dumbbell Set,Sports & Fitness,Boldfit,18655.55,Y
+PRD00244,Apple Inspiron Laptop,Laptops,Lenovo,49539.94,Y
+PRD00245,Xiaomi Fast Charger,Mobiles & Accessories,OnePlus,45195.25,Y
+PRD00246,Nike Badminton Racket,Sports & Fitness,Yonex,37561.31,Y
+PRD00247,Decathlon Yoga Mat,Sports & Fitness,Nike,82312.74,Y
+PRD00248,Decathlon Badminton Racket,Sports & Fitness,Boldfit,47825.9,Y
+PRD00249,Lakme Shampoo 650ml,Beauty & Personal Care,Nivea,87304.89,Y
+PRD00250,Nivea Sunscreen SPF 50,Beauty & Personal Care,Mamaearth,61182.76,Y
+PRD00251,Adidas Backpack,Fashion,Nike,19245.56,Y
+PRD00252,Samsung Mixer Grinder,Home Appliances,Whirlpool,23261.29,Y
+PRD00253,Yonex Fitness Band,Sports & Fitness,Puma,53346.76,Y
+PRD00254,Whirlpool Front Load Washing Machine,Home Appliances,LG,37298.68,Y
+PRD00255,Adidas Casual Shirt,Fashion,Levi's,6647.21,Y
+PRD00256,Dove Toor Dal 1kg,Grocery,Aashirvaad,10158.2,N
+PRD00257,Tata Sampann Sunflower Oil 1L,Grocery,Tata Sampann,57813.78,Y
+PRD00258,Nike Dumbbell Set,Sports & Fitness,Puma,31104.95,Y
+PRD00259,Apple Fast Charger,Mobiles & Accessories,OnePlus,47387.37,Y
+PRD00260,Tata Sampann Organic Honey 500g,Grocery,Dove,28663.05,Y
+PRD00261,Nivea Sunscreen SPF 50,Beauty & Personal Care,Himalaya,29275.61,Y
+PRD00262,Lenovo Inspiron Laptop,Laptops,Apple,77093.42,Y
+PRD00263,HarperCollins The Psychology of Money,Books,Scholastic,60091.29,Y
+PRD00264,Apple iPhone,Mobiles & Accessories,OnePlus,31908.18,Y
+PRD00265,Whirlpool LED Television,Home Appliances,Samsung,5910.02,Y
+PRD00266,Maybelline Face Moisturizer,Beauty & Personal Care,Himalaya,74177.62,Y
+PRD00267,Boldfit Badminton Racket,Sports & Fitness,Nike,39501.31,Y
+PRD00268,Tata Sampann Toor Dal 1kg,Grocery,Tata Sampann,28972.36,Y
+PRD00269,Samsung Steam Iron,Home Appliances,Philips,88135.43,Y
+PRD00270,Puma Yoga Mat,Sports & Fitness,Decathlon,56239.82,Y
+PRD00271,Aashirvaad Organic Honey 500g,Grocery,Fortune,20861.93,Y
+PRD00272,Lakme Face Moisturizer,Beauty & Personal Care,Mamaearth,60603.68,Y
+PRD00273,Prestige Steam Iron,Home Appliances,LG,2181.28,Y
+PRD00274,Lenovo Pavilion Laptop,Laptops,Apple,87301.95,Y
+PRD00275,Philips Refrigerator,Home Appliances,Prestige,93206.05,Y
+PRD00276,Prestige Air Fryer,Home Appliances,Philips,16626.39,Y
+PRD00277,Prestige Refrigerator,Home Appliances,Prestige,77405.95,Y
+PRD00278,Oxford  ikigai,Books,HarperCollins,8190.84,Y
+PRD00279,LG LED Television,Home Appliances,Samsung,48191.01,Y
+PRD00280,Prestige Refrigerator,Home Appliances,Prestige,60883.62,Y
+PRD00281,ASUS Pavilion Laptop,Laptops,Lenovo,53238.06,Y
+PRD00282,Fortune Organic Honey 500g,Grocery,Amul,68231.19,Y
+PRD00283,Scholastic The Psychology of Money,Books,HarperCollins,81407.26,Y
+PRD00284,Levi's Running Shoes,Fashion,Levi's,67404.52,Y
+PRD00285,Amul Whole Wheat Atta 5kg,Grocery,Amul,43576.17,N
+PRD00286,Biba Running Shoes,Fashion,Biba,36685.92,Y
+PRD00287,Realme Redmi Smartphone,Mobiles & Accessories,Apple,90250.72,Y
+PRD00288,Puma Denim Jeans,Fashion,Nike,79777.25,N
+PRD00289,Biba Cotton T-Shirt,Fashion,Nike,84750.72,Y
+PRD00290,ASUS Inspiron Laptop,Laptops,Lenovo,29345.57,Y
+PRD00291,Scholastic Wings of Fire,Books,Oxford,43187.68,Y
+PRD00292,Samsung Protective Phone Case,Mobiles & Accessories,Realme,3074.16,Y
+PRD00293,Biba Backpack,Fashion,Biba,4375.8,Y
+PRD00294,HP Inspiron Laptop,Laptops,ASUS,51181.41,Y
+PRD00295,Scholastic Wings of Fire,Books,Scholastic,48364.82,Y
+PRD00296,Dove Toor Dal 1kg,Grocery,Dove,89164.75,Y
+PRD00297,Yonex Fitness Band,Sports & Fitness,Puma,38637.39,Y
+PRD00298,Dell Inspiron Laptop,Laptops,HP,73988.77,Y
+PRD00299,Aashirvaad Sunflower Oil 1L,Grocery,Fortune,71375.92,Y
+PRD00300,LG Refrigerator,Home Appliances,Prestige,49563.9,Y
+PRD00301,Maybelline Body Lotion,Beauty & Personal Care,Maybelline,27739.59,Y
+PRD00302,Fortune Sunflower Oil 1L,Grocery,Aashirvaad,56501.46,Y
+PRD00303,Maybelline Shampoo 650ml,Beauty & Personal Care,Mamaearth,7365.03,Y
+PRD00304,Adidas Running Shoes,Fashion,Biba,61086.77,Y
+PRD00305,Biba Backpack,Fashion,Biba,91143.08,Y
+PRD00306,Dove Basmati Rice 5kg,Grocery,Dove,76965.97,Y
+PRD00307,Rupa The Psychology of Money,Books,Oxford,11408.31,Y
+PRD00308,Philips Refrigerator,Home Appliances,Prestige,16578.14,Y
+PRD00309,Maybelline Sunscreen SPF 50,Beauty & Personal Care,Lakme,57252.8,Y
+PRD00310,Xiaomi Galaxy Smartphone,Mobiles & Accessories,Samsung,73009.98,Y
+PRD00311,Nike Football,Sports & Fitness,Yonex,73099.17,Y
+PRD00312,Whirlpool Steam Iron,Home Appliances,Philips,54990.01,Y
+PRD00313,Puma Football,Sports & Fitness,Nike,87830.63,Y
+PRD00314,Lakme Sunscreen SPF 50,Beauty & Personal Care,Himalaya,1964.5,Y
+PRD00315,OnePlus iPhone,Mobiles & Accessories,Xiaomi,23879.81,Y
+PRD00316,Lakme Hair Oil,Beauty & Personal Care,Himalaya,47482.39,Y
+PRD00317,HP Wireless Mouse,Laptops,Lenovo,75338.48,Y
+PRD00318,HarperCollins Python Programming,Books,Rupa,30891.01,Y
+PRD00319,Puma Football,Sports & Fitness,Nike,13112.36,Y
+PRD00320,ASUS MacBook Air,Laptops,ASUS,33701.1,Y
+PRD00321,Lakme Sunscreen SPF 50,Beauty & Personal Care,Lakme,72553.44,Y
+PRD00322,Himalaya Body Lotion,Beauty & Personal Care,Maybelline,76030.08,Y
+PRD00323,Apple Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,11314.51,Y
+PRD00324,Apple Nord Smartphone,Mobiles & Accessories,Xiaomi,56632.82,Y
+PRD00325,Aashirvaad Basmati Rice 5kg,Grocery,Dove,13410.0,Y
+PRD00326,Xiaomi iPhone,Mobiles & Accessories,OnePlus,34215.32,Y
+PRD00327,Xiaomi Bluetooth Earbuds,Mobiles & Accessories,Realme,10249.84,Y
+PRD00328,Mamaearth Sunscreen SPF 50,Beauty & Personal Care,Mamaearth,69887.09,Y
+PRD00329,Philips Mixer Grinder,Home Appliances,LG,39774.75,Y
+PRD00330,Mamaearth Face Moisturizer,Beauty & Personal Care,Maybelline,80830.87,Y
+PRD00331,HP Pavilion Laptop,Laptops,Lenovo,40797.73,Y
+PRD00332,Puma Football,Sports & Fitness,Boldfit,48140.45,Y
+PRD00333,Adidas Backpack,Fashion,Biba,74388.71,Y
+PRD00334,Philips LED Television,Home Appliances,Whirlpool,24192.95,Y
+PRD00335,OnePlus Nord Smartphone,Mobiles & Accessories,Samsung,44257.27,Y
+PRD00336,Lakme Face Moisturizer,Beauty & Personal Care,Nivea,59137.73,Y
+PRD00337,Xiaomi Fast Charger,Mobiles & Accessories,Apple,46786.94,Y
+PRD00338,Tata Sampann Toor Dal 1kg,Grocery,Tata Sampann,92039.73,Y
+PRD00339,Samsung Redmi Smartphone,Mobiles & Accessories,Xiaomi,42475.08,Y
+PRD00340,Lakme Face Moisturizer,Beauty & Personal Care,Lakme,78984.43,N
+PRD00341,Samsung Refrigerator,Home Appliances,Samsung,92502.94,Y
+PRD00342,Yonex Football,Sports & Fitness,Decathlon,20153.25,Y
+PRD00343,Scholastic Python Programming,Books,Penguin,63385.78,Y
+PRD00344,Puma Badminton Racket,Sports & Fitness,Decathlon,52043.21,Y
+PRD00345,Decathlon Dumbbell Set,Sports & Fitness,Yonex,89534.22,N
+PRD00346,Nivea Face Wash,Beauty & Personal Care,Nivea,63326.33,Y
+PRD00347,Lakme Face Wash,Beauty & Personal Care,Maybelline,75010.05,Y
+PRD00348,Fortune Almonds 500g,Grocery,Dove,27208.19,Y
+PRD00349,Penguin  ikigai,Books,Penguin,77027.38,N
+PRD00350,Xiaomi Bluetooth Earbuds,Mobiles & Accessories,Samsung,24160.03,Y
+PRD00351,Lenovo Wireless Mouse,Laptops,HP,67578.35,Y
+PRD00352,Yonex Football,Sports & Fitness,Nike,67536.21,Y
+PRD00353,Amul Basmati Rice 5kg,Grocery,Fortune,19818.15,Y
+PRD00354,Lenovo MacBook Air,Laptops,Apple,16360.62,N
+PRD00355,Xiaomi Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,69765.14,Y
+PRD00356,Oxford The Alchemist,Books,Penguin,55544.92,Y
+PRD00357,Philips LED Television,Home Appliances,Prestige,69374.9,Y
+PRD00358,OnePlus iPhone,Mobiles & Accessories,Xiaomi,19351.85,Y
+PRD00359,Puma Football,Sports & Fitness,Decathlon,18390.77,Y
+PRD00360,Nike Denim Jeans,Fashion,Biba,92529.8,Y
+PRD00361,Samsung Air Fryer,Home Appliances,Prestige,67889.34,N
+PRD00362,Apple VivoBook Laptop,Laptops,HP,49886.92,N
+PRD00363,Mamaearth Body Lotion,Beauty & Personal Care,Maybelline,4809.9,Y
+PRD00364,HarperCollins  ikigai,Books,Scholastic,56844.62,Y
+PRD00365,Amul Toor Dal 1kg,Grocery,Amul,74089.12,Y
+PRD00366,Fortune Sunflower Oil 1L,Grocery,Amul,72721.63,Y
+PRD00367,Philips Air Fryer,Home Appliances,Samsung,78396.38,Y
+PRD00368,Himalaya Shampoo 650ml,Beauty & Personal Care,Himalaya,44697.28,Y
+PRD00369,Samsung iPhone,Mobiles & Accessories,OnePlus,50302.74,Y
+PRD00370,Fortune Organic Honey 500g,Grocery,Tata Sampann,10755.19,Y
+PRD00371,Apple Bluetooth Earbuds,Mobiles & Accessories,Samsung,7496.39,Y
+PRD00372,ASUS Inspiron Laptop,Laptops,Apple,1821.98,Y
+PRD00373,ASUS Wireless Mouse,Laptops,Apple,8079.91,Y
+PRD00374,Nike Casual Shirt,Fashion,Puma,27702.98,Y
+PRD00375,Mamaearth Shampoo 650ml,Beauty & Personal Care,Lakme,1643.58,Y
+PRD00376,Puma Denim Jeans,Fashion,Levi's,92622.38,Y
+PRD00377,Tata Sampann Sunflower Oil 1L,Grocery,Dove,16003.11,Y
+PRD00378,OnePlus Nord Smartphone,Mobiles & Accessories,Xiaomi,87266.7,Y
+PRD00379,Puma Cricket Bat,Sports & Fitness,Decathlon,82669.13,Y
+PRD00380,Apple Wireless Mouse,Laptops,Lenovo,61319.19,Y
+PRD00381,Realme Bluetooth Earbuds,Mobiles & Accessories,Apple,51223.23,Y
+PRD00382,Boldfit Cricket Bat,Sports & Fitness,Yonex,19955.07,Y
+PRD00383,Xiaomi Redmi Smartphone,Mobiles & Accessories,Samsung,50848.91,Y
+PRD00384,Levi's Backpack,Fashion,Adidas,47366.26,Y
+PRD00385,HP Inspiron Laptop,Laptops,Dell,73862.86,Y
+PRD00386,Dell Inspiron Laptop,Laptops,HP,10937.83,Y
+PRD00387,Decathlon Fitness Band,Sports & Fitness,Nike,20501.76,Y
+PRD00388,Samsung iPhone,Mobiles & Accessories,OnePlus,84282.14,Y
+PRD00389,Oxford Wings of Fire,Books,HarperCollins,42787.66,Y
+PRD00390,Scholastic Wings of Fire,Books,Rupa,54815.93,Y
+PRD00391,Decathlon Cricket Bat,Sports & Fitness,Nike,18453.24,Y
+PRD00392,Penguin  ikigai,Books,Rupa,73869.45,Y
+PRD00393,Mamaearth Hair Oil,Beauty & Personal Care,Himalaya,80928.74,Y
+PRD00394,Nike Cotton T-Shirt,Fashion,Puma,68255.72,Y
+PRD00395,Adidas Running Shoes,Fashion,Adidas,24767.32,Y
+PRD00396,Tata Sampann Sunflower Oil 1L,Grocery,Dove,11513.95,N
+PRD00397,Scholastic Python Programming,Books,HarperCollins,79810.43,Y
+PRD00398,Penguin The Psychology of Money,Books,Oxford,43483.69,Y
+PRD00399,Puma Fitness Band,Sports & Fitness,Boldfit,36170.44,Y
+PRD00400,Penguin Atomic Habits,Books,HarperCollins,86929.71,Y
+PRD00401,Whirlpool Refrigerator,Home Appliances,Philips,27000.26,Y
+PRD00402,Oxford Wings of Fire,Books,Scholastic,35219.65,Y
+PRD00403,HP VivoBook Laptop,Laptops,Lenovo,42023.06,Y
+PRD00404,Dove Basmati Rice 5kg,Grocery,Amul,38583.32,Y
+PRD00405,Dove Toor Dal 1kg,Grocery,Dove,20147.35,Y
+PRD00406,Lakme Face Moisturizer,Beauty & Personal Care,Mamaearth,42472.46,Y
+PRD00407,Nike Badminton Racket,Sports & Fitness,Decathlon,23448.11,Y
+PRD00408,Samsung Mixer Grinder,Home Appliances,Samsung,55857.95,N
+PRD00409,Samsung Fast Charger,Mobiles & Accessories,Samsung,29684.76,Y
+PRD00410,Maybelline Body Lotion,Beauty & Personal Care,Himalaya,54355.04,Y
+PRD00411,Lakme Body Lotion,Beauty & Personal Care,Mamaearth,83506.36,Y
+PRD00412,Boldfit Yoga Mat,Sports & Fitness,Yonex,54994.83,Y
+PRD00413,Scholastic Wings of Fire,Books,Penguin,44050.02,Y
+PRD00414,HarperCollins The Psychology of Money,Books,HarperCollins,82598.22,Y
+PRD00415,Puma Running Shoes,Fashion,Biba,93764.75,Y
+PRD00416,Maybelline Hair Oil,Beauty & Personal Care,Mamaearth,76778.89,Y
+PRD00417,Nivea Body Lotion,Beauty & Personal Care,Himalaya,43435.99,Y
+PRD00418,Adidas Cotton T-Shirt,Fashion,Biba,56950.12,Y
+PRD00419,Penguin Python Programming,Books,HarperCollins,13287.15,Y
+PRD00420,Dell IdeaPad Laptop,Laptops,Apple,3604.91,Y
+PRD00421,Oxford Atomic Habits,Books,Penguin,85433.96,Y
+PRD00422,Samsung Air Fryer,Home Appliances,LG,83380.94,N
+PRD00423,Samsung LED Television,Home Appliances,LG,45458.64,Y
+PRD00424,Himalaya Body Lotion,Beauty & Personal Care,Lakme,94922.98,Y
+PRD00425,Biba Women's Kurta,Fashion,Levi's,27698.47,Y
+PRD00426,Mamaearth Face Moisturizer,Beauty & Personal Care,Maybelline,2961.03,Y
+PRD00427,Rupa Wings of Fire,Books,Oxford,68943.22,Y
+PRD00428,Philips Steam Iron,Home Appliances,Prestige,34238.32,Y
+PRD00429,Samsung Bluetooth Earbuds,Mobiles & Accessories,Samsung,68825.4,Y
+PRD00430,Lakme Body Lotion,Beauty & Personal Care,Mamaearth,84632.37,Y
+PRD00431,Whirlpool LED Television,Home Appliances,Prestige,65138.56,Y
+PRD00432,Levi's Backpack,Fashion,Biba,61259.92,Y
+PRD00433,Realme Protective Phone Case,Mobiles & Accessories,Realme,43637.37,Y
+PRD00434,Decathlon Cricket Bat,Sports & Fitness,Nike,15252.52,Y
+PRD00435,Apple Wireless Mouse,Laptops,Apple,20067.5,Y
+PRD00436,Adidas Cotton T-Shirt,Fashion,Puma,67975.91,Y
+PRD00437,Levi's Casual Shirt,Fashion,Biba,86965.31,Y
+PRD00438,Mamaearth Face Wash,Beauty & Personal Care,Maybelline,2072.92,Y
+PRD00439,Scholastic  ikigai,Books,Penguin,90268.12,Y
+PRD00440,ASUS Wireless Mouse,Laptops,Lenovo,65071.07,Y
+PRD00441,Apple Galaxy Smartphone,Mobiles & Accessories,Realme,72130.83,Y
+PRD00442,Fortune Whole Wheat Atta 5kg,Grocery,Amul,88730.23,Y
+PRD00443,Nike Cotton T-Shirt,Fashion,Puma,16408.43,Y
+PRD00444,ASUS Inspiron Laptop,Laptops,Apple,25834.05,Y
+PRD00445,HarperCollins Wings of Fire,Books,HarperCollins,51645.91,Y
+PRD00446,Aashirvaad Whole Wheat Atta 5kg,Grocery,Amul,33537.13,Y
+PRD00447,Lakme Sunscreen SPF 50,Beauty & Personal Care,Nivea,51849.16,Y
+PRD00448,Biba Running Shoes,Fashion,Biba,83507.65,Y
+PRD00449,Apple Inspiron Laptop,Laptops,Dell,76918.43,Y
+PRD00450,Boldfit Dumbbell Set,Sports & Fitness,Puma,26591.07,Y
+PRD00451,Whirlpool Air Fryer,Home Appliances,LG,49112.51,Y
+PRD00452,Mamaearth Body Lotion,Beauty & Personal Care,Mamaearth,25091.55,Y
+PRD00453,Puma Women's Kurta,Fashion,Nike,9333.91,Y
+PRD00454,Samsung Protective Phone Case,Mobiles & Accessories,Apple,92432.99,Y
+PRD00455,Dell Inspiron Laptop,Laptops,HP,93920.02,Y
+PRD00456,Adidas Cotton T-Shirt,Fashion,Puma,67180.1,Y
+PRD00457,Penguin Python Programming,Books,Scholastic,48738.01,Y
+PRD00458,Apple VivoBook Laptop,Laptops,HP,15898.5,Y
+PRD00459,Rupa The Alchemist,Books,Rupa,94265.24,Y
+PRD00460,Philips Mixer Grinder,Home Appliances,Prestige,17810.35,Y
+PRD00461,Amul Almonds 500g,Grocery,Dove,50158.72,N
+PRD00462,Nivea Face Wash,Beauty & Personal Care,Lakme,76349.56,Y
+PRD00463,Realme iPhone,Mobiles & Accessories,OnePlus,31197.38,Y
+PRD00464,Prestige Refrigerator,Home Appliances,Prestige,84616.41,Y
+PRD00465,Oxford  ikigai,Books,Penguin,45673.1,Y
+PRD00466,Xiaomi Fast Charger,Mobiles & Accessories,Samsung,43715.36,Y
+PRD00467,Apple Nord Smartphone,Mobiles & Accessories,Realme,53837.86,Y
+PRD00468,ASUS Inspiron Laptop,Laptops,Dell,61613.5,N
+PRD00469,Yonex Cricket Bat,Sports & Fitness,Yonex,55737.48,Y
+PRD00470,Boldfit Badminton Racket,Sports & Fitness,Puma,47154.8,Y
+PRD00471,Philips Steam Iron,Home Appliances,LG,16775.55,Y
+PRD00472,Decathlon Dumbbell Set,Sports & Fitness,Yonex,9431.43,Y
+PRD00473,Aashirvaad Whole Wheat Atta 5kg,Grocery,Amul,9199.37,Y
+PRD00474,Penguin The Psychology of Money,Books,Scholastic,47681.5,Y
+PRD00475,Biba Casual Shirt,Fashion,Puma,26529.17,Y
+PRD00476,Lenovo Inspiron Laptop,Laptops,Lenovo,51995.11,Y
+PRD00477,Lenovo IdeaPad Laptop,Laptops,ASUS,53160.52,Y
+PRD00478,OnePlus Bluetooth Earbuds,Mobiles & Accessories,Realme,89041.54,Y
+PRD00479,Dell VivoBook Laptop,Laptops,HP,49485.95,Y
+PRD00480,LG Steam Iron,Home Appliances,Philips,37286.4,Y
+PRD00481,Yonex Football,Sports & Fitness,Nike,16635.39,Y
+PRD00482,Fortune Whole Wheat Atta 5kg,Grocery,Aashirvaad,73057.28,Y
+PRD00483,Samsung LED Television,Home Appliances,LG,38647.11,Y
+PRD00484,Boldfit Dumbbell Set,Sports & Fitness,Boldfit,76398.81,Y
+PRD00485,Dove Sunflower Oil 1L,Grocery,Amul,29247.03,Y
+PRD00486,Philips Air Fryer,Home Appliances,Whirlpool,35665.4,Y
+PRD00487,Adidas Women's Kurta,Fashion,Biba,51031.98,N
+PRD00488,Lenovo Pavilion Laptop,Laptops,Lenovo,76830.95,Y
+PRD00489,OnePlus Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,38342.24,Y
+PRD00490,Yonex Fitness Band,Sports & Fitness,Nike,25961.65,Y
+PRD00491,Yonex Badminton Racket,Sports & Fitness,Decathlon,28648.17,Y
+PRD00492,Amul Basmati Rice 5kg,Grocery,Aashirvaad,19233.66,Y
+PRD00493,Maybelline Face Wash,Beauty & Personal Care,Nivea,91491.12,Y
+PRD00494,Lakme Shampoo 650ml,Beauty & Personal Care,Mamaearth,56579.11,Y
+PRD00495,Nike Fitness Band,Sports & Fitness,Nike,5800.11,Y
+PRD00496,Apple iPhone,Mobiles & Accessories,Samsung,49456.01,Y
+PRD00497,Dove Almonds 500g,Grocery,Fortune,61188.33,Y
+PRD00498,Whirlpool Mixer Grinder,Home Appliances,Whirlpool,27417.53,Y
+PRD00499,Levi's Backpack,Fashion,Nike,497.0,Y
+PRD00500,Dove Toor Dal 1kg,Grocery,Dove,30907.09,Y
+PRD00501,Dell VivoBook Laptop,Laptops,Apple,92504.32,Y
+PRD00502,Penguin The Alchemist,Books,Penguin,79986.95,Y
+PRD00503,HarperCollins  ikigai,Books,HarperCollins,47508.44,Y
+PRD00504,Puma Women's Kurta,Fashion,Biba,93079.58,Y
+PRD00505,Samsung Redmi Smartphone,Mobiles & Accessories,Xiaomi,40860.13,Y
+PRD00506,Dell VivoBook Laptop,Laptops,Apple,21484.13,Y
+PRD00507,Yonex Dumbbell Set,Sports & Fitness,Decathlon,15710.01,Y
+PRD00508,Samsung Fast Charger,Mobiles & Accessories,OnePlus,35247.55,Y
+PRD00509,Himalaya Face Moisturizer,Beauty & Personal Care,Maybelline,3161.66,Y
+PRD00510,Lenovo IdeaPad Laptop,Laptops,Apple,57690.66,Y
+PRD00511,Decathlon Badminton Racket,Sports & Fitness,Yonex,15514.95,Y
+PRD00512,ASUS Inspiron Laptop,Laptops,HP,53704.33,Y
+PRD00513,Rupa Wings of Fire,Books,Scholastic,50867.72,Y
+PRD00514,Dove Basmati Rice 5kg,Grocery,Fortune,35289.81,Y
+PRD00515,Puma Running Shoes,Fashion,Adidas,79399.92,Y
+PRD00516,Xiaomi iPhone,Mobiles & Accessories,Apple,89021.59,Y
+PRD00517,HP VivoBook Laptop,Laptops,Dell,68765.84,Y
+PRD00518,Fortune Basmati Rice 5kg,Grocery,Dove,81942.46,Y
+PRD00519,Maybelline Face Moisturizer,Beauty & Personal Care,Mamaearth,56916.25,Y
+PRD00520,Puma Yoga Mat,Sports & Fitness,Yonex,8399.47,Y
+PRD00521,Samsung Front Load Washing Machine,Home Appliances,LG,16776.37,Y
+PRD00522,Samsung Steam Iron,Home Appliances,Whirlpool,32056.78,Y
+PRD00523,Nivea Sunscreen SPF 50,Beauty & Personal Care,Maybelline,60532.57,Y
+PRD00524,Lakme Hair Oil,Beauty & Personal Care,Maybelline,72738.46,Y
+PRD00525,Dove Sunflower Oil 1L,Grocery,Tata Sampann,27938.3,Y
+PRD00526,Dove Sunflower Oil 1L,Grocery,Aashirvaad,25157.22,Y
+PRD00527,Nivea Body Lotion,Beauty & Personal Care,Lakme,18296.33,N
+PRD00528,OnePlus Bluetooth Earbuds,Mobiles & Accessories,Realme,48504.64,Y
+PRD00529,Lakme Face Moisturizer,Beauty & Personal Care,Mamaearth,81071.64,Y
+PRD00530,Puma Running Shoes,Fashion,Biba,5242.84,Y
+PRD00531,Scholastic The Psychology of Money,Books,Penguin,51671.84,Y
+PRD00532,Lakme Hair Oil,Beauty & Personal Care,Mamaearth,90359.14,Y
+PRD00533,Boldfit Fitness Band,Sports & Fitness,Yonex,29221.56,Y
+PRD00534,Dove Organic Honey 500g,Grocery,Amul,57961.93,Y
+PRD00535,Apple Fast Charger,Mobiles & Accessories,Realme,87258.14,N
+PRD00536,Penguin The Psychology of Money,Books,Rupa,42732.99,Y
+PRD00537,Nike Casual Shirt,Fashion,Adidas,60633.87,Y
+PRD00538,Himalaya Face Wash,Beauty & Personal Care,Lakme,93255.38,Y
+PRD00539,Penguin  ikigai,Books,Oxford,30220.03,Y
+PRD00540,Apple IdeaPad Laptop,Laptops,Dell,35453.97,Y
+PRD00541,Biba Running Shoes,Fashion,Puma,31998.44,Y
+PRD00542,Apple Nord Smartphone,Mobiles & Accessories,Realme,24048.34,N
+PRD00543,Himalaya Hair Oil,Beauty & Personal Care,Maybelline,94553.86,Y
+PRD00544,Yonex Badminton Racket,Sports & Fitness,Decathlon,81639.08,Y
+PRD00545,Himalaya Shampoo 650ml,Beauty & Personal Care,Mamaearth,88279.57,Y
+PRD00546,Realme iPhone,Mobiles & Accessories,Xiaomi,65735.13,Y
+PRD00547,Boldfit Cricket Bat,Sports & Fitness,Yonex,25347.85,Y
+PRD00548,Dove Toor Dal 1kg,Grocery,Fortune,86824.02,Y
+PRD00549,Philips Refrigerator,Home Appliances,Prestige,2435.3,Y
+PRD00550,Penguin Atomic Habits,Books,Oxford,6591.89,Y
+PRD00551,Realme Redmi Smartphone,Mobiles & Accessories,Samsung,10702.06,Y
+PRD00552,Apple iPhone,Mobiles & Accessories,Realme,57658.98,Y
+PRD00553,Adidas Women's Kurta,Fashion,Nike,9776.38,Y
+PRD00554,Lakme Body Lotion,Beauty & Personal Care,Maybelline,10908.6,N
+PRD00555,Adidas Cotton T-Shirt,Fashion,Biba,11271.26,Y
+PRD00556,Aashirvaad Organic Honey 500g,Grocery,Aashirvaad,19940.05,Y
+PRD00557,Nivea Shampoo 650ml,Beauty & Personal Care,Maybelline,79022.21,Y
+PRD00558,Dove Whole Wheat Atta 5kg,Grocery,Fortune,24943.83,Y
+PRD00559,Realme Nord Smartphone,Mobiles & Accessories,Realme,888.78,Y
+PRD00560,HarperCollins Python Programming,Books,Rupa,50598.75,Y
+PRD00561,Maybelline Hair Oil,Beauty & Personal Care,Nivea,56392.54,Y
+PRD00562,OnePlus Nord Smartphone,Mobiles & Accessories,OnePlus,50498.49,Y
+PRD00563,Penguin Python Programming,Books,Oxford,60902.9,Y
+PRD00564,Prestige Air Fryer,Home Appliances,Prestige,61368.59,Y
+PRD00565,Levi's Backpack,Fashion,Adidas,85309.45,Y
+PRD00566,Apple MacBook Air,Laptops,HP,66155.92,Y
+PRD00567,Rupa The Psychology of Money,Books,Oxford,4190.95,N
+PRD00568,HP VivoBook Laptop,Laptops,Apple,79720.38,Y
+PRD00569,Apple VivoBook Laptop,Laptops,Apple,85703.13,Y
+PRD00570,Fortune Toor Dal 1kg,Grocery,Tata Sampann,72985.13,Y
+PRD00571,Aashirvaad Whole Wheat Atta 5kg,Grocery,Dove,21178.57,Y
+PRD00572,Samsung Protective Phone Case,Mobiles & Accessories,Realme,28046.31,Y
+PRD00573,OnePlus Bluetooth Earbuds,Mobiles & Accessories,Realme,12602.19,Y
+PRD00574,Xiaomi iPhone,Mobiles & Accessories,Samsung,13193.01,Y
+PRD00575,Scholastic  ikigai,Books,Rupa,38347.16,Y
+PRD00576,Xiaomi iPhone,Mobiles & Accessories,OnePlus,34345.57,Y
+PRD00577,Nivea Face Wash,Beauty & Personal Care,Himalaya,14002.4,N
+PRD00578,Maybelline Face Wash,Beauty & Personal Care,Mamaearth,57785.13,N
+PRD00579,Apple MacBook Air,Laptops,Lenovo,53669.6,Y
+PRD00580,Nike Backpack,Fashion,Puma,40522.9,Y
+PRD00581,Puma Badminton Racket,Sports & Fitness,Decathlon,34563.86,Y
+PRD00582,Oxford  ikigai,Books,Penguin,70079.95,Y
+PRD00583,Nike Fitness Band,Sports & Fitness,Decathlon,90596.71,Y
+PRD00584,Xiaomi iPhone,Mobiles & Accessories,Xiaomi,78323.48,Y
+PRD00585,HarperCollins Atomic Habits,Books,Rupa,29992.52,Y
+PRD00586,Whirlpool Front Load Washing Machine,Home Appliances,LG,19571.83,N
+PRD00587,Lenovo Wireless Mouse,Laptops,HP,73801.41,N
+PRD00588,Whirlpool Air Fryer,Home Appliances,Samsung,82759.62,Y
+PRD00589,HP MacBook Air,Laptops,Dell,12664.59,Y
+PRD00590,Apple Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,23617.62,Y
+PRD00591,Nike Badminton Racket,Sports & Fitness,Yonex,18127.14,Y
+PRD00592,Lenovo Wireless Mouse,Laptops,Dell,30865.15,Y
+PRD00593,Mamaearth Shampoo 650ml,Beauty & Personal Care,Maybelline,84050.11,Y
+PRD00594,Mamaearth Face Moisturizer,Beauty & Personal Care,Lakme,59341.03,Y
+PRD00595,Dell MacBook Air,Laptops,Dell,59482.39,Y
+PRD00596,HP IdeaPad Laptop,Laptops,Dell,75516.87,Y
+PRD00597,Whirlpool Front Load Washing Machine,Home Appliances,Samsung,29477.66,Y
+PRD00598,Biba Cotton T-Shirt,Fashion,Puma,15249.17,Y
+PRD00599,ASUS Pavilion Laptop,Laptops,Apple,79799.69,Y
+PRD00600,Decathlon Fitness Band,Sports & Fitness,Nike,61016.39,N
+PRD00601,Levi's Cotton T-Shirt,Fashion,Nike,49523.22,Y
+PRD00602,Puma Casual Shirt,Fashion,Levi's,5763.48,Y
+PRD00603,Apple Pavilion Laptop,Laptops,Lenovo,83731.62,Y
+PRD00604,Tata Sampann Whole Wheat Atta 5kg,Grocery,Dove,46332.29,Y
+PRD00605,Xiaomi Protective Phone Case,Mobiles & Accessories,Realme,60280.42,Y
+PRD00606,Rupa The Alchemist,Books,Rupa,61536.23,Y
+PRD00607,Tata Sampann Toor Dal 1kg,Grocery,Dove,39642.14,Y
+PRD00608,Realme iPhone,Mobiles & Accessories,Xiaomi,87296.78,Y
+PRD00609,Maybelline Shampoo 650ml,Beauty & Personal Care,Maybelline,86627.92,Y
+PRD00610,Whirlpool Steam Iron,Home Appliances,Samsung,6453.27,Y
+PRD00611,Aashirvaad Toor Dal 1kg,Grocery,Fortune,87928.89,Y
+PRD00612,Samsung iPhone,Mobiles & Accessories,Xiaomi,48961.23,Y
+PRD00613,LG Mixer Grinder,Home Appliances,Whirlpool,51957.46,Y
+PRD00614,Puma Denim Jeans,Fashion,Nike,81568.33,Y
+PRD00615,ASUS VivoBook Laptop,Laptops,Dell,47590.05,Y
+PRD00616,Amul Almonds 500g,Grocery,Amul,58092.35,Y
+PRD00617,Biba Women's Kurta,Fashion,Biba,78999.1,Y
+PRD00618,Nike Denim Jeans,Fashion,Levi's,69694.5,Y
+PRD00619,Philips Mixer Grinder,Home Appliances,Samsung,16229.12,Y
+PRD00620,Apple Nord Smartphone,Mobiles & Accessories,Samsung,50168.75,Y
+PRD00621,Dell Wireless Mouse,Laptops,Lenovo,46676.94,Y
+PRD00622,Adidas Casual Shirt,Fashion,Biba,59345.25,Y
+PRD00623,Levi's Backpack,Fashion,Adidas,3569.67,Y
+PRD00624,Whirlpool LED Television,Home Appliances,LG,67809.68,Y
+PRD00625,HarperCollins Wings of Fire,Books,Scholastic,14258.03,Y
+PRD00626,Dove Almonds 500g,Grocery,Aashirvaad,51089.56,Y
+PRD00627,Apple VivoBook Laptop,Laptops,Dell,9915.86,Y
+PRD00628,OnePlus iPhone,Mobiles & Accessories,Xiaomi,3831.19,Y
+PRD00629,ASUS VivoBook Laptop,Laptops,Dell,58672.5,Y
+PRD00630,Scholastic The Alchemist,Books,Penguin,69210.67,Y
+PRD00631,ASUS Wireless Mouse,Laptops,HP,9719.38,Y
+PRD00632,Whirlpool Air Fryer,Home Appliances,Prestige,93474.49,Y
+PRD00633,Philips Mixer Grinder,Home Appliances,LG,65774.99,Y
+PRD00634,Himalaya Body Lotion,Beauty & Personal Care,Lakme,21296.26,Y
+PRD00635,Whirlpool Steam Iron,Home Appliances,Prestige,94826.67,Y
+PRD00636,OnePlus iPhone,Mobiles & Accessories,Apple,57360.83,Y
+PRD00637,Levi's Cotton T-Shirt,Fashion,Biba,48334.63,Y
+PRD00638,Aashirvaad Organic Honey 500g,Grocery,Dove,67332.67,Y
+PRD00639,Dove Almonds 500g,Grocery,Tata Sampann,27109.29,Y
+PRD00640,Mamaearth Shampoo 650ml,Beauty & Personal Care,Himalaya,2612.51,Y
+PRD00641,Nike Dumbbell Set,Sports & Fitness,Decathlon,4582.42,Y
+PRD00642,Levi's Denim Jeans,Fashion,Adidas,57745.01,Y
+PRD00643,Samsung LED Television,Home Appliances,Prestige,8491.17,Y
+PRD00644,Philips Steam Iron,Home Appliances,Whirlpool,58366.57,Y
+PRD00645,Xiaomi Fast Charger,Mobiles & Accessories,OnePlus,89620.49,Y
+PRD00646,Himalaya Sunscreen SPF 50,Beauty & Personal Care,Himalaya,16163.18,Y
+PRD00647,Boldfit Cricket Bat,Sports & Fitness,Yonex,48740.4,Y
+PRD00648,Fortune Toor Dal 1kg,Grocery,Tata Sampann,16146.32,Y
+PRD00649,Mamaearth Shampoo 650ml,Beauty & Personal Care,Lakme,88367.46,Y
+PRD00650,Aashirvaad Toor Dal 1kg,Grocery,Fortune,36536.72,Y
+PRD00651,OnePlus Galaxy Smartphone,Mobiles & Accessories,Samsung,79479.19,Y
+PRD00652,Xiaomi iPhone,Mobiles & Accessories,Xiaomi,36167.53,Y
+PRD00653,Samsung Mixer Grinder,Home Appliances,Whirlpool,25656.34,Y
+PRD00654,Apple Nord Smartphone,Mobiles & Accessories,Realme,30431.77,Y
+PRD00655,ASUS Wireless Mouse,Laptops,Dell,91844.85,N
+PRD00656,LG Steam Iron,Home Appliances,Prestige,34450.4,Y
+PRD00657,HarperCollins The Alchemist,Books,Rupa,56070.58,Y
+PRD00658,ASUS Wireless Mouse,Laptops,ASUS,76856.79,Y
+PRD00659,Dell Wireless Mouse,Laptops,Apple,2538.85,Y
+PRD00660,Lenovo Inspiron Laptop,Laptops,Lenovo,19952.44,Y
+PRD00661,Apple Bluetooth Earbuds,Mobiles & Accessories,Apple,34483.34,Y
+PRD00662,Samsung LED Television,Home Appliances,LG,61448.04,Y
+PRD00663,Boldfit Badminton Racket,Sports & Fitness,Boldfit,76645.98,Y
+PRD00664,Samsung Protective Phone Case,Mobiles & Accessories,Xiaomi,17738.2,Y
+PRD00665,Levi's Cotton T-Shirt,Fashion,Nike,91776.18,Y
+PRD00666,Samsung Nord Smartphone,Mobiles & Accessories,Apple,67257.28,Y
+PRD00667,Dell Wireless Mouse,Laptops,Apple,66159.43,Y
+PRD00668,Lakme Face Moisturizer,Beauty & Personal Care,Himalaya,85469.06,Y
+PRD00669,Tata Sampann Sunflower Oil 1L,Grocery,Tata Sampann,52886.78,Y
+PRD00670,Tata Sampann Toor Dal 1kg,Grocery,Dove,34772.81,Y
+PRD00671,Aashirvaad Basmati Rice 5kg,Grocery,Dove,66913.9,Y
+PRD00672,Whirlpool LED Television,Home Appliances,Prestige,80770.15,Y
+PRD00673,HP VivoBook Laptop,Laptops,Lenovo,26527.61,Y
+PRD00674,Nike Yoga Mat,Sports & Fitness,Yonex,44799.12,Y
+PRD00675,Nivea Sunscreen SPF 50,Beauty & Personal Care,Himalaya,9704.15,Y
+PRD00676,Aashirvaad Sunflower Oil 1L,Grocery,Aashirvaad,89608.84,Y
+PRD00677,Realme Protective Phone Case,Mobiles & Accessories,Realme,63747.79,Y
+PRD00678,Lakme Sunscreen SPF 50,Beauty & Personal Care,Nivea,73152.89,Y
+PRD00679,Scholastic Wings of Fire,Books,Scholastic,73940.01,Y
+PRD00680,Rupa Python Programming,Books,Penguin,1556.85,Y
+PRD00681,Dell Pavilion Laptop,Laptops,Dell,26353.96,Y
+PRD00682,Nivea Sunscreen SPF 50,Beauty & Personal Care,Himalaya,39447.64,Y
+PRD00683,Puma Denim Jeans,Fashion,Biba,69756.27,Y
+PRD00684,Xiaomi Protective Phone Case,Mobiles & Accessories,OnePlus,77425.43,Y
+PRD00685,Puma Running Shoes,Fashion,Levi's,46901.05,Y
+PRD00686,Nike Casual Shirt,Fashion,Nike,91705.88,Y
+PRD00687,Samsung Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,16975.69,Y
+PRD00688,Scholastic  ikigai,Books,Scholastic,83448.56,Y
+PRD00689,Philips LED Television,Home Appliances,Prestige,10826.31,N
+PRD00690,Decathlon Yoga Mat,Sports & Fitness,Boldfit,32750.43,Y
+PRD00691,Fortune Organic Honey 500g,Grocery,Tata Sampann,84775.95,Y
+PRD00692,Penguin  ikigai,Books,HarperCollins,56159.81,Y
+PRD00693,Oxford The Psychology of Money,Books,Rupa,79824.66,Y
+PRD00694,Levi's Backpack,Fashion,Biba,55858.23,Y
+PRD00695,Scholastic Atomic Habits,Books,Penguin,36615.63,Y
+PRD00696,Rupa  ikigai,Books,Penguin,30375.33,Y
+PRD00697,Lenovo Wireless Mouse,Laptops,Lenovo,23990.79,Y
+PRD00698,Penguin The Psychology of Money,Books,Rupa,51924.73,Y
+PRD00699,OnePlus Galaxy Smartphone,Mobiles & Accessories,OnePlus,9542.23,Y
+PRD00700,ASUS MacBook Air,Laptops,Lenovo,94861.53,Y
+PRD00701,Levi's Backpack,Fashion,Nike,51529.26,Y
+PRD00702,Puma Badminton Racket,Sports & Fitness,Nike,79966.89,Y
+PRD00703,Aashirvaad Almonds 500g,Grocery,Amul,25250.49,Y
+PRD00704,Whirlpool LED Television,Home Appliances,Philips,54138.76,Y
+PRD00705,Prestige Front Load Washing Machine,Home Appliances,Samsung,48320.4,Y
+PRD00706,Nivea Sunscreen SPF 50,Beauty & Personal Care,Lakme,374.9,Y
+PRD00707,Rupa The Psychology of Money,Books,Penguin,4221.46,Y
+PRD00708,Samsung Redmi Smartphone,Mobiles & Accessories,Realme,130.25,Y
+PRD00709,Penguin The Alchemist,Books,Rupa,39741.95,Y
+PRD00710,Aashirvaad Almonds 500g,Grocery,Aashirvaad,6218.36,Y
+PRD00711,Amul Almonds 500g,Grocery,Aashirvaad,11356.33,Y
+PRD00712,Penguin The Alchemist,Books,Penguin,63772.22,Y
+PRD00713,Nike Badminton Racket,Sports & Fitness,Yonex,35974.14,Y
+PRD00714,LG Front Load Washing Machine,Home Appliances,Philips,43734.96,Y
+PRD00715,Rupa  ikigai,Books,Rupa,59221.93,Y
+PRD00716,Lakme Hair Oil,Beauty & Personal Care,Mamaearth,3837.37,Y
+PRD00717,Aashirvaad Almonds 500g,Grocery,Dove,60654.64,Y
+PRD00718,Lenovo Inspiron Laptop,Laptops,Dell,42180.21,Y
+PRD00719,HarperCollins The Psychology of Money,Books,Scholastic,8051.35,Y
+PRD00720,Whirlpool LED Television,Home Appliances,Samsung,79435.98,Y
+PRD00721,Penguin Atomic Habits,Books,Scholastic,89771.45,Y
+PRD00722,Biba Denim Jeans,Fashion,Nike,26716.21,Y
+PRD00723,Tata Sampann Sunflower Oil 1L,Grocery,Dove,66467.45,Y
+PRD00724,Puma Fitness Band,Sports & Fitness,Decathlon,16950.02,Y
+PRD00725,ASUS Inspiron Laptop,Laptops,Lenovo,35924.64,Y
+PRD00726,Levi's Running Shoes,Fashion,Nike,88226.37,Y
+PRD00727,Apple Nord Smartphone,Mobiles & Accessories,Xiaomi,72063.03,Y
+PRD00728,Scholastic The Psychology of Money,Books,Oxford,58480.29,Y
+PRD00729,Scholastic  ikigai,Books,Oxford,12781.08,Y
+PRD00730,Adidas Women's Kurta,Fashion,Levi's,63491.17,Y
+PRD00731,HP VivoBook Laptop,Laptops,Lenovo,53119.92,N
+PRD00732,Scholastic  ikigai,Books,Scholastic,85544.73,Y
+PRD00733,Biba Backpack,Fashion,Puma,77868.51,Y
+PRD00734,Himalaya Face Moisturizer,Beauty & Personal Care,Maybelline,76106.2,Y
+PRD00735,Philips LED Television,Home Appliances,Philips,38393.42,N
+PRD00736,Aashirvaad Whole Wheat Atta 5kg,Grocery,Amul,91350.44,Y
+PRD00737,Levi's Cotton T-Shirt,Fashion,Puma,90217.83,N
+PRD00738,HP Wireless Mouse,Laptops,HP,74493.27,Y
+PRD00739,Puma Dumbbell Set,Sports & Fitness,Puma,50740.76,Y
+PRD00740,HP IdeaPad Laptop,Laptops,ASUS,67549.7,Y
+PRD00741,Prestige Steam Iron,Home Appliances,LG,17306.36,Y
+PRD00742,Dove Organic Honey 500g,Grocery,Fortune,53451.81,Y
+PRD00743,Tata Sampann Whole Wheat Atta 5kg,Grocery,Dove,38508.46,Y
+PRD00744,HarperCollins Python Programming,Books,Scholastic,59074.01,N
+PRD00745,OnePlus Redmi Smartphone,Mobiles & Accessories,Samsung,81885.98,Y
+PRD00746,Prestige Mixer Grinder,Home Appliances,LG,51256.51,Y
+PRD00747,ASUS IdeaPad Laptop,Laptops,HP,78815.01,Y
+PRD00748,Whirlpool Mixer Grinder,Home Appliances,LG,73127.39,Y
+PRD00749,ASUS IdeaPad Laptop,Laptops,ASUS,74241.06,Y
+PRD00750,Tata Sampann Whole Wheat Atta 5kg,Grocery,Tata Sampann,34437.52,Y
+PRD00751,Lenovo VivoBook Laptop,Laptops,HP,89627.46,Y
+PRD00752,Xiaomi Redmi Smartphone,Mobiles & Accessories,Xiaomi,88874.89,Y
+PRD00753,Fortune Whole Wheat Atta 5kg,Grocery,Dove,60434.63,Y
+PRD00754,Tata Sampann Toor Dal 1kg,Grocery,Aashirvaad,33561.17,Y
+PRD00755,Boldfit Cricket Bat,Sports & Fitness,Yonex,68542.86,Y
+PRD00756,Boldfit Dumbbell Set,Sports & Fitness,Decathlon,60716.56,Y
+PRD00757,Samsung Air Fryer,Home Appliances,LG,84198.11,Y
+PRD00758,Scholastic The Alchemist,Books,HarperCollins,74015.56,Y
+PRD00759,Himalaya Body Lotion,Beauty & Personal Care,Nivea,56956.04,Y
+PRD00760,Xiaomi Fast Charger,Mobiles & Accessories,Realme,75958.01,Y
+PRD00761,Mamaearth Shampoo 650ml,Beauty & Personal Care,Nivea,19629.33,Y
+PRD00762,Samsung Nord Smartphone,Mobiles & Accessories,Apple,42097.78,Y
+PRD00763,Nivea Face Moisturizer,Beauty & Personal Care,Nivea,7252.78,Y
+PRD00764,Xiaomi Protective Phone Case,Mobiles & Accessories,Xiaomi,93035.69,Y
+PRD00765,Oxford Atomic Habits,Books,Oxford,38887.54,Y
+PRD00766,Apple Inspiron Laptop,Laptops,ASUS,2082.35,Y
+PRD00767,Philips Mixer Grinder,Home Appliances,LG,12850.64,Y
+PRD00768,Apple Pavilion Laptop,Laptops,ASUS,37169.32,Y
+PRD00769,Boldfit Football,Sports & Fitness,Yonex,62864.64,Y
+PRD00770,Oxford Wings of Fire,Books,HarperCollins,85033.48,Y
+PRD00771,HarperCollins Atomic Habits,Books,Oxford,58228.33,Y
+PRD00772,Rupa Wings of Fire,Books,Penguin,42757.37,Y
+PRD00773,Nivea Shampoo 650ml,Beauty & Personal Care,Mamaearth,50050.67,Y
+PRD00774,Scholastic Wings of Fire,Books,HarperCollins,81644.04,Y
+PRD00775,Prestige Front Load Washing Machine,Home Appliances,Philips,74805.3,Y
+PRD00776,Samsung iPhone,Mobiles & Accessories,Samsung,84471.69,Y
+PRD00777,Amul Sunflower Oil 1L,Grocery,Tata Sampann,32040.37,Y
+PRD00778,Rupa Atomic Habits,Books,Rupa,10523.32,Y
+PRD00779,HP Wireless Mouse,Laptops,HP,93984.38,Y
+PRD00780,Amul Almonds 500g,Grocery,Tata Sampann,76241.93,Y
+PRD00781,Apple MacBook Air,Laptops,ASUS,66783.09,Y
+PRD00782,Apple Bluetooth Earbuds,Mobiles & Accessories,Apple,21588.51,Y
+PRD00783,Puma Fitness Band,Sports & Fitness,Nike,67027.59,Y
+PRD00784,Oxford The Psychology of Money,Books,Penguin,8435.51,Y
+PRD00785,Maybelline Shampoo 650ml,Beauty & Personal Care,Lakme,5962.31,Y
+PRD00786,Aashirvaad Basmati Rice 5kg,Grocery,Dove,88257.24,N
+PRD00787,Dell Wireless Mouse,Laptops,Lenovo,53880.59,Y
+PRD00788,Puma Cotton T-Shirt,Fashion,Biba,61521.07,Y
+PRD00789,Nivea Face Moisturizer,Beauty & Personal Care,Nivea,11885.34,Y
+PRD00790,Oxford  ikigai,Books,Rupa,4121.14,Y
+PRD00791,Puma Casual Shirt,Fashion,Adidas,67678.52,Y
+PRD00792,Philips Refrigerator,Home Appliances,Philips,79551.72,Y
+PRD00793,Decathlon Football,Sports & Fitness,Puma,74136.32,N
+PRD00794,Scholastic The Psychology of Money,Books,HarperCollins,44315.63,Y
+PRD00795,Lenovo Pavilion Laptop,Laptops,Lenovo,75008.75,Y
+PRD00796,HarperCollins The Alchemist,Books,Penguin,33234.58,Y
+PRD00797,Levi's Denim Jeans,Fashion,Adidas,3805.72,Y
+PRD00798,Fortune Whole Wheat Atta 5kg,Grocery,Dove,88178.9,Y
+PRD00799,Levi's Cotton T-Shirt,Fashion,Adidas,2329.74,Y
+PRD00800,LG Air Fryer,Home Appliances,Prestige,93641.34,Y
+PRD00801,Prestige Air Fryer,Home Appliances,LG,23401.7,Y
+PRD00802,Levi's Denim Jeans,Fashion,Levi's,43249.11,Y
+PRD00803,Apple iPhone,Mobiles & Accessories,Xiaomi,41775.76,Y
+PRD00804,Mamaearth Face Moisturizer,Beauty & Personal Care,Lakme,13507.16,Y
+PRD00805,OnePlus Protective Phone Case,Mobiles & Accessories,Xiaomi,45773.26,Y
+PRD00806,Dell Wireless Mouse,Laptops,Dell,70926.23,Y
+PRD00807,Dove Basmati Rice 5kg,Grocery,Aashirvaad,65561.6,Y
+PRD00808,Yonex Football,Sports & Fitness,Yonex,21381.25,Y
+PRD00809,Nike Dumbbell Set,Sports & Fitness,Boldfit,93155.9,Y
+PRD00810,Whirlpool Refrigerator,Home Appliances,Samsung,73380.52,Y
+PRD00811,Nike Cotton T-Shirt,Fashion,Puma,71440.3,Y
+PRD00812,HarperCollins The Alchemist,Books,Scholastic,62873.1,Y
+PRD00813,Realme Galaxy Smartphone,Mobiles & Accessories,OnePlus,15444.16,Y
+PRD00814,Puma Casual Shirt,Fashion,Levi's,58764.77,Y
+PRD00815,Samsung Protective Phone Case,Mobiles & Accessories,Samsung,52620.71,Y
+PRD00816,Penguin Atomic Habits,Books,Penguin,27871.01,Y
+PRD00817,Whirlpool Steam Iron,Home Appliances,Prestige,40684.65,Y
+PRD00818,Apple IdeaPad Laptop,Laptops,Lenovo,40854.15,Y
+PRD00819,Levi's Running Shoes,Fashion,Levi's,45308.14,Y
+PRD00820,Nivea Hair Oil,Beauty & Personal Care,Lakme,51723.42,Y
+PRD00821,Philips Refrigerator,Home Appliances,Prestige,63173.61,N
+PRD00822,Himalaya Face Wash,Beauty & Personal Care,Nivea,53714.2,Y
+PRD00823,Oxford Atomic Habits,Books,Oxford,76833.33,Y
+PRD00824,Nivea Face Moisturizer,Beauty & Personal Care,Himalaya,37815.55,Y
+PRD00825,Fortune Almonds 500g,Grocery,Dove,44316.32,Y
+PRD00826,Levi's Denim Jeans,Fashion,Levi's,39968.51,Y
+PRD00827,Nike Casual Shirt,Fashion,Adidas,64212.93,Y
+PRD00828,Philips Front Load Washing Machine,Home Appliances,Whirlpool,88967.14,Y
+PRD00829,Puma Yoga Mat,Sports & Fitness,Puma,30825.41,Y
+PRD00830,Amul Almonds 500g,Grocery,Aashirvaad,51998.16,Y
+PRD00831,Nike Fitness Band,Sports & Fitness,Puma,22941.04,Y
+PRD00832,Decathlon Yoga Mat,Sports & Fitness,Nike,47954.73,Y
+PRD00833,Adidas Backpack,Fashion,Levi's,40472.52,Y
+PRD00834,Apple Wireless Mouse,Laptops,ASUS,12763.8,Y
+PRD00835,Yonex Badminton Racket,Sports & Fitness,Decathlon,27446.62,Y
+PRD00836,Levi's Cotton T-Shirt,Fashion,Nike,26302.45,Y
+PRD00837,LG LED Television,Home Appliances,Whirlpool,68521.37,Y
+PRD00838,Yonex Fitness Band,Sports & Fitness,Yonex,33716.58,Y
+PRD00839,Maybelline Sunscreen SPF 50,Beauty & Personal Care,Nivea,21327.82,Y
+PRD00840,Himalaya Sunscreen SPF 50,Beauty & Personal Care,Maybelline,35535.92,Y
+PRD00841,Biba Running Shoes,Fashion,Levi's,55899.46,Y
+PRD00842,LG Steam Iron,Home Appliances,LG,22549.42,Y
+PRD00843,Puma Badminton Racket,Sports & Fitness,Decathlon,25772.14,Y
+PRD00844,Puma Badminton Racket,Sports & Fitness,Puma,87903.84,Y
+PRD00845,Himalaya Hair Oil,Beauty & Personal Care,Himalaya,87528.5,Y
+PRD00846,Boldfit Cricket Bat,Sports & Fitness,Decathlon,14813.68,Y
+PRD00847,Maybelline Hair Oil,Beauty & Personal Care,Nivea,80264.83,Y
+PRD00848,Yonex Football,Sports & Fitness,Decathlon,24956.23,Y
+PRD00849,Yonex Fitness Band,Sports & Fitness,Decathlon,82772.78,Y
+PRD00850,Yonex Football,Sports & Fitness,Decathlon,40318.86,Y
+PRD00851,LG Mixer Grinder,Home Appliances,LG,47632.0,Y
+PRD00852,Samsung Redmi Smartphone,Mobiles & Accessories,Apple,13338.25,Y
+PRD00853,LG Front Load Washing Machine,Home Appliances,Philips,51357.7,Y
+PRD00854,OnePlus Nord Smartphone,Mobiles & Accessories,Xiaomi,73561.95,Y
+PRD00855,Prestige Front Load Washing Machine,Home Appliances,Whirlpool,57228.3,Y
+PRD00856,Oxford The Psychology of Money,Books,HarperCollins,58928.02,Y
+PRD00857,Mamaearth Hair Oil,Beauty & Personal Care,Nivea,81843.8,Y
+PRD00858,Decathlon Fitness Band,Sports & Fitness,Puma,74591.25,N
+PRD00859,Himalaya Face Wash,Beauty & Personal Care,Mamaearth,24559.03,Y
+PRD00860,Whirlpool Refrigerator,Home Appliances,Whirlpool,2468.77,Y
+PRD00861,Levi's Backpack,Fashion,Biba,18205.82,N
+PRD00862,Dove Almonds 500g,Grocery,Dove,82252.55,Y
+PRD00863,LG Front Load Washing Machine,Home Appliances,Whirlpool,89562.63,Y
+PRD00864,Apple Redmi Smartphone,Mobiles & Accessories,Samsung,15691.79,Y
+PRD00865,Nike Fitness Band,Sports & Fitness,Puma,75387.68,Y
+PRD00866,Yonex Fitness Band,Sports & Fitness,Nike,30449.16,Y
+PRD00867,Yonex Fitness Band,Sports & Fitness,Boldfit,69879.4,Y
+PRD00868,HP MacBook Air,Laptops,ASUS,69614.8,Y
+PRD00869,Himalaya Face Moisturizer,Beauty & Personal Care,Maybelline,8605.22,N
+PRD00870,Aashirvaad Toor Dal 1kg,Grocery,Amul,53475.69,Y
+PRD00871,Dell Pavilion Laptop,Laptops,Apple,40323.86,Y
+PRD00872,Oxford Wings of Fire,Books,Rupa,66846.39,Y
+PRD00873,Samsung Steam Iron,Home Appliances,LG,29387.37,Y
+PRD00874,Maybelline Hair Oil,Beauty & Personal Care,Lakme,10862.49,Y
+PRD00875,Decathlon Fitness Band,Sports & Fitness,Nike,37239.7,Y
+PRD00876,Realme iPhone,Mobiles & Accessories,OnePlus,72135.65,Y
+PRD00877,Philips LED Television,Home Appliances,Whirlpool,88963.39,Y
+PRD00878,Himalaya Sunscreen SPF 50,Beauty & Personal Care,Lakme,23525.83,N
+PRD00879,Boldfit Yoga Mat,Sports & Fitness,Puma,71124.34,Y
+PRD00880,ASUS Inspiron Laptop,Laptops,Dell,72678.68,Y
+PRD00881,Dove Toor Dal 1kg,Grocery,Tata Sampann,2210.14,Y
+PRD00882,Scholastic The Psychology of Money,Books,Rupa,24407.21,Y
+PRD00883,Aashirvaad Whole Wheat Atta 5kg,Grocery,Amul,47020.4,Y
+PRD00884,Apple Redmi Smartphone,Mobiles & Accessories,Apple,8414.5,Y
+PRD00885,HarperCollins The Psychology of Money,Books,Scholastic,62427.56,Y
+PRD00886,Tata Sampann Organic Honey 500g,Grocery,Fortune,43839.37,Y
+PRD00887,Lenovo VivoBook Laptop,Laptops,Lenovo,11523.26,Y
+PRD00888,Dove Toor Dal 1kg,Grocery,Dove,85923.96,Y
+PRD00889,HarperCollins Wings of Fire,Books,HarperCollins,40060.49,Y
+PRD00890,Adidas Casual Shirt,Fashion,Nike,65699.91,Y
+PRD00891,Himalaya Sunscreen SPF 50,Beauty & Personal Care,Lakme,57790.34,Y
+PRD00892,Philips Air Fryer,Home Appliances,Whirlpool,44491.54,Y
+PRD00893,Tata Sampann Sunflower Oil 1L,Grocery,Aashirvaad,65319.81,Y
+PRD00894,ASUS IdeaPad Laptop,Laptops,HP,88388.52,Y
+PRD00895,Xiaomi Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,25004.09,Y
+PRD00896,Dell VivoBook Laptop,Laptops,Lenovo,66237.73,Y
+PRD00897,Whirlpool Air Fryer,Home Appliances,Philips,81169.59,Y
+PRD00898,Xiaomi Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,54435.92,Y
+PRD00899,Maybelline Shampoo 650ml,Beauty & Personal Care,Mamaearth,89106.18,Y
+PRD00900,Puma Football,Sports & Fitness,Puma,46375.43,Y
+PRD00901,Biba Women's Kurta,Fashion,Puma,12157.56,Y
+PRD00902,Puma Dumbbell Set,Sports & Fitness,Decathlon,92.93,Y
+PRD00903,Himalaya Sunscreen SPF 50,Beauty & Personal Care,Nivea,80551.75,Y
+PRD00904,Dell Pavilion Laptop,Laptops,HP,78750.43,N
+PRD00905,Puma Fitness Band,Sports & Fitness,Yonex,78358.26,Y
+PRD00906,Apple VivoBook Laptop,Laptops,Lenovo,46774.07,Y
+PRD00907,Decathlon Cricket Bat,Sports & Fitness,Yonex,29555.98,Y
+PRD00908,OnePlus Redmi Smartphone,Mobiles & Accessories,OnePlus,26835.66,Y
+PRD00909,Samsung Steam Iron,Home Appliances,Philips,5337.99,Y
+PRD00910,Lenovo Pavilion Laptop,Laptops,HP,1692.88,Y
+PRD00911,Nike Cotton T-Shirt,Fashion,Adidas,45583.55,Y
+PRD00912,Oxford Wings of Fire,Books,Rupa,71551.19,Y
+PRD00913,Adidas Running Shoes,Fashion,Puma,85922.3,Y
+PRD00914,HP IdeaPad Laptop,Laptops,Lenovo,70612.94,Y
+PRD00915,Puma Cricket Bat,Sports & Fitness,Nike,14483.88,Y
+PRD00916,Aashirvaad Sunflower Oil 1L,Grocery,Aashirvaad,71485.13,Y
+PRD00917,Nike Casual Shirt,Fashion,Adidas,76291.89,Y
+PRD00918,Philips Air Fryer,Home Appliances,Prestige,574.86,Y
+PRD00919,Yonex Football,Sports & Fitness,Decathlon,36066.53,Y
+PRD00920,OnePlus Nord Smartphone,Mobiles & Accessories,Apple,10466.94,Y
+PRD00921,Rupa Wings of Fire,Books,HarperCollins,9810.11,Y
+PRD00922,Philips Air Fryer,Home Appliances,Prestige,13243.37,Y
+PRD00923,Mamaearth Sunscreen SPF 50,Beauty & Personal Care,Maybelline,94536.59,Y
+PRD00924,Adidas Backpack,Fashion,Puma,7838.14,Y
+PRD00925,Levi's Casual Shirt,Fashion,Nike,59510.69,Y
+PRD00926,Apple Fast Charger,Mobiles & Accessories,Samsung,18718.92,Y
+PRD00927,Samsung Refrigerator,Home Appliances,Samsung,1743.8,Y
+PRD00928,Amul Toor Dal 1kg,Grocery,Dove,79197.75,Y
+PRD00929,ASUS IdeaPad Laptop,Laptops,ASUS,32067.06,Y
+PRD00930,OnePlus Bluetooth Earbuds,Mobiles & Accessories,Samsung,89823.45,Y
+PRD00931,Biba Cotton T-Shirt,Fashion,Adidas,71295.98,Y
+PRD00932,Dell Pavilion Laptop,Laptops,Lenovo,92841.26,Y
+PRD00933,Dove Sunflower Oil 1L,Grocery,Amul,82381.73,N
+PRD00934,Puma Women's Kurta,Fashion,Biba,81567.76,Y
+PRD00935,Nike Cotton T-Shirt,Fashion,Puma,6108.78,Y
+PRD00936,Decathlon Dumbbell Set,Sports & Fitness,Puma,24667.19,Y
+PRD00937,Levi's Running Shoes,Fashion,Adidas,81431.44,Y
+PRD00938,OnePlus iPhone,Mobiles & Accessories,OnePlus,77707.02,Y
+PRD00939,Samsung Bluetooth Earbuds,Mobiles & Accessories,Samsung,45073.0,Y
+PRD00940,Aashirvaad Toor Dal 1kg,Grocery,Amul,32994.64,Y
+PRD00941,Decathlon Badminton Racket,Sports & Fitness,Puma,39992.42,Y
+PRD00942,Rupa  ikigai,Books,HarperCollins,3713.44,Y
+PRD00943,Rupa Atomic Habits,Books,Scholastic,73921.5,Y
+PRD00944,Fortune Toor Dal 1kg,Grocery,Dove,49808.02,Y
+PRD00945,Scholastic Python Programming,Books,Scholastic,78004.18,Y
+PRD00946,Scholastic Python Programming,Books,Rupa,31801.28,Y
+PRD00947,Yonex Football,Sports & Fitness,Decathlon,45171.64,Y
+PRD00948,Apple Galaxy Smartphone,Mobiles & Accessories,Realme,6585.77,Y
+PRD00949,Boldfit Badminton Racket,Sports & Fitness,Nike,35560.66,Y
+PRD00950,Nike Badminton Racket,Sports & Fitness,Yonex,11608.41,Y
+PRD00951,Dove Sunflower Oil 1L,Grocery,Tata Sampann,50981.41,Y
+PRD00952,Decathlon Badminton Racket,Sports & Fitness,Yonex,59687.96,Y
+PRD00953,Nike Running Shoes,Fashion,Puma,38860.93,Y
+PRD00954,LG Refrigerator,Home Appliances,Whirlpool,44325.8,Y
+PRD00955,Tata Sampann Organic Honey 500g,Grocery,Dove,23101.11,Y
+PRD00956,Maybelline Sunscreen SPF 50,Beauty & Personal Care,Himalaya,15608.56,Y
+PRD00957,Lenovo MacBook Air,Laptops,HP,89636.79,Y
+PRD00958,Samsung Redmi Smartphone,Mobiles & Accessories,Apple,82631.63,Y
+PRD00959,Nivea Hair Oil,Beauty & Personal Care,Maybelline,73724.4,Y
+PRD00960,Oxford Atomic Habits,Books,Rupa,72713.98,Y
+PRD00961,Boldfit Cricket Bat,Sports & Fitness,Nike,51982.06,Y
+PRD00962,Fortune Whole Wheat Atta 5kg,Grocery,Dove,93486.5,N
+PRD00963,Rupa  ikigai,Books,Scholastic,76969.41,Y
+PRD00964,Lakme Hair Oil,Beauty & Personal Care,Nivea,5741.61,Y
+PRD00965,Puma Running Shoes,Fashion,Levi's,31436.13,Y
+PRD00966,ASUS VivoBook Laptop,Laptops,Lenovo,84943.54,Y
+PRD00967,Levi's Casual Shirt,Fashion,Levi's,39196.72,Y
+PRD00968,Apple iPhone,Mobiles & Accessories,Realme,41200.28,Y
+PRD00969,Nivea Body Lotion,Beauty & Personal Care,Maybelline,67527.96,Y
+PRD00970,HP MacBook Air,Laptops,Lenovo,64222.55,Y
+PRD00971,Puma Fitness Band,Sports & Fitness,Yonex,77853.63,Y
+PRD00972,Aashirvaad Basmati Rice 5kg,Grocery,Fortune,77178.28,Y
+PRD00973,Decathlon Yoga Mat,Sports & Fitness,Decathlon,25913.1,Y
+PRD00974,ASUS Wireless Mouse,Laptops,Dell,68760.15,Y
+PRD00975,Boldfit Football,Sports & Fitness,Puma,35539.88,Y
+PRD00976,HP Inspiron Laptop,Laptops,Lenovo,37984.77,Y
+PRD00977,HP Inspiron Laptop,Laptops,Lenovo,89154.87,Y
+PRD00978,Adidas Women's Kurta,Fashion,Levi's,80803.59,Y
+PRD00979,Puma Cricket Bat,Sports & Fitness,Puma,36147.68,Y
+PRD00980,Penguin Wings of Fire,Books,Scholastic,67637.76,Y
+PRD00981,Apple MacBook Air,Laptops,Apple,78318.21,Y
+PRD00982,Adidas Women's Kurta,Fashion,Puma,36307.99,Y
+PRD00983,Rupa Python Programming,Books,HarperCollins,27436.94,N
+PRD00984,ASUS MacBook Air,Laptops,Dell,90631.83,Y
+PRD00985,Lakme Face Wash,Beauty & Personal Care,Nivea,2180.83,Y
+PRD00986,Boldfit Badminton Racket,Sports & Fitness,Boldfit,73914.31,N
+PRD00987,Boldfit Football,Sports & Fitness,Puma,28936.93,Y
+PRD00988,Boldfit Fitness Band,Sports & Fitness,Puma,81521.55,Y
+PRD00989,Himalaya Face Moisturizer,Beauty & Personal Care,Himalaya,38897.56,Y
+PRD00990,Adidas Women's Kurta,Fashion,Puma,44022.93,Y
+PRD00991,Adidas Running Shoes,Fashion,Puma,93879.31,Y
+PRD00992,Nike Running Shoes,Fashion,Biba,70195.46,Y
+PRD00993,Realme Galaxy Smartphone,Mobiles & Accessories,Apple,4855.09,Y
+PRD00994,Boldfit Dumbbell Set,Sports & Fitness,Boldfit,3474.39,Y
+PRD00995,Xiaomi Fast Charger,Mobiles & Accessories,Xiaomi,70777.06,Y
+PRD00996,LG Mixer Grinder,Home Appliances,Whirlpool,1759.47,Y
+PRD00997,Prestige Steam Iron,Home Appliances,Prestige,22728.45,Y
+PRD00998,Tata Sampann Basmati Rice 5kg,Grocery,Fortune,13752.58,Y
+PRD00999,Aashirvaad Sunflower Oil 1L,Grocery,Fortune,23133.28,Y
+PRD01000,Philips Mixer Grinder,Home Appliances,Whirlpool,23199.91,Y
+PRD01001,ASUS Pavilion Laptop,Laptops,Lenovo,13204.6,Y
+PRD01002,Xiaomi Nord Smartphone,Mobiles & Accessories,OnePlus,57011.34,Y
+PRD01003,Decathlon Cricket Bat,Sports & Fitness,Decathlon,29985.77,Y
+PRD01004,Himalaya Body Lotion,Beauty & Personal Care,Maybelline,27783.33,Y
+PRD01005,Xiaomi Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,19606.28,Y
+PRD01006,Penguin The Psychology of Money,Books,HarperCollins,41613.14,Y
+PRD01007,Penguin Python Programming,Books,Penguin,73398.54,Y
+PRD01008,Whirlpool Front Load Washing Machine,Home Appliances,LG,341.96,Y
+PRD01009,Maybelline Face Wash,Beauty & Personal Care,Nivea,2231.41,Y
+PRD01010,Nike Running Shoes,Fashion,Adidas,56437.69,Y
+PRD01011,OnePlus Nord Smartphone,Mobiles & Accessories,Realme,90475.53,Y
+PRD01012,OnePlus Galaxy Smartphone,Mobiles & Accessories,Xiaomi,28079.73,Y
+PRD01013,Scholastic Python Programming,Books,HarperCollins,36487.05,Y
+PRD01014,Lakme Hair Oil,Beauty & Personal Care,Mamaearth,51919.21,Y
+PRD01015,Penguin  ikigai,Books,Scholastic,62650.09,Y
+PRD01016,Puma Casual Shirt,Fashion,Puma,78612.88,Y
+PRD01017,Tata Sampann Organic Honey 500g,Grocery,Amul,34932.91,Y
+PRD01018,Whirlpool Front Load Washing Machine,Home Appliances,LG,46481.37,Y
+PRD01019,HarperCollins The Alchemist,Books,HarperCollins,27912.47,Y
+PRD01020,Philips Refrigerator,Home Appliances,Whirlpool,32173.17,Y
+PRD01021,Maybelline Face Wash,Beauty & Personal Care,Mamaearth,88761.92,Y
+PRD01022,Puma Denim Jeans,Fashion,Puma,41139.63,Y
+PRD01023,Dove Basmati Rice 5kg,Grocery,Amul,69856.18,Y
+PRD01024,Penguin  ikigai,Books,HarperCollins,62833.05,Y
+PRD01025,Himalaya Hair Oil,Beauty & Personal Care,Maybelline,25046.63,Y
+PRD01026,Lenovo VivoBook Laptop,Laptops,Apple,11700.69,Y
+PRD01027,Lenovo Inspiron Laptop,Laptops,Apple,50996.28,Y
+PRD01028,Boldfit Cricket Bat,Sports & Fitness,Yonex,94948.24,Y
+PRD01029,Nike Denim Jeans,Fashion,Puma,24986.25,Y
+PRD01030,Dell IdeaPad Laptop,Laptops,Dell,37795.64,Y
+PRD01031,Prestige Air Fryer,Home Appliances,Philips,71253.07,Y
+PRD01032,Scholastic The Psychology of Money,Books,Oxford,93276.83,Y
+PRD01033,Oxford The Alchemist,Books,Scholastic,10818.62,Y
+PRD01034,Realme Fast Charger,Mobiles & Accessories,Apple,6165.29,Y
+PRD01035,Nike Football,Sports & Fitness,Puma,54707.34,Y
+PRD01036,LG Refrigerator,Home Appliances,Prestige,29637.39,Y
+PRD01037,Penguin Python Programming,Books,Penguin,88458.39,Y
+PRD01038,Biba Casual Shirt,Fashion,Puma,71187.72,Y
+PRD01039,Fortune Organic Honey 500g,Grocery,Dove,2909.81,Y
+PRD01040,Whirlpool Front Load Washing Machine,Home Appliances,LG,70278.04,Y
+PRD01041,Boldfit Football,Sports & Fitness,Decathlon,54209.04,Y
+PRD01042,Tata Sampann Whole Wheat Atta 5kg,Grocery,Fortune,84385.18,N
+PRD01043,Apple IdeaPad Laptop,Laptops,HP,40987.41,Y
+PRD01044,OnePlus iPhone,Mobiles & Accessories,Apple,1790.33,Y
+PRD01045,Prestige Air Fryer,Home Appliances,Samsung,84802.71,Y
+PRD01046,HarperCollins  ikigai,Books,Oxford,17590.91,Y
+PRD01047,Dove Almonds 500g,Grocery,Tata Sampann,9588.01,Y
+PRD01048,Penguin  ikigai,Books,HarperCollins,12120.63,Y
+PRD01049,Adidas Denim Jeans,Fashion,Adidas,42720.52,Y
+PRD01050,Mamaearth Face Moisturizer,Beauty & Personal Care,Nivea,21990.83,N
+PRD01051,Yonex Dumbbell Set,Sports & Fitness,Nike,34345.84,Y
+PRD01052,LG Refrigerator,Home Appliances,Whirlpool,34702.25,Y
+PRD01053,Fortune Whole Wheat Atta 5kg,Grocery,Aashirvaad,82758.9,Y
+PRD01054,Whirlpool Mixer Grinder,Home Appliances,Whirlpool,88116.79,Y
+PRD01055,Lakme Face Moisturizer,Beauty & Personal Care,Mamaearth,8713.65,Y
+PRD01056,Nivea Body Lotion,Beauty & Personal Care,Mamaearth,55975.99,Y
+PRD01057,Prestige Refrigerator,Home Appliances,Samsung,75520.22,Y
+PRD01058,Amul Toor Dal 1kg,Grocery,Amul,46443.1,Y
+PRD01059,Realme Bluetooth Earbuds,Mobiles & Accessories,OnePlus,37395.13,Y
+PRD01060,HP MacBook Air,Laptops,HP,71501.37,Y
+PRD01061,Oxford The Alchemist,Books,Oxford,84237.24,Y
+PRD01062,Tata Sampann Basmati Rice 5kg,Grocery,Amul,37009.95,Y
+PRD01063,Samsung Bluetooth Earbuds,Mobiles & Accessories,Apple,27025.03,Y
+PRD01064,Oxford Python Programming,Books,Rupa,73052.43,Y
+PRD01065,Amul Organic Honey 500g,Grocery,Amul,79793.16,Y
+PRD01066,Dove Sunflower Oil 1L,Grocery,Amul,94806.64,Y
+PRD01067,Aashirvaad Almonds 500g,Grocery,Aashirvaad,48607.24,Y
+PRD01068,Puma Casual Shirt,Fashion,Biba,17152.59,Y
+PRD01069,Prestige Refrigerator,Home Appliances,Samsung,35425.33,Y
+PRD01070,Lakme Face Wash,Beauty & Personal Care,Lakme,21716.29,Y
+PRD01071,Nivea Body Lotion,Beauty & Personal Care,Maybelline,9046.63,Y
+PRD01072,Nike Football,Sports & Fitness,Boldfit,52599.3,Y
+PRD01073,Boldfit Badminton Racket,Sports & Fitness,Decathlon,57173.92,Y
+PRD01074,Nike Denim Jeans,Fashion,Nike,81882.8,Y
+PRD01075,Apple Pavilion Laptop,Laptops,Lenovo,40929.32,Y
+PRD01076,Decathlon Dumbbell Set,Sports & Fitness,Nike,54656.61,Y
+PRD01077,Decathlon Dumbbell Set,Sports & Fitness,Puma,62972.1,Y
+PRD01078,Nike Running Shoes,Fashion,Levi's,82413.16,Y
+PRD01079,Nike Football,Sports & Fitness,Boldfit,72996.98,Y
+PRD01080,Aashirvaad Basmati Rice 5kg,Grocery,Fortune,69058.49,Y
+PRD01081,Rupa Python Programming,Books,HarperCollins,12312.9,Y
+PRD01082,Dell Inspiron Laptop,Laptops,Apple,44147.86,Y
+PRD01083,Yonex Yoga Mat,Sports & Fitness,Nike,29768.96,Y
+PRD01084,Lakme Hair Oil,Beauty & Personal Care,Maybelline,82253.03,Y
+PRD01085,Nike Badminton Racket,Sports & Fitness,Decathlon,74554.13,Y
+PRD01086,Dove Sunflower Oil 1L,Grocery,Fortune,60863.06,Y
+PRD01087,Tata Sampann Basmati Rice 5kg,Grocery,Amul,35039.99,Y
+PRD01088,Amul Basmati Rice 5kg,Grocery,Fortune,6341.7,Y
+PRD01089,Decathlon Cricket Bat,Sports & Fitness,Yonex,2202.63,Y
+PRD01090,Nivea Shampoo 650ml,Beauty & Personal Care,Maybelline,58815.03,Y
+PRD01091,Adidas Denim Jeans,Fashion,Puma,2427.45,Y
+PRD01092,Nike Denim Jeans,Fashion,Nike,23138.75,Y
+PRD01093,Apple Inspiron Laptop,Laptops,Lenovo,56994.04,Y
+PRD01094,Nike Denim Jeans,Fashion,Puma,3624.92,Y
+PRD01095,Xiaomi iPhone,Mobiles & Accessories,Apple,49597.87,Y
+PRD01096,HarperCollins The Alchemist,Books,Scholastic,60142.44,Y
+PRD01097,Samsung Refrigerator,Home Appliances,Samsung,73902.63,Y
+PRD01098,Nike Cricket Bat,Sports & Fitness,Nike,77853.83,Y
+PRD01099,Samsung LED Television,Home Appliances,Samsung,27000.72,Y
+PRD01100,Himalaya Body Lotion,Beauty & Personal Care,Himalaya,59799.13,Y
+PRD01101,Aashirvaad Basmati Rice 5kg,Grocery,Dove,88459.46,Y
+PRD01102,Lenovo VivoBook Laptop,Laptops,HP,55035.11,Y
+PRD01103,Puma Badminton Racket,Sports & Fitness,Yonex,772.48,Y
+PRD01104,LG Steam Iron,Home Appliances,Samsung,72176.16,Y
+PRD01105,Apple Pavilion Laptop,Laptops,HP,16982.66,N
+PRD01106,Biba Women's Kurta,Fashion,Adidas,50564.1,Y
+PRD01107,Lakme Face Moisturizer,Beauty & Personal Care,Maybelline,90920.33,Y
+PRD01108,Xiaomi Galaxy Smartphone,Mobiles & Accessories,Xiaomi,93571.12,Y
+PRD01109,Apple Protective Phone Case,Mobiles & Accessories,Xiaomi,29523.33,Y
+PRD01110,Biba Denim Jeans,Fashion,Levi's,6616.9,Y
+PRD01111,Lenovo Inspiron Laptop,Laptops,Dell,39979.67,N
+PRD01112,LG LED Television,Home Appliances,Whirlpool,47286.11,Y
+PRD01113,Maybelline Shampoo 650ml,Beauty & Personal Care,Mamaearth,39912.2,Y
+PRD01114,ASUS MacBook Air,Laptops,Lenovo,16603.61,Y
+PRD01115,Fortune Organic Honey 500g,Grocery,Tata Sampann,27851.95,Y
+PRD01116,Whirlpool Mixer Grinder,Home Appliances,Philips,89353.51,Y
+PRD01117,Prestige Steam Iron,Home Appliances,LG,11207.34,Y
+PRD01118,Apple Inspiron Laptop,Laptops,Dell,12384.72,Y
+PRD01119,Puma Badminton Racket,Sports & Fitness,Nike,44173.47,Y
+PRD01120,Nike Running Shoes,Fashion,Biba,30246.8,Y
+PRD01121,ASUS MacBook Air,Laptops,Dell,80921.04,Y
+PRD01122,Whirlpool Steam Iron,Home Appliances,Prestige,16810.77,Y
+PRD01123,Nike Dumbbell Set,Sports & Fitness,Yonex,53460.69,Y
+PRD01124,OnePlus Redmi Smartphone,Mobiles & Accessories,Apple,41250.47,Y
+PRD01125,Levi's Running Shoes,Fashion,Puma,25679.41,Y
+PRD01126,Samsung Fast Charger,Mobiles & Accessories,Samsung,37278.19,Y
+PRD01127,Mamaearth Face Wash,Beauty & Personal Care,Nivea,9861.4,Y
+PRD01128,Amul Whole Wheat Atta 5kg,Grocery,Dove,5752.1,Y
+PRD01129,Nivea Face Moisturizer,Beauty & Personal Care,Lakme,86909.63,Y
+PRD01130,HarperCollins The Alchemist,Books,Scholastic,78794.55,Y
+PRD01131,Decathlon Football,Sports & Fitness,Nike,31568.76,Y
+PRD01132,Lenovo Wireless Mouse,Laptops,Dell,8915.31,Y
+PRD01133,Puma Women's Kurta,Fashion,Adidas,8737.29,Y
+PRD01134,HarperCollins  ikigai,Books,Oxford,6303.45,Y
+PRD01135,Himalaya Sunscreen SPF 50,Beauty & Personal Care,Nivea,5456.42,Y
+PRD01136,Apple MacBook Air,Laptops,HP,51919.91,Y
+PRD01137,ASUS Inspiron Laptop,Laptops,HP,12889.69,Y
+PRD01138,Decathlon Football,Sports & Fitness,Boldfit,22678.91,Y
+PRD01139,ASUS Inspiron Laptop,Laptops,Dell,20272.02,Y
+PRD01140,Biba Backpack,Fashion,Adidas,58141.55,Y
+PRD01141,Yonex Football,Sports & Fitness,Nike,47038.99,Y
+PRD01142,OnePlus Fast Charger,Mobiles & Accessories,Samsung,86326.83,Y
+PRD01143,Aashirvaad Toor Dal 1kg,Grocery,Dove,22512.0,N
+PRD01144,Boldfit Yoga Mat,Sports & Fitness,Nike,68805.73,Y
+PRD01145,Aashirvaad Organic Honey 500g,Grocery,Fortune,69929.31,Y
+PRD01146,Biba Casual Shirt,Fashion,Biba,25467.16,Y
+PRD01147,OnePlus iPhone,Mobiles & Accessories,Realme,83804.67,Y
+PRD01148,Aashirvaad Toor Dal 1kg,Grocery,Dove,67332.11,Y
+PRD01149,Nike Fitness Band,Sports & Fitness,Puma,68779.24,Y
+PRD01150,Boldfit Badminton Racket,Sports & Fitness,Yonex,4278.63,Y
+PRD01151,Samsung iPhone,Mobiles & Accessories,OnePlus,3891.23,Y
+PRD01152,Prestige LED Television,Home Appliances,Prestige,44812.62,Y
+PRD01153,Mamaearth Shampoo 650ml,Beauty & Personal Care,Himalaya,33682.61,Y
+PRD01154,Nivea Sunscreen SPF 50,Beauty & Personal Care,Maybelline,743.78,Y
+PRD01155,Amul Whole Wheat Atta 5kg,Grocery,Amul,67816.94,Y
+PRD01156,Dell Pavilion Laptop,Laptops,Lenovo,66958.21,Y
+PRD01157,OnePlus Bluetooth Earbuds,Mobiles & Accessories,Samsung,55244.06,Y
+PRD01158,Mamaearth Shampoo 650ml,Beauty & Personal Care,Nivea,28014.05,Y
+PRD01159,Samsung Nord Smartphone,Mobiles & Accessories,OnePlus,30038.59,Y
+PRD01160,ASUS IdeaPad Laptop,Laptops,Dell,62589.1,Y
+PRD01161,Puma Badminton Racket,Sports & Fitness,Decathlon,93304.94,Y
+PRD01162,Maybelline Body Lotion,Beauty & Personal Care,Mamaearth,75493.13,Y
+PRD01163,Fortune Whole Wheat Atta 5kg,Grocery,Tata Sampann,31146.22,Y
+PRD01164,ASUS Inspiron Laptop,Laptops,Apple,1039.58,Y
+PRD01165,Biba Casual Shirt,Fashion,Levi's,68468.38,N
+PRD01166,Dell MacBook Air,Laptops,Dell,42186.16,Y
+PRD01167,Boldfit Badminton Racket,Sports & Fitness,Boldfit,78119.75,Y
+PRD01168,Adidas Women's Kurta,Fashion,Nike,42016.17,Y
+PRD01169,Levi's Denim Jeans,Fashion,Biba,11894.38,Y
+PRD01170,Oxford Atomic Habits,Books,Rupa,67009.48,Y
+PRD01171,Nivea Sunscreen SPF 50,Beauty & Personal Care,Himalaya,17237.35,Y
+PRD01172,Apple VivoBook Laptop,Laptops,Dell,62052.9,Y
+PRD01173,Nivea Face Wash,Beauty & Personal Care,Nivea,43267.2,Y
+PRD01174,Rupa Wings of Fire,Books,Rupa,59339.79,Y
+PRD01175,LG LED Television,Home Appliances,Philips,46960.56,Y
+PRD01176,Philips Steam Iron,Home Appliances,Samsung,48772.7,Y
+PRD01177,Nike Backpack,Fashion,Nike,76640.87,Y
+PRD01178,Samsung iPhone,Mobiles & Accessories,Samsung,77180.69,Y
+PRD01179,Dove Basmati Rice 5kg,Grocery,Fortune,28833.88,Y
+PRD01180,Adidas Denim Jeans,Fashion,Biba,25381.94,Y
+PRD01181,Nike Denim Jeans,Fashion,Nike,48721.38,Y
+PRD01182,ASUS Inspiron Laptop,Laptops,HP,54053.53,Y
+PRD01183,Maybelline Sunscreen SPF 50,Beauty & Personal Care,Mamaearth,49561.59,Y
+PRD01184,Rupa The Psychology of Money,Books,HarperCollins,66866.81,Y
+PRD01185,LG Front Load Washing Machine,Home Appliances,LG,53253.24,Y
+PRD01186,Tata Sampann Toor Dal 1kg,Grocery,Tata Sampann,68245.69,Y
+PRD01187,Prestige Front Load Washing Machine,Home Appliances,Samsung,30049.11,N
+PRD01188,OnePlus Bluetooth Earbuds,Mobiles & Accessories,Samsung,5983.5,Y
+PRD01189,Tata Sampann Basmati Rice 5kg,Grocery,Amul,78656.16,Y
+PRD01190,Tata Sampann Basmati Rice 5kg,Grocery,Aashirvaad,13326.01,Y
+PRD01191,Samsung Steam Iron,Home Appliances,Prestige,40144.69,Y
+PRD01192,Nike Denim Jeans,Fashion,Nike,79015.76,Y
+PRD01193,HarperCollins Atomic Habits,Books,Rupa,93078.86,Y
+PRD01194,Nivea Face Moisturizer,Beauty & Personal Care,Lakme,2668.93,Y
+PRD01195,Whirlpool LED Television,Home Appliances,LG,10951.63,Y
+PRD01196,Philips Refrigerator,Home Appliances,Samsung,94654.11,Y
+PRD01197,Mamaearth Shampoo 650ml,Beauty & Personal Care,Lakme,76821.87,Y
+PRD01198,Philips Mixer Grinder,Home Appliances,Prestige,80487.0,Y
+PRD01199,Xiaomi Redmi Smartphone,Mobiles & Accessories,Realme,53514.18,Y
+PRD01200,HarperCollins Python Programming,Books,HarperCollins,14229.21,Y
+PRD01201,Penguin The Psychology of Money,Books,Rupa,48845.96,Y
+PRD01202,Apple MacBook Air,Laptops,ASUS,56304.42,Y
+PRD01203,HP Inspiron Laptop,Laptops,Apple,67348.56,Y
+PRD01204,Philips Steam Iron,Home Appliances,Prestige,13379.23,Y
+PRD01205,Mamaearth Shampoo 650ml,Beauty & Personal Care,Maybelline,30317.03,Y
+PRD01206,Mamaearth Face Moisturizer,Beauty & Personal Care,Himalaya,87222.06,Y
+PRD01207,Boldfit Fitness Band,Sports & Fitness,Boldfit,50903.43,Y
+PRD01208,Rupa Python Programming,Books,Scholastic,88217.33,Y
+PRD01209,Dell IdeaPad Laptop,Laptops,ASUS,13860.29,Y
+PRD01210,Nike Yoga Mat,Sports & Fitness,Puma,49218.27,Y
+PRD01211,Prestige Mixer Grinder,Home Appliances,Prestige,16512.34,Y
+PRD01212,Samsung Galaxy Smartphone,Mobiles & Accessories,OnePlus,2704.38,Y
+PRD01213,Scholastic Wings of Fire,Books,Penguin,24446.95,Y
+PRD01214,Biba Denim Jeans,Fashion,Puma,67453.24,Y
+PRD01215,Nike Running Shoes,Fashion,Puma,21835.03,Y
+PRD01216,Himalaya Body Lotion,Beauty & Personal Care,Lakme,25583.16,Y
+PRD01217,Levi's Casual Shirt,Fashion,Levi's,72704.45,Y
+PRD01218,Biba Cotton T-Shirt,Fashion,Levi's,84394.91,N
+PRD01219,Rupa Atomic Habits,Books,Oxford,16272.15,N
+PRD01220,Philips Front Load Washing Machine,Home Appliances,Philips,24019.28,Y
+PRD01221,Apple VivoBook Laptop,Laptops,ASUS,23163.3,Y
+PRD01222,Puma Denim Jeans,Fashion,Levi's,71487.36,N
+PRD01223,Apple iPhone,Mobiles & Accessories,Samsung,49327.31,Y
+PRD01224,Fortune Sunflower Oil 1L,Grocery,Amul,42405.47,Y
+PRD01225,Samsung Steam Iron,Home Appliances,Philips,14023.62,Y
+PRD01226,Rupa Atomic Habits,Books,Scholastic,59263.46,Y
+PRD01227,Samsung Steam Iron,Home Appliances,Whirlpool,83340.75,Y
+PRD01228,Puma Denim Jeans,Fashion,Biba,14039.65,Y
+PRD01229,Dell Wireless Mouse,Laptops,ASUS,20925.47,Y
+PRD01230,Samsung Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,74632.43,Y
+PRD01231,Decathlon Football,Sports & Fitness,Boldfit,58066.93,Y
+PRD01232,Puma Fitness Band,Sports & Fitness,Nike,8645.46,Y
+PRD01233,Tata Sampann Almonds 500g,Grocery,Tata Sampann,16689.37,Y
+PRD01234,Dell Inspiron Laptop,Laptops,Dell,3647.41,Y
+PRD01235,Samsung Nord Smartphone,Mobiles & Accessories,OnePlus,62732.44,Y
+PRD01236,Fortune Whole Wheat Atta 5kg,Grocery,Aashirvaad,32444.75,Y
+PRD01237,ASUS Wireless Mouse,Laptops,ASUS,33193.81,Y
+PRD01238,Prestige Air Fryer,Home Appliances,Prestige,1826.12,Y
+PRD01239,Dove Sunflower Oil 1L,Grocery,Amul,28759.86,Y
+PRD01240,Philips Refrigerator,Home Appliances,Philips,73563.38,Y
+PRD01241,Lakme Face Moisturizer,Beauty & Personal Care,Mamaearth,25196.62,Y
+PRD01242,Dove Toor Dal 1kg,Grocery,Amul,67872.66,Y
+PRD01243,Lenovo MacBook Air,Laptops,HP,24118.76,Y
+PRD01244,Yonex Dumbbell Set,Sports & Fitness,Decathlon,47730.83,Y
+PRD01245,Yonex Dumbbell Set,Sports & Fitness,Boldfit,94125.61,Y
+PRD01246,Biba Denim Jeans,Fashion,Biba,14585.46,Y
+PRD01247,Whirlpool Refrigerator,Home Appliances,Philips,30528.12,N
+PRD01248,Apple Nord Smartphone,Mobiles & Accessories,Apple,45698.35,Y
+PRD01249,Aashirvaad Almonds 500g,Grocery,Fortune,24130.27,Y
+PRD01250,Yonex Badminton Racket,Sports & Fitness,Yonex,64823.71,Y
+PRD01251,Mamaearth Body Lotion,Beauty & Personal Care,Maybelline,29850.04,Y
+PRD01252,ASUS VivoBook Laptop,Laptops,Apple,32610.08,Y
+PRD01253,Samsung Mixer Grinder,Home Appliances,Samsung,11085.99,Y
+PRD01254,Oxford Python Programming,Books,Scholastic,13572.9,Y
+PRD01255,Yonex Badminton Racket,Sports & Fitness,Puma,15051.78,Y
+PRD01256,OnePlus Nord Smartphone,Mobiles & Accessories,OnePlus,10569.69,Y
+PRD01257,Prestige LED Television,Home Appliances,LG,78856.57,Y
+PRD01258,Rupa The Psychology of Money,Books,Oxford,9341.19,Y
+PRD01259,Nike Football,Sports & Fitness,Yonex,14001.03,N
+PRD01260,Nike Women's Kurta,Fashion,Puma,12361.42,Y
+PRD01261,Yonex Yoga Mat,Sports & Fitness,Nike,32134.17,Y
+PRD01262,Apple Bluetooth Earbuds,Mobiles & Accessories,Samsung,3858.33,Y
+PRD01263,HarperCollins The Psychology of Money,Books,Penguin,20033.97,Y
+PRD01264,Oxford Python Programming,Books,Penguin,42999.21,Y
+PRD01265,HP IdeaPad Laptop,Laptops,Lenovo,67108.98,Y
+PRD01266,HarperCollins Wings of Fire,Books,Penguin,76135.19,Y
+PRD01267,OnePlus Protective Phone Case,Mobiles & Accessories,Xiaomi,56400.28,Y
+PRD01268,Yonex Cricket Bat,Sports & Fitness,Decathlon,76194.27,Y
+PRD01269,Whirlpool Refrigerator,Home Appliances,Samsung,75333.88,Y
+PRD01270,Prestige Refrigerator,Home Appliances,Philips,35132.6,Y
+PRD01271,HP IdeaPad Laptop,Laptops,Apple,41572.65,Y
+PRD01272,Whirlpool Refrigerator,Home Appliances,LG,80373.49,Y
+PRD01273,HarperCollins Python Programming,Books,Scholastic,25009.69,Y
+PRD01274,Samsung Front Load Washing Machine,Home Appliances,Philips,24602.52,N
+PRD01275,Scholastic Atomic Habits,Books,Rupa,25121.36,Y
+PRD01276,Nivea Sunscreen SPF 50,Beauty & Personal Care,Maybelline,25191.33,Y
+PRD01277,Yonex Fitness Band,Sports & Fitness,Puma,57128.18,Y
+PRD01278,Puma Yoga Mat,Sports & Fitness,Yonex,75395.35,Y
+PRD01279,Realme Redmi Smartphone,Mobiles & Accessories,Realme,64601.07,Y
+PRD01280,HP VivoBook Laptop,Laptops,ASUS,55419.33,Y
+PRD01281,Biba Running Shoes,Fashion,Adidas,94544.84,Y
+PRD01282,OnePlus Fast Charger,Mobiles & Accessories,Realme,15705.74,Y
+PRD01283,Mamaearth Body Lotion,Beauty & Personal Care,Maybelline,54766.97,Y
+PRD01284,Whirlpool Refrigerator,Home Appliances,Philips,54660.23,Y
+PRD01285,Fortune Sunflower Oil 1L,Grocery,Amul,57560.42,Y
+PRD01286,Apple MacBook Air,Laptops,HP,59309.05,Y
+PRD01287,Fortune Whole Wheat Atta 5kg,Grocery,Dove,40933.64,N
+PRD01288,ASUS Wireless Mouse,Laptops,Dell,24765.92,Y
+PRD01289,Boldfit Badminton Racket,Sports & Fitness,Puma,64607.38,Y
+PRD01290,Nike Denim Jeans,Fashion,Adidas,33745.18,Y
+PRD01291,Xiaomi Galaxy Smartphone,Mobiles & Accessories,Samsung,20037.19,Y
+PRD01292,ASUS Inspiron Laptop,Laptops,ASUS,67637.78,Y
+PRD01293,Boldfit Yoga Mat,Sports & Fitness,Yonex,70752.01,Y
+PRD01294,Fortune Almonds 500g,Grocery,Aashirvaad,38049.04,Y
+PRD01295,Philips LED Television,Home Appliances,Philips,64801.17,Y
+PRD01296,Puma Badminton Racket,Sports & Fitness,Nike,27701.31,Y
+PRD01297,Himalaya Face Moisturizer,Beauty & Personal Care,Lakme,8864.55,Y
+PRD01298,Dove Almonds 500g,Grocery,Amul,74492.92,Y
+PRD01299,Lenovo IdeaPad Laptop,Laptops,HP,36009.31,Y
+PRD01300,Philips Mixer Grinder,Home Appliances,Whirlpool,11517.33,Y
+PRD01301,Apple Wireless Mouse,Laptops,HP,43691.56,Y
+PRD01302,Amul Organic Honey 500g,Grocery,Tata Sampann,39174.49,Y
+PRD01303,Philips Refrigerator,Home Appliances,Philips,21692.23,Y
+PRD01304,LG Steam Iron,Home Appliances,Whirlpool,39240.72,Y
+PRD01305,Scholastic The Alchemist,Books,Oxford,71465.77,Y
+PRD01306,Levi's Backpack,Fashion,Biba,71312.87,Y
+PRD01307,Adidas Denim Jeans,Fashion,Adidas,55625.3,Y
+PRD01308,Xiaomi Protective Phone Case,Mobiles & Accessories,Apple,5505.31,Y
+PRD01309,HP Pavilion Laptop,Laptops,Lenovo,45602.15,Y
+PRD01310,Scholastic Atomic Habits,Books,Scholastic,20067.19,Y
+PRD01311,Decathlon Dumbbell Set,Sports & Fitness,Decathlon,15908.65,Y
+PRD01312,Levi's Cotton T-Shirt,Fashion,Puma,8824.57,N
+PRD01313,Puma Yoga Mat,Sports & Fitness,Puma,30270.22,Y
+PRD01314,Tata Sampann Basmati Rice 5kg,Grocery,Amul,6089.14,Y
+PRD01315,Fortune Whole Wheat Atta 5kg,Grocery,Aashirvaad,27939.32,Y
+PRD01316,Xiaomi Nord Smartphone,Mobiles & Accessories,Xiaomi,93847.92,Y
+PRD01317,Lenovo Inspiron Laptop,Laptops,HP,21995.39,Y
+PRD01318,Apple Wireless Mouse,Laptops,Lenovo,81093.23,Y
+PRD01319,Penguin The Psychology of Money,Books,HarperCollins,40281.79,Y
+PRD01320,Decathlon Badminton Racket,Sports & Fitness,Boldfit,16150.24,Y
+PRD01321,Nike Cotton T-Shirt,Fashion,Nike,20147.75,Y
+PRD01322,Himalaya Face Moisturizer,Beauty & Personal Care,Himalaya,65815.4,Y
+PRD01323,HP Pavilion Laptop,Laptops,HP,74911.65,Y
+PRD01324,Scholastic The Alchemist,Books,Oxford,55766.59,Y
+PRD01325,Adidas Casual Shirt,Fashion,Biba,18044.02,Y
+PRD01326,Fortune Basmati Rice 5kg,Grocery,Amul,68746.98,Y
+PRD01327,Dell VivoBook Laptop,Laptops,ASUS,58721.92,Y
+PRD01328,Puma Casual Shirt,Fashion,Adidas,10948.28,Y
+PRD01329,Realme Fast Charger,Mobiles & Accessories,Xiaomi,19176.61,Y
+PRD01330,Amul Basmati Rice 5kg,Grocery,Dove,37719.44,Y
+PRD01331,Biba Running Shoes,Fashion,Nike,5637.6,Y
+PRD01332,Yonex Fitness Band,Sports & Fitness,Puma,26418.03,Y
+PRD01333,Xiaomi Redmi Smartphone,Mobiles & Accessories,Realme,10886.94,Y
+PRD01334,HP MacBook Air,Laptops,ASUS,49571.63,Y
+PRD01335,Nike Women's Kurta,Fashion,Biba,48934.78,Y
+PRD01336,Mamaearth Face Moisturizer,Beauty & Personal Care,Mamaearth,77662.19,Y
+PRD01337,Tata Sampann Almonds 500g,Grocery,Amul,93818.0,Y
+PRD01338,Realme Redmi Smartphone,Mobiles & Accessories,OnePlus,84289.21,Y
+PRD01339,Himalaya Body Lotion,Beauty & Personal Care,Mamaearth,47710.45,Y
+PRD01340,Realme iPhone,Mobiles & Accessories,Realme,58470.28,Y
+PRD01341,Samsung LED Television,Home Appliances,Prestige,19662.58,Y
+PRD01342,HP Inspiron Laptop,Laptops,Dell,43078.91,Y
+PRD01343,Philips Front Load Washing Machine,Home Appliances,Philips,70633.81,Y
+PRD01344,Prestige LED Television,Home Appliances,LG,55837.15,Y
+PRD01345,Yonex Football,Sports & Fitness,Boldfit,53303.78,Y
+PRD01346,Maybelline Hair Oil,Beauty & Personal Care,Nivea,22418.99,Y
+PRD01347,OnePlus iPhone,Mobiles & Accessories,Realme,11607.46,Y
+PRD01348,Samsung Protective Phone Case,Mobiles & Accessories,OnePlus,18408.44,Y
+PRD01349,Samsung Redmi Smartphone,Mobiles & Accessories,Realme,50705.27,Y
+PRD01350,Himalaya Body Lotion,Beauty & Personal Care,Lakme,6249.89,Y
+PRD01351,Nike Badminton Racket,Sports & Fitness,Nike,78357.45,Y
+PRD01352,OnePlus Fast Charger,Mobiles & Accessories,Samsung,64301.84,Y
+PRD01353,Nike Women's Kurta,Fashion,Levi's,14118.09,Y
+PRD01354,Biba Denim Jeans,Fashion,Puma,67687.38,Y
+PRD01355,Philips Front Load Washing Machine,Home Appliances,Philips,93180.26,N
+PRD01356,Dove Almonds 500g,Grocery,Dove,70977.57,Y
+PRD01357,Fortune Organic Honey 500g,Grocery,Dove,72701.81,N
+PRD01358,Penguin The Alchemist,Books,Oxford,65550.52,Y
+PRD01359,Realme Redmi Smartphone,Mobiles & Accessories,Apple,87469.76,Y
+PRD01360,Mamaearth Sunscreen SPF 50,Beauty & Personal Care,Mamaearth,19838.48,Y
+PRD01361,Samsung Air Fryer,Home Appliances,Prestige,36095.64,Y
+PRD01362,Prestige LED Television,Home Appliances,Samsung,47695.48,Y
+PRD01363,Realme iPhone,Mobiles & Accessories,Xiaomi,6066.58,Y
+PRD01364,Puma Cricket Bat,Sports & Fitness,Decathlon,5872.29,Y
+PRD01365,Whirlpool LED Television,Home Appliances,LG,27613.86,Y
+PRD01366,Nike Casual Shirt,Fashion,Adidas,77428.6,Y
+PRD01367,Whirlpool Steam Iron,Home Appliances,Samsung,31937.1,Y
+PRD01368,Philips Refrigerator,Home Appliances,LG,16644.7,Y
+PRD01369,Levi's Backpack,Fashion,Nike,36754.06,Y
+PRD01370,Dell IdeaPad Laptop,Laptops,ASUS,33941.83,Y
+PRD01371,Xiaomi Bluetooth Earbuds,Mobiles & Accessories,Samsung,89802.27,Y
+PRD01372,Biba Women's Kurta,Fashion,Adidas,34002.73,Y
+PRD01373,Scholastic The Psychology of Money,Books,Penguin,56900.55,Y
+PRD01374,Scholastic The Psychology of Money,Books,Scholastic,24359.71,Y
+PRD01375,Biba Backpack,Fashion,Biba,28532.38,N
+PRD01376,Amul Almonds 500g,Grocery,Tata Sampann,76622.69,Y
+PRD01377,Lakme Body Lotion,Beauty & Personal Care,Himalaya,79116.79,Y
+PRD01378,Aashirvaad Almonds 500g,Grocery,Tata Sampann,87683.83,Y
+PRD01379,LG Mixer Grinder,Home Appliances,Prestige,32885.96,Y
+PRD01380,Oxford Python Programming,Books,Rupa,18760.87,Y
+PRD01381,Levi's Women's Kurta,Fashion,Levi's,75472.14,Y
+PRD01382,Nike Yoga Mat,Sports & Fitness,Boldfit,39606.09,Y
+PRD01383,Mamaearth Hair Oil,Beauty & Personal Care,Maybelline,31382.88,Y
+PRD01384,Decathlon Fitness Band,Sports & Fitness,Yonex,15355.43,Y
+PRD01385,Dove Almonds 500g,Grocery,Aashirvaad,25151.52,Y
+PRD01386,Rupa The Psychology of Money,Books,Rupa,23228.48,Y
+PRD01387,Nike Backpack,Fashion,Biba,65949.11,Y
+PRD01388,Maybelline Face Wash,Beauty & Personal Care,Nivea,25082.69,Y
+PRD01389,Puma Fitness Band,Sports & Fitness,Nike,83713.56,Y
+PRD01390,Xiaomi Bluetooth Earbuds,Mobiles & Accessories,OnePlus,81800.37,Y
+PRD01391,Lakme Sunscreen SPF 50,Beauty & Personal Care,Mamaearth,85150.73,Y
+PRD01392,Tata Sampann Whole Wheat Atta 5kg,Grocery,Fortune,11537.17,Y
+PRD01393,Nike Women's Kurta,Fashion,Biba,60806.55,Y
+PRD01394,Mamaearth Body Lotion,Beauty & Personal Care,Lakme,10813.11,Y
+PRD01395,Tata Sampann Basmati Rice 5kg,Grocery,Aashirvaad,11574.81,Y
+PRD01396,Amul Toor Dal 1kg,Grocery,Aashirvaad,62178.17,Y
+PRD01397,Puma Backpack,Fashion,Adidas,84325.42,Y
+PRD01398,Decathlon Football,Sports & Fitness,Yonex,85071.54,Y
+PRD01399,HarperCollins Atomic Habits,Books,HarperCollins,51784.56,Y
+PRD01400,Levi's Denim Jeans,Fashion,Nike,82211.71,Y
+PRD01401,HP Pavilion Laptop,Laptops,Dell,14277.42,Y
+PRD01402,Apple Wireless Mouse,Laptops,Lenovo,54756.18,Y
+PRD01403,Levi's Women's Kurta,Fashion,Nike,45383.51,Y
+PRD01404,OnePlus Protective Phone Case,Mobiles & Accessories,Apple,88990.31,Y
+PRD01405,LG Front Load Washing Machine,Home Appliances,Samsung,90606.48,Y
+PRD01406,Mamaearth Body Lotion,Beauty & Personal Care,Maybelline,71467.33,Y
+PRD01407,ASUS MacBook Air,Laptops,Apple,14992.72,Y
+PRD01408,Himalaya Face Wash,Beauty & Personal Care,Nivea,52071.02,Y
+PRD01409,Puma Casual Shirt,Fashion,Biba,38460.03,N
+PRD01410,Whirlpool Front Load Washing Machine,Home Appliances,Samsung,87586.59,Y
+PRD01411,OnePlus Galaxy Smartphone,Mobiles & Accessories,Apple,31126.43,Y
+PRD01412,Penguin Atomic Habits,Books,HarperCollins,83587.58,N
+PRD01413,Tata Sampann Toor Dal 1kg,Grocery,Tata Sampann,28032.55,Y
+PRD01414,Puma Yoga Mat,Sports & Fitness,Yonex,26031.95,Y
+PRD01415,Dell IdeaPad Laptop,Laptops,HP,76856.49,Y
+PRD01416,Mamaearth Face Moisturizer,Beauty & Personal Care,Lakme,36716.78,Y
+PRD01417,Mamaearth Hair Oil,Beauty & Personal Care,Nivea,314.05,Y
+PRD01418,Yonex Cricket Bat,Sports & Fitness,Nike,51592.96,Y
+PRD01419,Dove Toor Dal 1kg,Grocery,Aashirvaad,78389.63,Y
+PRD01420,Aashirvaad Almonds 500g,Grocery,Aashirvaad,41662.56,Y
+PRD01421,Scholastic Wings of Fire,Books,Oxford,91081.03,Y
+PRD01422,Oxford The Alchemist,Books,Penguin,53052.4,Y
+PRD01423,Oxford Atomic Habits,Books,Penguin,55063.48,Y
+PRD01424,HarperCollins Atomic Habits,Books,HarperCollins,69945.54,Y
+PRD01425,Himalaya Face Moisturizer,Beauty & Personal Care,Maybelline,65822.76,Y
+PRD01426,Tata Sampann Almonds 500g,Grocery,Tata Sampann,32981.75,Y
+PRD01427,Xiaomi Bluetooth Earbuds,Mobiles & Accessories,Apple,80819.99,Y
+PRD01428,Puma Badminton Racket,Sports & Fitness,Decathlon,56303.9,Y
+PRD01429,Rupa Python Programming,Books,Rupa,59549.47,Y
+PRD01430,Apple VivoBook Laptop,Laptops,ASUS,32889.41,Y
+PRD01431,Levi's Cotton T-Shirt,Fashion,Levi's,72863.65,Y
+PRD01432,Philips Steam Iron,Home Appliances,Samsung,37991.45,Y
+PRD01433,Amul Toor Dal 1kg,Grocery,Amul,6670.26,Y
+PRD01434,Yonex Badminton Racket,Sports & Fitness,Yonex,34224.77,Y
+PRD01435,Prestige Mixer Grinder,Home Appliances,LG,19399.12,Y
+PRD01436,Xiaomi Nord Smartphone,Mobiles & Accessories,Apple,28319.93,Y
+PRD01437,Oxford Atomic Habits,Books,Rupa,47494.16,Y
+PRD01438,Samsung Nord Smartphone,Mobiles & Accessories,OnePlus,83799.85,Y
+PRD01439,Puma Backpack,Fashion,Adidas,48868.11,Y
+PRD01440,Levi's Women's Kurta,Fashion,Levi's,47162.5,Y
+PRD01441,Nivea Shampoo 650ml,Beauty & Personal Care,Mamaearth,5427.93,Y
+PRD01442,Aashirvaad Organic Honey 500g,Grocery,Tata Sampann,4322.87,Y
+PRD01443,Oxford  ikigai,Books,HarperCollins,83930.58,Y
+PRD01444,HarperCollins The Alchemist,Books,Oxford,13444.77,Y
+PRD01445,Dell Pavilion Laptop,Laptops,ASUS,83327.49,Y
+PRD01446,Apple IdeaPad Laptop,Laptops,Apple,33822.81,Y
+PRD01447,OnePlus Galaxy Smartphone,Mobiles & Accessories,Realme,13894.7,Y
+PRD01448,Amul Basmati Rice 5kg,Grocery,Fortune,66532.0,Y
+PRD01449,OnePlus Protective Phone Case,Mobiles & Accessories,Samsung,18853.1,Y
+PRD01450,Mamaearth Hair Oil,Beauty & Personal Care,Maybelline,12437.66,Y
+PRD01451,Realme Redmi Smartphone,Mobiles & Accessories,Xiaomi,28698.02,Y
+PRD01452,ASUS IdeaPad Laptop,Laptops,Lenovo,64503.79,Y
+PRD01453,OnePlus Nord Smartphone,Mobiles & Accessories,Samsung,7843.02,Y
+PRD01454,Philips Mixer Grinder,Home Appliances,Whirlpool,27041.6,Y
+PRD01455,Aashirvaad Sunflower Oil 1L,Grocery,Amul,11072.75,Y
+PRD01456,Nivea Face Moisturizer,Beauty & Personal Care,Himalaya,89652.54,N
+PRD01457,Biba Denim Jeans,Fashion,Nike,94404.76,Y
+PRD01458,Rupa Wings of Fire,Books,Penguin,32445.05,Y
+PRD01459,Nike Yoga Mat,Sports & Fitness,Decathlon,25284.62,Y
+PRD01460,Aashirvaad Whole Wheat Atta 5kg,Grocery,Amul,994.86,Y
+PRD01461,Puma Football,Sports & Fitness,Boldfit,91930.09,Y
+PRD01462,Rupa The Psychology of Money,Books,Scholastic,87600.2,Y
+PRD01463,Biba Women's Kurta,Fashion,Nike,16329.34,Y
+PRD01464,Adidas Denim Jeans,Fashion,Biba,18326.47,Y
+PRD01465,ASUS Pavilion Laptop,Laptops,HP,77447.15,Y
+PRD01466,Nike Dumbbell Set,Sports & Fitness,Puma,50524.15,Y
+PRD01467,Scholastic Wings of Fire,Books,Rupa,54370.41,N
+PRD01468,Puma Running Shoes,Fashion,Levi's,4502.28,Y
+PRD01469,Puma Running Shoes,Fashion,Puma,28171.47,Y
+PRD01470,Samsung Galaxy Smartphone,Mobiles & Accessories,OnePlus,14971.0,N
+PRD01471,LG Air Fryer,Home Appliances,Whirlpool,11240.71,Y
+PRD01472,Philips Air Fryer,Home Appliances,Samsung,13864.73,Y
+PRD01473,Boldfit Fitness Band,Sports & Fitness,Decathlon,94541.9,Y
+PRD01474,Tata Sampann Organic Honey 500g,Grocery,Tata Sampann,59463.53,Y
+PRD01475,Mamaearth Hair Oil,Beauty & Personal Care,Maybelline,27473.3,Y
+PRD01476,LG LED Television,Home Appliances,LG,89733.32,Y
+PRD01477,Yonex Cricket Bat,Sports & Fitness,Decathlon,20364.72,Y
+PRD01478,Himalaya Shampoo 650ml,Beauty & Personal Care,Nivea,78317.51,Y
+PRD01479,Apple MacBook Air,Laptops,Dell,69043.96,Y
+PRD01480,Prestige Front Load Washing Machine,Home Appliances,Prestige,35396.56,Y
+PRD01481,Lakme Hair Oil,Beauty & Personal Care,Himalaya,20222.64,Y
+PRD01482,Samsung Bluetooth Earbuds,Mobiles & Accessories,Apple,15258.62,Y
+PRD01483,Himalaya Body Lotion,Beauty & Personal Care,Mamaearth,29881.07,Y
+PRD01484,Dove Toor Dal 1kg,Grocery,Aashirvaad,15143.86,Y
+PRD01485,Apple Pavilion Laptop,Laptops,HP,92458.4,Y
+PRD01486,Lenovo Wireless Mouse,Laptops,Apple,29304.48,Y
+PRD01487,Aashirvaad Toor Dal 1kg,Grocery,Amul,69248.44,Y
+PRD01488,Samsung Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,35275.88,Y
+PRD01489,Puma Dumbbell Set,Sports & Fitness,Yonex,59356.88,Y
+PRD01490,Whirlpool Front Load Washing Machine,Home Appliances,Whirlpool,16492.25,Y
+PRD01491,LG LED Television,Home Appliances,Whirlpool,33507.89,Y
+PRD01492,Biba Backpack,Fashion,Nike,60725.73,Y
+PRD01493,ASUS Wireless Mouse,Laptops,Apple,73977.68,Y
+PRD01494,Himalaya Face Moisturizer,Beauty & Personal Care,Lakme,37671.33,Y
+PRD01495,Apple Nord Smartphone,Mobiles & Accessories,Samsung,93825.47,Y
+PRD01496,Apple iPhone,Mobiles & Accessories,Xiaomi,53669.72,Y
+PRD01497,Samsung Mixer Grinder,Home Appliances,Prestige,5763.54,Y
+PRD01498,Philips Air Fryer,Home Appliances,Philips,67122.95,Y
+PRD01499,Scholastic The Psychology of Money,Books,HarperCollins,81242.95,Y
+PRD01500,Xiaomi Protective Phone Case,Mobiles & Accessories,Xiaomi,77236.14,Y
+PRD01501,Whirlpool Front Load Washing Machine,Home Appliances,LG,64098.22,Y
+PRD01502,Nike Casual Shirt,Fashion,Adidas,61260.62,Y
+PRD01503,Apple IdeaPad Laptop,Laptops,Dell,41530.24,Y
+PRD01504,Boldfit Dumbbell Set,Sports & Fitness,Boldfit,10939.29,Y
+PRD01505,Adidas Denim Jeans,Fashion,Adidas,69042.78,Y
+PRD01506,Boldfit Cricket Bat,Sports & Fitness,Boldfit,27946.28,Y
+PRD01507,Biba Running Shoes,Fashion,Adidas,52214.43,Y
+PRD01508,Tata Sampann Organic Honey 500g,Grocery,Aashirvaad,36836.04,Y
+PRD01509,ASUS Inspiron Laptop,Laptops,Lenovo,24722.17,Y
+PRD01510,Yonex Yoga Mat,Sports & Fitness,Yonex,49457.17,Y
+PRD01511,Biba Running Shoes,Fashion,Puma,55589.88,Y
+PRD01512,ASUS Inspiron Laptop,Laptops,Apple,9681.67,Y
+PRD01513,Lakme Body Lotion,Beauty & Personal Care,Himalaya,116.5,Y
+PRD01514,Mamaearth Body Lotion,Beauty & Personal Care,Mamaearth,41558.86,N
+PRD01515,Maybelline Face Moisturizer,Beauty & Personal Care,Mamaearth,48085.75,Y
+PRD01516,Decathlon Cricket Bat,Sports & Fitness,Nike,21158.3,Y
+PRD01517,Samsung Nord Smartphone,Mobiles & Accessories,Samsung,52718.11,Y
+PRD01518,ASUS Pavilion Laptop,Laptops,Lenovo,56318.57,Y
+PRD01519,Himalaya Body Lotion,Beauty & Personal Care,Himalaya,48780.87,Y
+PRD01520,Samsung Nord Smartphone,Mobiles & Accessories,Samsung,29984.53,Y
+PRD01521,Puma Women's Kurta,Fashion,Biba,33194.29,Y
+PRD01522,Samsung LED Television,Home Appliances,Philips,70314.68,Y
+PRD01523,Xiaomi Fast Charger,Mobiles & Accessories,Samsung,15841.0,Y
+PRD01524,HarperCollins The Psychology of Money,Books,Oxford,60203.96,Y
+PRD01525,Biba Running Shoes,Fashion,Nike,94619.46,Y
+PRD01526,Prestige Refrigerator,Home Appliances,Prestige,73621.39,Y
+PRD01527,Nike Yoga Mat,Sports & Fitness,Nike,4568.35,Y
+PRD01528,Biba Casual Shirt,Fashion,Puma,83472.29,Y
+PRD01529,Oxford Atomic Habits,Books,Oxford,23844.35,Y
+PRD01530,Biba Women's Kurta,Fashion,Puma,29531.49,Y
+PRD01531,Adidas Cotton T-Shirt,Fashion,Biba,76360.76,Y
+PRD01532,HP MacBook Air,Laptops,Lenovo,48559.37,Y
+PRD01533,Samsung Mixer Grinder,Home Appliances,Samsung,82879.92,Y
+PRD01534,Dell Inspiron Laptop,Laptops,HP,61267.94,Y
+PRD01535,Puma Cricket Bat,Sports & Fitness,Nike,49223.05,Y
+PRD01536,Amul Basmati Rice 5kg,Grocery,Dove,36412.72,Y
+PRD01537,Philips LED Television,Home Appliances,Prestige,9740.91,Y
+PRD01538,Boldfit Yoga Mat,Sports & Fitness,Yonex,72140.96,Y
+PRD01539,Realme Nord Smartphone,Mobiles & Accessories,OnePlus,5438.33,Y
+PRD01540,HarperCollins Atomic Habits,Books,Oxford,91880.2,Y
+PRD01541,Himalaya Body Lotion,Beauty & Personal Care,Mamaearth,85439.53,Y
+PRD01542,HarperCollins The Alchemist,Books,HarperCollins,70411.91,N
+PRD01543,Rupa  ikigai,Books,Oxford,2491.42,Y
+PRD01544,Yonex Dumbbell Set,Sports & Fitness,Yonex,56900.08,Y
+PRD01545,Philips Refrigerator,Home Appliances,Whirlpool,77111.29,Y
+PRD01546,Boldfit Badminton Racket,Sports & Fitness,Decathlon,17235.88,Y
+PRD01547,Prestige Mixer Grinder,Home Appliances,Whirlpool,69409.03,Y
+PRD01548,ASUS MacBook Air,Laptops,Apple,4028.98,Y
+PRD01549,Samsung Nord Smartphone,Mobiles & Accessories,Realme,12818.4,N
+PRD01550,Maybelline Face Wash,Beauty & Personal Care,Mamaearth,36788.95,Y
+PRD01551,Decathlon Yoga Mat,Sports & Fitness,Nike,15156.08,Y
+PRD01552,Nike Running Shoes,Fashion,Biba,30087.83,Y
+PRD01553,Aashirvaad Organic Honey 500g,Grocery,Fortune,52293.86,Y
+PRD01554,Levi's Cotton T-Shirt,Fashion,Nike,43620.45,Y
+PRD01555,Penguin Wings of Fire,Books,Oxford,42510.31,Y
+PRD01556,Lakme Face Wash,Beauty & Personal Care,Nivea,61705.98,Y
+PRD01557,HarperCollins  ikigai,Books,Scholastic,10358.35,Y
+PRD01558,Apple Inspiron Laptop,Laptops,Apple,12336.47,Y
+PRD01559,Nivea Body Lotion,Beauty & Personal Care,Himalaya,69922.86,Y
+PRD01560,Dove Whole Wheat Atta 5kg,Grocery,Tata Sampann,81709.55,Y
+PRD01561,Lenovo VivoBook Laptop,Laptops,Lenovo,74829.52,Y
+PRD01562,Samsung Air Fryer,Home Appliances,Samsung,80378.63,Y
+PRD01563,Biba Casual Shirt,Fashion,Nike,88892.13,Y
+PRD01564,Whirlpool Air Fryer,Home Appliances,Whirlpool,94664.74,Y
+PRD01565,Rupa The Psychology of Money,Books,Penguin,76058.33,Y
+PRD01566,Realme Fast Charger,Mobiles & Accessories,Xiaomi,13745.46,Y
+PRD01567,Samsung Refrigerator,Home Appliances,Samsung,10311.73,Y
+PRD01568,Decathlon Yoga Mat,Sports & Fitness,Boldfit,81554.91,Y
+PRD01569,Dove Basmati Rice 5kg,Grocery,Amul,28242.45,Y
+PRD01570,Lenovo Pavilion Laptop,Laptops,HP,54336.06,Y
+PRD01571,LG Air Fryer,Home Appliances,Prestige,84121.8,Y
+PRD01572,Penguin Python Programming,Books,Oxford,5402.88,Y
+PRD01573,Scholastic Wings of Fire,Books,Rupa,70738.58,Y
+PRD01574,Apple Fast Charger,Mobiles & Accessories,Apple,94611.57,Y
+PRD01575,Scholastic Wings of Fire,Books,Scholastic,74433.51,Y
+PRD01576,Realme Redmi Smartphone,Mobiles & Accessories,Xiaomi,75852.92,Y
+PRD01577,Nike Denim Jeans,Fashion,Puma,89898.86,Y
+PRD01578,Scholastic  ikigai,Books,HarperCollins,22182.79,Y
+PRD01579,Boldfit Yoga Mat,Sports & Fitness,Decathlon,81591.02,Y
+PRD01580,Lenovo IdeaPad Laptop,Laptops,Dell,54360.08,Y
+PRD01581,Adidas Backpack,Fashion,Levi's,26262.65,Y
+PRD01582,Dell MacBook Air,Laptops,Apple,5153.24,Y
+PRD01583,Nike Casual Shirt,Fashion,Nike,7242.91,Y
+PRD01584,Aashirvaad Organic Honey 500g,Grocery,Aashirvaad,57395.11,Y
+PRD01585,Boldfit Fitness Band,Sports & Fitness,Yonex,48500.39,Y
+PRD01586,Amul Almonds 500g,Grocery,Amul,92983.51,Y
+PRD01587,Prestige Front Load Washing Machine,Home Appliances,LG,11264.43,Y
+PRD01588,Tata Sampann Organic Honey 500g,Grocery,Tata Sampann,43253.05,Y
+PRD01589,Himalaya Shampoo 650ml,Beauty & Personal Care,Maybelline,58226.85,Y
+PRD01590,Adidas Denim Jeans,Fashion,Nike,11138.69,Y
+PRD01591,Nivea Shampoo 650ml,Beauty & Personal Care,Mamaearth,4571.83,Y
+PRD01592,Penguin Wings of Fire,Books,Scholastic,27151.02,Y
+PRD01593,LG Refrigerator,Home Appliances,Prestige,65041.84,Y
+PRD01594,HarperCollins  ikigai,Books,Penguin,51897.41,Y
+PRD01595,Nike Dumbbell Set,Sports & Fitness,Decathlon,38946.85,Y
+PRD01596,Mamaearth Hair Oil,Beauty & Personal Care,Mamaearth,28761.6,Y
+PRD01597,Amul Almonds 500g,Grocery,Aashirvaad,4381.24,Y
+PRD01598,Scholastic Wings of Fire,Books,Rupa,70751.98,Y
+PRD01599,Nike Football,Sports & Fitness,Yonex,7055.56,Y
+PRD01600,HarperCollins The Psychology of Money,Books,Rupa,80442.41,Y
+PRD01601,Oxford  ikigai,Books,HarperCollins,39833.21,Y
+PRD01602,Xiaomi iPhone,Mobiles & Accessories,Apple,34573.59,Y
+PRD01603,Whirlpool LED Television,Home Appliances,Philips,3469.64,Y
+PRD01604,Lenovo MacBook Air,Laptops,Apple,18565.97,Y
+PRD01605,Oxford Atomic Habits,Books,Scholastic,23517.34,Y
+PRD01606,HarperCollins Atomic Habits,Books,HarperCollins,91936.15,Y
+PRD01607,Philips Air Fryer,Home Appliances,Whirlpool,75506.93,Y
+PRD01608,Oxford The Alchemist,Books,HarperCollins,16184.02,Y
+PRD01609,Boldfit Cricket Bat,Sports & Fitness,Yonex,2310.95,Y
+PRD01610,Whirlpool Mixer Grinder,Home Appliances,Prestige,27045.63,Y
+PRD01611,ASUS Wireless Mouse,Laptops,Dell,53755.36,Y
+PRD01612,LG Mixer Grinder,Home Appliances,Prestige,70207.21,Y
+PRD01613,OnePlus Bluetooth Earbuds,Mobiles & Accessories,Apple,29620.54,Y
+PRD01614,Fortune Toor Dal 1kg,Grocery,Tata Sampann,35537.53,Y
+PRD01615,Prestige Air Fryer,Home Appliances,LG,68428.84,Y
+PRD01616,Puma Fitness Band,Sports & Fitness,Puma,19780.03,Y
+PRD01617,Lenovo Pavilion Laptop,Laptops,HP,56878.6,Y
+PRD01618,Oxford Python Programming,Books,Rupa,64247.25,Y
+PRD01619,Penguin The Alchemist,Books,Rupa,29671.08,Y
+PRD01620,Samsung LED Television,Home Appliances,LG,49525.55,Y
+PRD01621,Puma Football,Sports & Fitness,Boldfit,37725.68,Y
+PRD01622,ASUS IdeaPad Laptop,Laptops,Dell,75026.15,Y
+PRD01623,Apple Redmi Smartphone,Mobiles & Accessories,OnePlus,65496.0,Y
+PRD01624,Realme Nord Smartphone,Mobiles & Accessories,Samsung,28389.68,Y
+PRD01625,Adidas Cotton T-Shirt,Fashion,Nike,89983.02,Y
+PRD01626,Puma Dumbbell Set,Sports & Fitness,Puma,64437.85,Y
+PRD01627,Penguin Wings of Fire,Books,Penguin,92121.05,Y
+PRD01628,Biba Backpack,Fashion,Biba,45916.62,Y
+PRD01629,Adidas Backpack,Fashion,Nike,49408.06,N
+PRD01630,Boldfit Football,Sports & Fitness,Puma,91223.8,Y
+PRD01631,Biba Women's Kurta,Fashion,Levi's,2601.25,Y
+PRD01632,Samsung Front Load Washing Machine,Home Appliances,Prestige,60409.23,Y
+PRD01633,Tata Sampann Almonds 500g,Grocery,Dove,12936.46,Y
+PRD01634,Biba Casual Shirt,Fashion,Nike,18015.9,Y
+PRD01635,Lakme Sunscreen SPF 50,Beauty & Personal Care,Lakme,60402.33,Y
+PRD01636,Nike Badminton Racket,Sports & Fitness,Puma,59145.22,Y
+PRD01637,Samsung iPhone,Mobiles & Accessories,Samsung,38265.78,Y
+PRD01638,Biba Backpack,Fashion,Nike,3839.84,Y
+PRD01639,HarperCollins The Alchemist,Books,Scholastic,83234.72,Y
+PRD01640,Realme Galaxy Smartphone,Mobiles & Accessories,Apple,7263.24,Y
+PRD01641,Scholastic  ikigai,Books,HarperCollins,81111.46,Y
+PRD01642,Fortune Whole Wheat Atta 5kg,Grocery,Fortune,20208.96,Y
+PRD01643,Aashirvaad Sunflower Oil 1L,Grocery,Dove,35555.26,Y
+PRD01644,Lenovo MacBook Air,Laptops,Lenovo,21898.37,Y
+PRD01645,Adidas Casual Shirt,Fashion,Puma,10189.47,Y
+PRD01646,Himalaya Face Moisturizer,Beauty & Personal Care,Mamaearth,81405.59,Y
+PRD01647,ASUS Wireless Mouse,Laptops,Apple,19960.86,Y
+PRD01648,Mamaearth Sunscreen SPF 50,Beauty & Personal Care,Lakme,90786.92,Y
+PRD01649,Samsung iPhone,Mobiles & Accessories,Xiaomi,51217.14,Y
+PRD01650,Biba Denim Jeans,Fashion,Levi's,31646.12,N
+PRD01651,Penguin Python Programming,Books,HarperCollins,77333.35,Y
+PRD01652,Lakme Face Wash,Beauty & Personal Care,Lakme,31859.24,N
+PRD01653,Biba Casual Shirt,Fashion,Puma,65075.53,Y
+PRD01654,Puma Cricket Bat,Sports & Fitness,Boldfit,82296.92,Y
+PRD01655,Biba Cotton T-Shirt,Fashion,Puma,81481.35,Y
+PRD01656,Amul Sunflower Oil 1L,Grocery,Amul,3310.36,Y
+PRD01657,Puma Backpack,Fashion,Nike,33392.38,Y
+PRD01658,Levi's Women's Kurta,Fashion,Adidas,37733.21,Y
+PRD01659,Apple IdeaPad Laptop,Laptops,HP,8606.17,Y
+PRD01660,Apple Bluetooth Earbuds,Mobiles & Accessories,Apple,69649.53,Y
+PRD01661,Scholastic Wings of Fire,Books,Penguin,45867.81,Y
+PRD01662,Yonex Dumbbell Set,Sports & Fitness,Yonex,90524.64,Y
+PRD01663,Nike Cricket Bat,Sports & Fitness,Decathlon,47586.75,Y
+PRD01664,Dell Pavilion Laptop,Laptops,Apple,41320.21,Y
+PRD01665,Maybelline Face Wash,Beauty & Personal Care,Nivea,1675.2,Y
+PRD01666,Nike Football,Sports & Fitness,Yonex,50501.25,Y
+PRD01667,Penguin The Psychology of Money,Books,Oxford,20659.86,Y
+PRD01668,Dove Whole Wheat Atta 5kg,Grocery,Dove,41934.55,Y
+PRD01669,Fortune Toor Dal 1kg,Grocery,Fortune,78492.0,Y
+PRD01670,Puma Football,Sports & Fitness,Boldfit,72371.67,Y
+PRD01671,HP Wireless Mouse,Laptops,Lenovo,44320.16,Y
+PRD01672,Samsung Refrigerator,Home Appliances,LG,91930.4,Y
+PRD01673,Puma Badminton Racket,Sports & Fitness,Decathlon,46545.48,Y
+PRD01674,Samsung Redmi Smartphone,Mobiles & Accessories,OnePlus,40045.63,Y
+PRD01675,Decathlon Yoga Mat,Sports & Fitness,Yonex,34981.25,Y
+PRD01676,Apple MacBook Air,Laptops,Dell,93603.27,Y
+PRD01677,Mamaearth Face Moisturizer,Beauty & Personal Care,Lakme,81972.22,Y
+PRD01678,Scholastic Python Programming,Books,Scholastic,10736.52,Y
+PRD01679,Rupa Python Programming,Books,Penguin,10059.2,Y
+PRD01680,Samsung Fast Charger,Mobiles & Accessories,Samsung,21434.88,Y
+PRD01681,HarperCollins  ikigai,Books,Rupa,69586.65,Y
+PRD01682,HP Wireless Mouse,Laptops,ASUS,24252.98,Y
+PRD01683,Tata Sampann Whole Wheat Atta 5kg,Grocery,Aashirvaad,44248.02,Y
+PRD01684,Prestige Refrigerator,Home Appliances,Whirlpool,67662.26,Y
+PRD01685,Boldfit Yoga Mat,Sports & Fitness,Puma,39604.77,Y
+PRD01686,Puma Fitness Band,Sports & Fitness,Yonex,37973.71,Y
+PRD01687,Penguin Atomic Habits,Books,HarperCollins,78008.82,Y
+PRD01688,OnePlus Protective Phone Case,Mobiles & Accessories,Xiaomi,40581.61,Y
+PRD01689,Adidas Backpack,Fashion,Nike,31146.64,Y
+PRD01690,Puma Running Shoes,Fashion,Nike,53648.44,Y
+PRD01691,Puma Casual Shirt,Fashion,Levi's,51253.48,Y
+PRD01692,Biba Women's Kurta,Fashion,Nike,54147.55,Y
+PRD01693,Puma Yoga Mat,Sports & Fitness,Nike,15451.67,Y
+PRD01694,Samsung Front Load Washing Machine,Home Appliances,Prestige,56463.6,Y
+PRD01695,HarperCollins Python Programming,Books,Oxford,25901.37,Y
+PRD01696,Aashirvaad Basmati Rice 5kg,Grocery,Dove,86031.45,Y
+PRD01697,Nike Badminton Racket,Sports & Fitness,Boldfit,29569.46,Y
+PRD01698,Nike Fitness Band,Sports & Fitness,Decathlon,76823.16,Y
+PRD01699,Amul Almonds 500g,Grocery,Amul,30459.41,Y
+PRD01700,Yonex Badminton Racket,Sports & Fitness,Puma,54316.74,Y
+PRD01701,Amul Sunflower Oil 1L,Grocery,Amul,54529.72,Y
+PRD01702,Nike Yoga Mat,Sports & Fitness,Nike,2848.12,Y
+PRD01703,Tata Sampann Basmati Rice 5kg,Grocery,Dove,34424.89,Y
+PRD01704,Lakme Shampoo 650ml,Beauty & Personal Care,Mamaearth,26237.79,Y
+PRD01705,OnePlus Nord Smartphone,Mobiles & Accessories,Samsung,12337.41,Y
+PRD01706,HarperCollins Python Programming,Books,Oxford,18070.44,Y
+PRD01707,ASUS Wireless Mouse,Laptops,HP,44945.57,N
+PRD01708,HP VivoBook Laptop,Laptops,ASUS,61337.72,Y
+PRD01709,Apple iPhone,Mobiles & Accessories,Xiaomi,74264.9,Y
+PRD01710,OnePlus Bluetooth Earbuds,Mobiles & Accessories,Apple,915.24,Y
+PRD01711,Boldfit Fitness Band,Sports & Fitness,Puma,232.29,Y
+PRD01712,Penguin  ikigai,Books,HarperCollins,2957.88,Y
+PRD01713,Apple Nord Smartphone,Mobiles & Accessories,Samsung,83487.56,Y
+PRD01714,HarperCollins Python Programming,Books,Rupa,58954.86,Y
+PRD01715,HP IdeaPad Laptop,Laptops,Lenovo,3654.1,N
+PRD01716,LG Mixer Grinder,Home Appliances,Samsung,45752.54,Y
+PRD01717,Tata Sampann Almonds 500g,Grocery,Tata Sampann,45184.55,Y
+PRD01718,Yonex Football,Sports & Fitness,Yonex,93123.38,Y
+PRD01719,Realme Bluetooth Earbuds,Mobiles & Accessories,Samsung,36928.24,Y
+PRD01720,Realme Redmi Smartphone,Mobiles & Accessories,Xiaomi,63717.59,Y
+PRD01721,Rupa  ikigai,Books,Rupa,77583.71,Y
+PRD01722,Nike Football,Sports & Fitness,Nike,55931.27,Y
+PRD01723,Yonex Badminton Racket,Sports & Fitness,Decathlon,20985.71,Y
+PRD01724,Mamaearth Face Wash,Beauty & Personal Care,Nivea,85109.31,Y
+PRD01725,Amul Basmati Rice 5kg,Grocery,Fortune,19130.14,Y
+PRD01726,Apple VivoBook Laptop,Laptops,Dell,77738.31,Y
+PRD01727,Lenovo Pavilion Laptop,Laptops,ASUS,89844.81,Y
+PRD01728,Mamaearth Face Wash,Beauty & Personal Care,Himalaya,53557.38,Y
+PRD01729,Xiaomi Protective Phone Case,Mobiles & Accessories,Apple,47752.84,Y
+PRD01730,Dove Organic Honey 500g,Grocery,Amul,6480.57,Y
+PRD01731,Oxford Wings of Fire,Books,Rupa,76165.79,Y
+PRD01732,Nivea Shampoo 650ml,Beauty & Personal Care,Lakme,66708.73,Y
+PRD01733,LG LED Television,Home Appliances,Whirlpool,23256.58,Y
+PRD01734,Adidas Cotton T-Shirt,Fashion,Adidas,26330.3,Y
+PRD01735,Mamaearth Shampoo 650ml,Beauty & Personal Care,Nivea,62419.88,Y
+PRD01736,Realme iPhone,Mobiles & Accessories,Xiaomi,94290.95,Y
+PRD01737,Lakme Shampoo 650ml,Beauty & Personal Care,Nivea,6380.05,Y
+PRD01738,Oxford Python Programming,Books,Penguin,52333.62,Y
+PRD01739,Himalaya Face Wash,Beauty & Personal Care,Mamaearth,25462.67,Y
+PRD01740,Prestige LED Television,Home Appliances,LG,15330.01,Y
+PRD01741,Puma Badminton Racket,Sports & Fitness,Decathlon,58498.7,Y
+PRD01742,Whirlpool Mixer Grinder,Home Appliances,Prestige,57891.9,Y
+PRD01743,Nike Football,Sports & Fitness,Puma,58886.69,Y
+PRD01744,Dell MacBook Air,Laptops,Dell,51024.59,Y
+PRD01745,Himalaya Hair Oil,Beauty & Personal Care,Himalaya,86264.05,Y
+PRD01746,Adidas Denim Jeans,Fashion,Puma,79541.93,Y
+PRD01747,Biba Women's Kurta,Fashion,Puma,55577.48,Y
+PRD01748,Levi's Women's Kurta,Fashion,Biba,91383.11,Y
+PRD01749,Penguin The Psychology of Money,Books,Oxford,67282.68,Y
+PRD01750,Amul Organic Honey 500g,Grocery,Aashirvaad,47038.99,Y
+PRD01751,Oxford Atomic Habits,Books,Rupa,75286.51,Y
+PRD01752,Levi's Running Shoes,Fashion,Biba,34332.31,Y
+PRD01753,Dove Organic Honey 500g,Grocery,Amul,84109.4,Y
+PRD01754,Penguin Wings of Fire,Books,HarperCollins,54315.11,Y
+PRD01755,HarperCollins The Psychology of Money,Books,Oxford,58291.97,Y
+PRD01756,Prestige LED Television,Home Appliances,LG,50994.24,N
+PRD01757,HP MacBook Air,Laptops,Lenovo,5342.58,Y
+PRD01758,Puma Women's Kurta,Fashion,Nike,13197.23,Y
+PRD01759,Samsung Refrigerator,Home Appliances,LG,23962.85,Y
+PRD01760,Amul Almonds 500g,Grocery,Tata Sampann,37565.4,Y
+PRD01761,Lakme Face Wash,Beauty & Personal Care,Mamaearth,77922.13,Y
+PRD01762,Boldfit Cricket Bat,Sports & Fitness,Yonex,32087.76,Y
+PRD01763,Biba Women's Kurta,Fashion,Levi's,71635.6,Y
+PRD01764,Aashirvaad Toor Dal 1kg,Grocery,Fortune,38259.35,Y
+PRD01765,Nike Cricket Bat,Sports & Fitness,Nike,63128.55,Y
+PRD01766,Penguin Wings of Fire,Books,HarperCollins,56889.38,Y
+PRD01767,HP MacBook Air,Laptops,Apple,11946.55,Y
+PRD01768,ASUS IdeaPad Laptop,Laptops,Dell,46484.68,Y
+PRD01769,Apple Protective Phone Case,Mobiles & Accessories,Realme,7736.2,Y
+PRD01770,Dove Almonds 500g,Grocery,Amul,37726.12,Y
+PRD01771,LG Mixer Grinder,Home Appliances,Prestige,93099.21,Y
+PRD01772,OnePlus Galaxy Smartphone,Mobiles & Accessories,Apple,36206.36,Y
+PRD01773,Adidas Running Shoes,Fashion,Adidas,92879.59,Y
+PRD01774,Himalaya Body Lotion,Beauty & Personal Care,Nivea,52877.81,Y
+PRD01775,Dell Pavilion Laptop,Laptops,HP,38189.36,Y
+PRD01776,Samsung Refrigerator,Home Appliances,Samsung,54389.29,Y
+PRD01777,Whirlpool LED Television,Home Appliances,Samsung,75074.04,Y
+PRD01778,Nike Women's Kurta,Fashion,Adidas,19492.88,Y
+PRD01779,HP Inspiron Laptop,Laptops,ASUS,78593.05,Y
+PRD01780,Yonex Football,Sports & Fitness,Decathlon,61401.24,Y
+PRD01781,Levi's Casual Shirt,Fashion,Nike,34636.96,Y
+PRD01782,Oxford The Alchemist,Books,Oxford,38639.9,Y
+PRD01783,Apple Nord Smartphone,Mobiles & Accessories,Xiaomi,58823.67,Y
+PRD01784,Biba Denim Jeans,Fashion,Nike,74265.52,Y
+PRD01785,Whirlpool Air Fryer,Home Appliances,Philips,60425.33,Y
+PRD01786,Tata Sampann Organic Honey 500g,Grocery,Fortune,382.24,Y
+PRD01787,Himalaya Face Wash,Beauty & Personal Care,Himalaya,24538.74,Y
+PRD01788,Maybelline Shampoo 650ml,Beauty & Personal Care,Himalaya,38911.36,Y
+PRD01789,Adidas Running Shoes,Fashion,Nike,11869.12,Y
+PRD01790,Nike Backpack,Fashion,Puma,4172.36,Y
+PRD01791,Lakme Face Moisturizer,Beauty & Personal Care,Himalaya,70315.78,Y
+PRD01792,Xiaomi Nord Smartphone,Mobiles & Accessories,Samsung,49935.75,Y
+PRD01793,HarperCollins  ikigai,Books,Rupa,66122.74,Y
+PRD01794,Aashirvaad Toor Dal 1kg,Grocery,Fortune,87701.27,Y
+PRD01795,Samsung Refrigerator,Home Appliances,Philips,48981.07,Y
+PRD01796,Decathlon Badminton Racket,Sports & Fitness,Puma,44652.25,Y
+PRD01797,Decathlon Football,Sports & Fitness,Decathlon,27275.03,Y
+PRD01798,HP Wireless Mouse,Laptops,Dell,6223.26,Y
+PRD01799,Amul Basmati Rice 5kg,Grocery,Fortune,79171.67,Y
+PRD01800,Maybelline Face Moisturizer,Beauty & Personal Care,Lakme,66198.8,Y
+PRD01801,HP Wireless Mouse,Laptops,Dell,11292.15,Y
+PRD01802,HP IdeaPad Laptop,Laptops,ASUS,10749.87,Y
+PRD01803,Biba Backpack,Fashion,Adidas,72877.82,Y
+PRD01804,Nivea Sunscreen SPF 50,Beauty & Personal Care,Nivea,75427.19,Y
+PRD01805,HarperCollins Python Programming,Books,Oxford,84549.5,Y
+PRD01806,Yonex Yoga Mat,Sports & Fitness,Yonex,34121.31,Y
+PRD01807,Prestige Front Load Washing Machine,Home Appliances,Prestige,45800.59,Y
+PRD01808,Nike Fitness Band,Sports & Fitness,Nike,84132.26,N
+PRD01809,Whirlpool Air Fryer,Home Appliances,Prestige,90006.17,Y
+PRD01810,HarperCollins Atomic Habits,Books,Oxford,63287.73,Y
+PRD01811,Apple Wireless Mouse,Laptops,Lenovo,89504.93,Y
+PRD01812,Apple Inspiron Laptop,Laptops,Dell,38354.62,Y
+PRD01813,Decathlon Fitness Band,Sports & Fitness,Yonex,51082.63,Y
+PRD01814,Philips Steam Iron,Home Appliances,Philips,65733.91,Y
+PRD01815,Maybelline Hair Oil,Beauty & Personal Care,Mamaearth,81427.19,Y
+PRD01816,Himalaya Sunscreen SPF 50,Beauty & Personal Care,Maybelline,81608.73,Y
+PRD01817,Lakme Sunscreen SPF 50,Beauty & Personal Care,Himalaya,68822.65,Y
+PRD01818,Levi's Backpack,Fashion,Adidas,27552.32,Y
+PRD01819,Tata Sampann Almonds 500g,Grocery,Amul,43394.04,Y
+PRD01820,Oxford Atomic Habits,Books,HarperCollins,68741.42,Y
+PRD01821,Nike Cotton T-Shirt,Fashion,Biba,88534.48,Y
+PRD01822,Prestige Refrigerator,Home Appliances,Samsung,29387.78,Y
+PRD01823,Dove Organic Honey 500g,Grocery,Dove,5379.72,Y
+PRD01824,Decathlon Dumbbell Set,Sports & Fitness,Puma,33013.2,Y
+PRD01825,Samsung Front Load Washing Machine,Home Appliances,Philips,40737.16,Y
+PRD01826,HP VivoBook Laptop,Laptops,Dell,4403.64,Y
+PRD01827,Aashirvaad Toor Dal 1kg,Grocery,Dove,11940.74,Y
+PRD01828,Dove Toor Dal 1kg,Grocery,Tata Sampann,25809.63,Y
+PRD01829,Apple Redmi Smartphone,Mobiles & Accessories,Realme,69566.38,N
+PRD01830,ASUS MacBook Air,Laptops,HP,66574.23,Y
+PRD01831,Apple Bluetooth Earbuds,Mobiles & Accessories,Samsung,4045.14,Y
+PRD01832,Levi's Denim Jeans,Fashion,Puma,94199.41,Y
+PRD01833,Tata Sampann Almonds 500g,Grocery,Fortune,31436.79,Y
+PRD01834,Penguin The Alchemist,Books,Oxford,20506.07,Y
+PRD01835,Dove Almonds 500g,Grocery,Aashirvaad,82035.59,Y
+PRD01836,Scholastic The Psychology of Money,Books,Penguin,7440.23,Y
+PRD01837,Nike Casual Shirt,Fashion,Nike,92888.84,N
+PRD01838,Puma Football,Sports & Fitness,Decathlon,67548.31,Y
+PRD01839,Prestige Refrigerator,Home Appliances,Philips,67904.41,Y
+PRD01840,Nike Badminton Racket,Sports & Fitness,Yonex,58976.21,Y
+PRD01841,Puma Denim Jeans,Fashion,Puma,20673.71,Y
+PRD01842,Lakme Shampoo 650ml,Beauty & Personal Care,Himalaya,35166.6,Y
+PRD01843,Biba Denim Jeans,Fashion,Adidas,4784.03,Y
+PRD01844,Penguin The Psychology of Money,Books,Rupa,63203.6,Y
+PRD01845,Samsung Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,45894.98,Y
+PRD01846,Dell Pavilion Laptop,Laptops,Lenovo,93508.46,Y
+PRD01847,Realme Galaxy Smartphone,Mobiles & Accessories,Xiaomi,42602.83,Y
+PRD01848,Realme Redmi Smartphone,Mobiles & Accessories,Apple,77239.71,Y
+PRD01849,Levi's Denim Jeans,Fashion,Nike,83234.96,Y
+PRD01850,Apple Galaxy Smartphone,Mobiles & Accessories,OnePlus,29621.96,Y
+PRD01851,Dell IdeaPad Laptop,Laptops,Lenovo,29051.45,Y
+PRD01852,Nike Women's Kurta,Fashion,Levi's,78905.06,Y
+PRD01853,Adidas Cotton T-Shirt,Fashion,Puma,10658.69,Y
+PRD01854,Apple MacBook Air,Laptops,Apple,58544.89,Y
+PRD01855,Samsung Galaxy Smartphone,Mobiles & Accessories,Apple,589.2,Y
+PRD01856,Dove Organic Honey 500g,Grocery,Tata Sampann,76078.03,Y
+PRD01857,Puma Women's Kurta,Fashion,Biba,8267.3,Y
+PRD01858,Himalaya Sunscreen SPF 50,Beauty & Personal Care,Maybelline,30801.64,Y
+PRD01859,Yonex Dumbbell Set,Sports & Fitness,Yonex,34359.29,Y
+PRD01860,Fortune Almonds 500g,Grocery,Fortune,56720.89,Y
+PRD01861,Dell VivoBook Laptop,Laptops,Dell,82336.08,Y
+PRD01862,Yonex Fitness Band,Sports & Fitness,Nike,79570.08,Y
+PRD01863,Amul Organic Honey 500g,Grocery,Tata Sampann,16997.73,Y
+PRD01864,Penguin Wings of Fire,Books,Scholastic,19192.67,Y
+PRD01865,Yonex Football,Sports & Fitness,Yonex,70456.24,Y
+PRD01866,Whirlpool Air Fryer,Home Appliances,Philips,83314.6,Y
+PRD01867,Lakme Hair Oil,Beauty & Personal Care,Lakme,94061.6,Y
+PRD01868,Yonex Dumbbell Set,Sports & Fitness,Puma,81175.11,Y
+PRD01869,Boldfit Yoga Mat,Sports & Fitness,Nike,53143.49,Y
+PRD01870,LG LED Television,Home Appliances,Whirlpool,73733.58,Y
+PRD01871,Samsung Front Load Washing Machine,Home Appliances,Whirlpool,85203.04,Y
+PRD01872,Philips LED Television,Home Appliances,LG,34121.05,Y
+PRD01873,Nike Cricket Bat,Sports & Fitness,Puma,62120.37,Y
+PRD01874,Nivea Sunscreen SPF 50,Beauty & Personal Care,Himalaya,53923.63,Y
+PRD01875,Penguin The Psychology of Money,Books,HarperCollins,91242.97,Y
+PRD01876,Apple Galaxy Smartphone,Mobiles & Accessories,Realme,85673.11,Y
+PRD01877,OnePlus Fast Charger,Mobiles & Accessories,Samsung,41082.82,Y
+PRD01878,Samsung Mixer Grinder,Home Appliances,Whirlpool,11648.72,Y
+PRD01879,Dove Basmati Rice 5kg,Grocery,Fortune,43678.19,Y
+PRD01880,Puma Cotton T-Shirt,Fashion,Puma,78551.61,Y
+PRD01881,Maybelline Shampoo 650ml,Beauty & Personal Care,Nivea,61371.24,Y
+PRD01882,Scholastic The Psychology of Money,Books,Oxford,42562.02,Y
+PRD01883,Amul Organic Honey 500g,Grocery,Tata Sampann,57999.82,Y
+PRD01884,Apple Fast Charger,Mobiles & Accessories,Apple,149.25,Y
+PRD01885,Tata Sampann Whole Wheat Atta 5kg,Grocery,Dove,55130.0,Y
+PRD01886,Tata Sampann Almonds 500g,Grocery,Amul,79448.9,Y
+PRD01887,Nike Backpack,Fashion,Adidas,93691.5,Y
+PRD01888,Adidas Running Shoes,Fashion,Nike,78292.43,Y
+PRD01889,ASUS VivoBook Laptop,Laptops,HP,65188.87,Y
+PRD01890,Dell VivoBook Laptop,Laptops,ASUS,33387.16,Y
+PRD01891,Rupa  ikigai,Books,HarperCollins,67543.52,Y
+PRD01892,Samsung Steam Iron,Home Appliances,Samsung,94738.09,Y
+PRD01893,Samsung Mixer Grinder,Home Appliances,Samsung,34147.14,Y
+PRD01894,Mamaearth Sunscreen SPF 50,Beauty & Personal Care,Himalaya,63196.93,Y
+PRD01895,Apple Protective Phone Case,Mobiles & Accessories,Apple,82697.87,Y
+PRD01896,Apple Wireless Mouse,Laptops,Dell,36598.18,Y
+PRD01897,Adidas Running Shoes,Fashion,Adidas,25362.23,Y
+PRD01898,Aashirvaad Toor Dal 1kg,Grocery,Aashirvaad,49158.86,Y
+PRD01899,Decathlon Football,Sports & Fitness,Nike,48450.49,Y
+PRD01900,Adidas Backpack,Fashion,Nike,18086.01,N
+PRD01901,Maybelline Sunscreen SPF 50,Beauty & Personal Care,Maybelline,36891.05,Y
+PRD01902,Apple Inspiron Laptop,Laptops,Dell,4223.84,Y
+PRD01903,Nike Backpack,Fashion,Adidas,48316.12,Y
+PRD01904,HarperCollins The Psychology of Money,Books,Rupa,5707.91,Y
+PRD01905,Lakme Shampoo 650ml,Beauty & Personal Care,Mamaearth,86121.21,Y
+PRD01906,Scholastic  ikigai,Books,HarperCollins,25704.65,Y
+PRD01907,Samsung Front Load Washing Machine,Home Appliances,Whirlpool,66623.82,Y
+PRD01908,Lenovo Inspiron Laptop,Laptops,Apple,17345.83,Y
+PRD01909,Maybelline Face Wash,Beauty & Personal Care,Maybelline,71224.21,Y
+PRD01910,OnePlus Nord Smartphone,Mobiles & Accessories,Xiaomi,31016.81,Y
+PRD01911,Oxford Atomic Habits,Books,Rupa,35973.21,Y
+PRD01912,Samsung Mixer Grinder,Home Appliances,Philips,82892.92,Y
+PRD01913,Xiaomi iPhone,Mobiles & Accessories,Samsung,51020.87,Y
+PRD01914,Prestige Front Load Washing Machine,Home Appliances,Whirlpool,54398.06,Y
+PRD01915,Nike Cotton T-Shirt,Fashion,Puma,60045.77,Y
+PRD01916,Lenovo VivoBook Laptop,Laptops,Dell,77776.73,Y
+PRD01917,Samsung Mixer Grinder,Home Appliances,Prestige,33695.61,Y
+PRD01918,Amul Basmati Rice 5kg,Grocery,Tata Sampann,77860.77,N
+PRD01919,LG Air Fryer,Home Appliances,Prestige,19888.84,Y
+PRD01920,Boldfit Badminton Racket,Sports & Fitness,Yonex,6020.57,Y
+PRD01921,Nivea Face Moisturizer,Beauty & Personal Care,Nivea,3887.26,Y
+PRD01922,Apple Galaxy Smartphone,Mobiles & Accessories,Realme,12763.47,Y
+PRD01923,LG Air Fryer,Home Appliances,Prestige,8240.57,Y
+PRD01924,Prestige Steam Iron,Home Appliances,LG,50002.21,Y
+PRD01925,Decathlon Football,Sports & Fitness,Puma,86387.39,Y
+PRD01926,HarperCollins  ikigai,Books,Rupa,21575.17,Y
+PRD01927,Mamaearth Shampoo 650ml,Beauty & Personal Care,Himalaya,43026.56,Y
+PRD01928,Dell MacBook Air,Laptops,ASUS,21468.11,Y
+PRD01929,Puma Badminton Racket,Sports & Fitness,Puma,29583.38,Y
+PRD01930,Dove Sunflower Oil 1L,Grocery,Tata Sampann,566.46,Y
+PRD01931,Nivea Hair Oil,Beauty & Personal Care,Maybelline,47655.49,Y
+PRD01932,Adidas Denim Jeans,Fashion,Biba,32114.03,Y
+PRD01933,Realme Fast Charger,Mobiles & Accessories,Apple,64178.59,Y
+PRD01934,Lenovo Wireless Mouse,Laptops,Dell,8064.77,Y
+PRD01935,Apple Nord Smartphone,Mobiles & Accessories,OnePlus,10012.93,Y
+PRD01936,LG LED Television,Home Appliances,Prestige,91528.97,N
+PRD01937,ASUS VivoBook Laptop,Laptops,ASUS,22473.77,N
+PRD01938,Penguin The Psychology of Money,Books,Scholastic,52906.0,Y
+PRD01939,Scholastic Wings of Fire,Books,Penguin,28285.25,Y
+PRD01940,Mamaearth Body Lotion,Beauty & Personal Care,Nivea,26236.81,Y
+PRD01941,OnePlus Bluetooth Earbuds,Mobiles & Accessories,Apple,61155.45,Y
+PRD01942,Dell Wireless Mouse,Laptops,ASUS,65379.42,Y
+PRD01943,Puma Women's Kurta,Fashion,Biba,8479.88,Y
+PRD01944,Scholastic The Psychology of Money,Books,HarperCollins,92704.38,Y
+PRD01945,Nivea Body Lotion,Beauty & Personal Care,Maybelline,35851.14,Y
+PRD01946,Adidas Women's Kurta,Fashion,Biba,54360.96,Y
+PRD01947,Nike Denim Jeans,Fashion,Adidas,84956.61,Y
+PRD01948,Penguin The Psychology of Money,Books,Rupa,57932.03,Y
+PRD01949,Himalaya Sunscreen SPF 50,Beauty & Personal Care,Maybelline,68944.64,Y
+PRD01950,Levi's Women's Kurta,Fashion,Levi's,60176.77,Y
+PRD01951,Lenovo Inspiron Laptop,Laptops,Dell,73501.38,Y
+PRD01952,Samsung Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,46493.44,Y
+PRD01953,ASUS Wireless Mouse,Laptops,Lenovo,38109.23,Y
+PRD01954,Realme Protective Phone Case,Mobiles & Accessories,Xiaomi,85576.39,Y
+PRD01955,OnePlus Bluetooth Earbuds,Mobiles & Accessories,Apple,30637.43,N
+PRD01956,Apple Fast Charger,Mobiles & Accessories,Realme,13027.79,Y
+PRD01957,Apple Inspiron Laptop,Laptops,Apple,69771.33,Y
+PRD01958,Decathlon Fitness Band,Sports & Fitness,Boldfit,76550.45,Y
+PRD01959,Apple Bluetooth Earbuds,Mobiles & Accessories,Apple,14612.57,Y
+PRD01960,ASUS IdeaPad Laptop,Laptops,Apple,2617.14,Y
+PRD01961,ASUS Pavilion Laptop,Laptops,ASUS,41056.63,Y
+PRD01962,Biba Backpack,Fashion,Puma,71741.92,Y
+PRD01963,Dell IdeaPad Laptop,Laptops,Dell,16648.17,Y
+PRD01964,Whirlpool LED Television,Home Appliances,Whirlpool,60151.74,Y
+PRD01965,Prestige LED Television,Home Appliances,Prestige,2779.21,Y
+PRD01966,Nike Denim Jeans,Fashion,Biba,46421.96,Y
+PRD01967,Amul Sunflower Oil 1L,Grocery,Amul,83036.04,Y
+PRD01968,Samsung LED Television,Home Appliances,Samsung,47891.05,Y
+PRD01969,Puma Yoga Mat,Sports & Fitness,Yonex,10218.52,Y
+PRD01970,Tata Sampann Toor Dal 1kg,Grocery,Dove,16491.94,Y
+PRD01971,Adidas Casual Shirt,Fashion,Levi's,87002.08,Y
+PRD01972,Mamaearth Sunscreen SPF 50,Beauty & Personal Care,Lakme,58363.98,Y
+PRD01973,Adidas Backpack,Fashion,Levi's,27088.42,Y
+PRD01974,Biba Casual Shirt,Fashion,Levi's,83383.74,Y
+PRD01975,Tata Sampann Sunflower Oil 1L,Grocery,Aashirvaad,46217.57,Y
+PRD01976,ASUS MacBook Air,Laptops,Lenovo,852.39,Y
+PRD01977,Samsung Bluetooth Earbuds,Mobiles & Accessories,Apple,20139.44,Y
+PRD01978,Tata Sampann Basmati Rice 5kg,Grocery,Fortune,62602.43,Y
+PRD01979,Maybelline Hair Oil,Beauty & Personal Care,Nivea,44617.0,Y
+PRD01980,Apple Wireless Mouse,Laptops,HP,9243.37,Y
+PRD01981,Apple Bluetooth Earbuds,Mobiles & Accessories,Apple,49071.01,Y
+PRD01982,ASUS Pavilion Laptop,Laptops,Lenovo,17130.21,Y
+PRD01983,Penguin Wings of Fire,Books,Rupa,93810.97,Y
+PRD01984,Samsung iPhone,Mobiles & Accessories,Samsung,55201.06,Y
+PRD01985,Lenovo MacBook Air,Laptops,Apple,76075.98,Y
+PRD01986,Apple IdeaPad Laptop,Laptops,HP,2283.39,Y
+PRD01987,Nike Casual Shirt,Fashion,Puma,33513.65,Y
+PRD01988,Samsung Fast Charger,Mobiles & Accessories,Xiaomi,33468.07,Y
+PRD01989,Decathlon Football,Sports & Fitness,Boldfit,2347.43,Y
+PRD01990,Aashirvaad Whole Wheat Atta 5kg,Grocery,Fortune,77237.73,Y
+PRD01991,Dove Almonds 500g,Grocery,Dove,69154.15,Y
+PRD01992,Apple Redmi Smartphone,Mobiles & Accessories,Realme,61961.91,Y
+PRD01993,Himalaya Face Moisturizer,Beauty & Personal Care,Maybelline,45822.92,Y
+PRD01994,Yonex Cricket Bat,Sports & Fitness,Decathlon,71206.71,Y
+PRD01995,Penguin Wings of Fire,Books,Rupa,32223.03,Y
+PRD01996,Scholastic Wings of Fire,Books,HarperCollins,87954.7,Y
+PRD01997,Apple Fast Charger,Mobiles & Accessories,Samsung,77477.5,N
+PRD01998,ASUS Inspiron Laptop,Laptops,Dell,52435.86,Y
+PRD01999,Puma Running Shoes,Fashion,Adidas,25927.47,Y
+PRD02000,Aashirvaad Basmati Rice 5kg,Grocery,Dove,32750.86,Y
+PRD02001,Dove Whole Wheat Atta 5kg,Grocery,Dove,5878.96,Y
+PRD02002,Maybelline Face Wash,Beauty & Personal Care,Maybelline,17155.36,Y
+PRD02003,Prestige Mixer Grinder,Home Appliances,Whirlpool,20555.09,Y
+PRD02004,Apple Galaxy Smartphone,Mobiles & Accessories,Xiaomi,18606.23,Y
+PRD02005,Scholastic Python Programming,Books,Rupa,23949.99,Y
+PRD02006,Samsung Bluetooth Earbuds,Mobiles & Accessories,Samsung,29164.49,Y
+PRD02007,Puma Backpack,Fashion,Adidas,47543.77,Y
+PRD02008,Xiaomi Redmi Smartphone,Mobiles & Accessories,OnePlus,71168.85,Y
+PRD02009,Rupa Python Programming,Books,Oxford,35417.75,Y
+PRD02010,Oxford The Alchemist,Books,Rupa,17704.3,Y
+PRD02011,Xiaomi Nord Smartphone,Mobiles & Accessories,Apple,38733.89,Y
+PRD02012,Prestige Front Load Washing Machine,Home Appliances,Samsung,25045.66,Y
+PRD02013,Samsung Fast Charger,Mobiles & Accessories,Realme,51561.9,Y
+PRD02014,Apple Galaxy Smartphone,Mobiles & Accessories,Realme,81161.65,Y
+PRD02015,Dove Sunflower Oil 1L,Grocery,Fortune,49567.17,Y
+PRD02016,Levi's Cotton T-Shirt,Fashion,Puma,87821.79,Y
+PRD02017,Lakme Face Wash,Beauty & Personal Care,Nivea,1109.58,Y
+PRD02018,Apple Protective Phone Case,Mobiles & Accessories,Samsung,31064.12,Y
+PRD02019,Rupa Python Programming,Books,Oxford,39968.52,Y
+PRD02020,Amul Sunflower Oil 1L,Grocery,Amul,79469.94,Y
+PRD02021,Puma Badminton Racket,Sports & Fitness,Boldfit,68254.59,Y
+PRD02022,HarperCollins Atomic Habits,Books,HarperCollins,84670.05,Y
+PRD02023,Penguin Python Programming,Books,Scholastic,16397.19,Y
+PRD02024,Nike Cotton T-Shirt,Fashion,Biba,27776.38,Y
+PRD02025,Penguin Python Programming,Books,Scholastic,78473.98,Y
+PRD02026,Lakme Face Moisturizer,Beauty & Personal Care,Maybelline,3271.31,Y
+PRD02027,Yonex Football,Sports & Fitness,Puma,84719.56,Y
+PRD02028,Scholastic Atomic Habits,Books,Penguin,28140.85,Y
+PRD02029,Levi's Casual Shirt,Fashion,Puma,74303.05,Y
+PRD02030,Mamaearth Face Wash,Beauty & Personal Care,Nivea,46464.96,Y
+PRD02031,Maybelline Face Wash,Beauty & Personal Care,Maybelline,74935.46,Y
+PRD02032,HP VivoBook Laptop,Laptops,Apple,93145.25,Y
+PRD02033,Adidas Women's Kurta,Fashion,Levi's,20350.98,Y
+PRD02034,Penguin The Psychology of Money,Books,Oxford,32426.78,Y
+PRD02035,Puma Cricket Bat,Sports & Fitness,Nike,7544.0,Y
+PRD02036,OnePlus Galaxy Smartphone,Mobiles & Accessories,Realme,73123.98,Y
+PRD02037,LG LED Television,Home Appliances,Prestige,77680.58,Y
+PRD02038,Apple Bluetooth Earbuds,Mobiles & Accessories,OnePlus,65512.28,N
+PRD02039,Realme Bluetooth Earbuds,Mobiles & Accessories,Samsung,19107.47,Y
+PRD02040,Puma Football,Sports & Fitness,Puma,81153.77,Y
+PRD02041,ASUS VivoBook Laptop,Laptops,Lenovo,6363.75,Y
+PRD02042,Realme Nord Smartphone,Mobiles & Accessories,OnePlus,58055.7,N
+PRD02043,Dell Pavilion Laptop,Laptops,Dell,91420.62,Y
+PRD02044,Dove Almonds 500g,Grocery,Tata Sampann,19874.5,Y
+PRD02045,Yonex Football,Sports & Fitness,Yonex,9749.91,Y
+PRD02046,Prestige Front Load Washing Machine,Home Appliances,Whirlpool,74346.98,Y
+PRD02047,Levi's Cotton T-Shirt,Fashion,Levi's,42091.24,Y
+PRD02048,HarperCollins The Psychology of Money,Books,Rupa,46447.44,N
+PRD02049,Philips LED Television,Home Appliances,Prestige,93117.31,Y
+PRD02050,Scholastic Wings of Fire,Books,Oxford,70198.0,Y
+PRD02051,Puma Cotton T-Shirt,Fashion,Levi's,81247.98,Y
+PRD02052,Samsung Steam Iron,Home Appliances,LG,54767.12,Y
+PRD02053,Lenovo MacBook Air,Laptops,Lenovo,84003.03,Y
+PRD02054,Xiaomi Fast Charger,Mobiles & Accessories,Realme,23513.37,Y
+PRD02055,Dell IdeaPad Laptop,Laptops,Dell,30933.63,Y
+PRD02056,Nike Cricket Bat,Sports & Fitness,Puma,11106.23,Y
+PRD02057,HarperCollins Python Programming,Books,Scholastic,65469.94,Y
+PRD02058,Aashirvaad Toor Dal 1kg,Grocery,Fortune,16985.48,Y
+PRD02059,Apple Redmi Smartphone,Mobiles & Accessories,Samsung,8074.34,Y
+PRD02060,Adidas Running Shoes,Fashion,Levi's,61908.56,Y
+PRD02061,Adidas Running Shoes,Fashion,Levi's,34019.36,Y
+PRD02062,Nike Backpack,Fashion,Adidas,20397.05,N
+PRD02063,Maybelline Body Lotion,Beauty & Personal Care,Maybelline,35605.59,Y
+PRD02064,Fortune Sunflower Oil 1L,Grocery,Tata Sampann,81590.21,Y
+PRD02065,OnePlus Galaxy Smartphone,Mobiles & Accessories,OnePlus,3201.06,Y
+PRD02066,Prestige Steam Iron,Home Appliances,Whirlpool,27763.28,Y
+PRD02067,Penguin  ikigai,Books,Rupa,8573.22,Y
+PRD02068,Realme Redmi Smartphone,Mobiles & Accessories,Realme,20590.58,Y
+PRD02069,Rupa The Psychology of Money,Books,Oxford,27639.56,Y
+PRD02070,Puma Running Shoes,Fashion,Nike,15779.55,Y
+PRD02071,Maybelline Shampoo 650ml,Beauty & Personal Care,Lakme,29208.4,Y
+PRD02072,Amul Whole Wheat Atta 5kg,Grocery,Amul,55731.02,Y
+PRD02073,Puma Dumbbell Set,Sports & Fitness,Nike,42049.21,Y
+PRD02074,Fortune Organic Honey 500g,Grocery,Fortune,72548.9,Y
+PRD02075,OnePlus iPhone,Mobiles & Accessories,Samsung,5293.84,Y
+PRD02076,Nike Yoga Mat,Sports & Fitness,Decathlon,7844.12,Y
+PRD02077,Apple VivoBook Laptop,Laptops,ASUS,42232.91,Y
+PRD02078,ASUS MacBook Air,Laptops,Lenovo,94115.87,Y
+PRD02079,OnePlus iPhone,Mobiles & Accessories,OnePlus,69940.96,Y
+PRD02080,Xiaomi Fast Charger,Mobiles & Accessories,Xiaomi,3579.26,Y
+PRD02081,Nike Badminton Racket,Sports & Fitness,Puma,1336.29,Y
+PRD02082,Samsung LED Television,Home Appliances,Whirlpool,62763.32,Y
+PRD02083,Nike Yoga Mat,Sports & Fitness,Nike,38580.4,Y
+PRD02084,Yonex Football,Sports & Fitness,Boldfit,32553.11,Y
+PRD02085,Prestige Refrigerator,Home Appliances,Whirlpool,75273.85,Y
+PRD02086,Samsung Mixer Grinder,Home Appliances,LG,22403.49,Y
+PRD02087,Samsung iPhone,Mobiles & Accessories,Realme,42646.74,Y
+PRD02088,Prestige Mixer Grinder,Home Appliances,Prestige,82064.66,Y
+PRD02089,Puma Yoga Mat,Sports & Fitness,Decathlon,27368.61,Y
+PRD02090,Apple Protective Phone Case,Mobiles & Accessories,Realme,28454.92,N
+PRD02091,Himalaya Body Lotion,Beauty & Personal Care,Himalaya,71767.64,Y
+PRD02092,Scholastic  ikigai,Books,Rupa,21047.89,Y
+PRD02093,Amul Basmati Rice 5kg,Grocery,Fortune,39658.41,Y
+PRD02094,Adidas Denim Jeans,Fashion,Puma,8176.88,Y
+PRD02095,Yonex Badminton Racket,Sports & Fitness,Nike,93358.97,Y
+PRD02096,Fortune Toor Dal 1kg,Grocery,Dove,43079.09,Y
+PRD02097,Lakme Body Lotion,Beauty & Personal Care,Lakme,7014.87,Y
+PRD02098,Oxford  ikigai,Books,Penguin,34454.9,Y
+PRD02099,Dove Sunflower Oil 1L,Grocery,Amul,16637.04,Y
+PRD02100,Lakme Face Wash,Beauty & Personal Care,Nivea,42652.48,Y
+PRD02101,Biba Denim Jeans,Fashion,Nike,28337.28,Y
+PRD02102,Apple Bluetooth Earbuds,Mobiles & Accessories,Xiaomi,30206.96,Y
+PRD02103,Philips Steam Iron,Home Appliances,LG,5648.45,Y
+PRD02104,Decathlon Badminton Racket,Sports & Fitness,Nike,47028.67,Y
+PRD02105,Dell Inspiron Laptop,Laptops,Apple,26927.23,Y
+PRD02106,Yonex Badminton Racket,Sports & Fitness,Boldfit,49316.92,Y
+PRD02107,Boldfit Badminton Racket,Sports & Fitness,Puma,4990.97,Y
+PRD02108,Whirlpool Steam Iron,Home Appliances,Philips,55517.99,Y
+PRD02109,Yonex Cricket Bat,Sports & Fitness,Puma,2776.59,Y
+PRD02110,Amul Sunflower Oil 1L,Grocery,Aashirvaad,43582.56,Y
+PRD02111,Maybelline Shampoo 650ml,Beauty & Personal Care,Lakme,40960.25,N
+PRD02112,Nike Yoga Mat,Sports & Fitness,Yonex,51192.15,Y
+PRD02113,Apple Fast Charger,Mobiles & Accessories,Xiaomi,69062.08,Y
+PRD02114,Xiaomi Protective Phone Case,Mobiles & Accessories,Samsung,39511.12,Y
+PRD02115,Oxford Atomic Habits,Books,Scholastic,94606.52,Y
+PRD02116,Puma Casual Shirt,Fashion,Biba,17593.36,N
+PRD02117,HarperCollins The Psychology of Money,Books,Oxford,32952.51,Y
+PRD02118,Apple Redmi Smartphone,Mobiles & Accessories,Xiaomi,3043.12,Y
+PRD02119,HP IdeaPad Laptop,Laptops,Apple,76908.34,Y
+PRD02120,Xiaomi Galaxy Smartphone,Mobiles & Accessories,Xiaomi,33879.7,Y
+PRD02121,Philips Refrigerator,Home Appliances,Samsung,54006.49,Y
+PRD02122,Yonex Fitness Band,Sports & Fitness,Decathlon,72953.55,Y
+PRD02123,HarperCollins The Psychology of Money,Books,Rupa,27210.32,Y
+PRD02124,Mamaearth Face Moisturizer,Beauty & Personal Care,Nivea,15091.4,Y
+PRD02125,Yonex Yoga Mat,Sports & Fitness,Nike,49482.91,Y
+PRD02126,HP Pavilion Laptop,Laptops,ASUS,31030.91,Y
+PRD02127,Lakme Face Moisturizer,Beauty & Personal Care,Lakme,5360.57,Y
+PRD02128,Decathlon Cricket Bat,Sports & Fitness,Puma,83071.51,Y
+PRD02129,Realme iPhone,Mobiles & Accessories,Realme,76980.08,Y
+PRD02130,Yonex Yoga Mat,Sports & Fitness,Nike,63822.74,Y
+PRD02131,Xiaomi Galaxy Smartphone,Mobiles & Accessories,OnePlus,55547.58,Y
+PRD02132,Realme Galaxy Smartphone,Mobiles & Accessories,Realme,39839.41,Y
+PRD02133,Dove Almonds 500g,Grocery,Amul,4287.82,Y
+PRD02134,Apple VivoBook Laptop,Laptops,Dell,3067.07,Y
+PRD02135,Yonex Badminton Racket,Sports & Fitness,Nike,16101.92,Y
+PRD02136,HP MacBook Air,Laptops,HP,28689.11,Y
+PRD02137,Biba Women's Kurta,Fashion,Adidas,37046.45,Y
+PRD02138,Mamaearth Shampoo 650ml,Beauty & Personal Care,Maybelline,59163.01,Y
+PRD02139,Apple Fast Charger,Mobiles & Accessories,Apple,636.71,Y
+PRD02140,Rupa Wings of Fire,Books,HarperCollins,93672.6,Y
+PRD02141,Yonex Badminton Racket,Sports & Fitness,Nike,23458.23,Y
+PRD02142,Himalaya Hair Oil,Beauty & Personal Care,Nivea,13547.4,Y
+PRD02143,Realme Fast Charger,Mobiles & Accessories,OnePlus,74904.16,Y
+PRD02144,Oxford The Alchemist,Books,Oxford,11232.74,Y
+PRD02145,Aashirvaad Basmati Rice 5kg,Grocery,Dove,37867.49,Y
+PRD02146,Oxford The Alchemist,Books,Oxford,43825.65,Y
+PRD02147,Mamaearth Sunscreen SPF 50,Beauty & Personal Care,Maybelline,53493.71,Y
+PRD02148,Biba Casual Shirt,Fashion,Biba,33384.76,Y
+PRD02149,Fortune Sunflower Oil 1L,Grocery,Amul,8967.63,Y
+PRD02150,Adidas Casual Shirt,Fashion,Puma,86436.29,Y
+PRD02151,Tata Sampann Basmati Rice 5kg,Grocery,Amul,7174.11,Y
+PRD02152,Biba Women's Kurta,Fashion,Levi's,32523.73,Y
+PRD02153,Prestige Air Fryer,Home Appliances,Philips,4921.23,Y
+PRD02154,Prestige LED Television,Home Appliances,LG,76286.25,Y
+PRD02155,Levi's Backpack,Fashion,Biba,80646.29,Y
+PRD02156,Lenovo IdeaPad Laptop,Laptops,HP,17100.36,Y
+PRD02157,Xiaomi Galaxy Smartphone,Mobiles & Accessories,Samsung,21918.39,Y
+PRD02158,ASUS Wireless Mouse,Laptops,Lenovo,38204.47,Y
+PRD02159,Lakme Face Moisturizer,Beauty & Personal Care,Lakme,23196.99,Y
+PRD02160,Himalaya Hair Oil,Beauty & Personal Care,Himalaya,65090.44,Y
+PRD02161,Lenovo IdeaPad Laptop,Laptops,ASUS,42486.66,Y
+PRD02162,Lenovo MacBook Air,Laptops,Apple,27795.58,Y
+PRD02163,Dell Inspiron Laptop,Laptops,Apple,45974.34,Y
+PRD02164,Amul Basmati Rice 5kg,Grocery,Tata Sampann,64230.33,Y
+PRD02165,Apple Inspiron Laptop,Laptops,Apple,84108.42,Y
+PRD02166,Mamaearth Face Wash,Beauty & Personal Care,Himalaya,18621.19,Y
+PRD02167,Lenovo VivoBook Laptop,Laptops,Lenovo,47628.89,Y
+PRD02168,Nike Badminton Racket,Sports & Fitness,Boldfit,40739.08,Y
+PRD02169,Yonex Fitness Band,Sports & Fitness,Yonex,30398.28,Y
+PRD02170,Rupa Wings of Fire,Books,Rupa,31686.77,Y
+PRD02171,Aashirvaad Whole Wheat Atta 5kg,Grocery,Tata Sampann,64581.05,Y
+PRD02172,Yonex Cricket Bat,Sports & Fitness,Yonex,22814.07,Y
+PRD02173,OnePlus Galaxy Smartphone,Mobiles & Accessories,Apple,11512.91,Y
+PRD02174,Oxford  ikigai,Books,Rupa,12218.27,Y
+PRD02175,Nike Badminton Racket,Sports & Fitness,Boldfit,59439.99,N
+PRD02176,Samsung Air Fryer,Home Appliances,LG,8776.17,Y
+PRD02177,Levi's Denim Jeans,Fashion,Levi's,42036.8,Y
+PRD02178,Biba Women's Kurta,Fashion,Adidas,37565.04,Y
+PRD02179,Adidas Women's Kurta,Fashion,Nike,56839.71,N
+PRD02180,Samsung Fast Charger,Mobiles & Accessories,Xiaomi,91267.55,Y
+PRD02181,Maybelline Sunscreen SPF 50,Beauty & Personal Care,Nivea,24607.0,Y
+PRD02182,Levi's Denim Jeans,Fashion,Nike,86701.2,Y
+PRD02183,Puma Yoga Mat,Sports & Fitness,Yonex,18041.69,Y
+PRD02184,Philips Air Fryer,Home Appliances,Samsung,553.65,Y
+PRD02185,Penguin The Psychology of Money,Books,HarperCollins,1283.13,Y
+PRD02186,LG Front Load Washing Machine,Home Appliances,Prestige,31528.28,Y
+PRD02187,Puma Backpack,Fashion,Biba,79224.54,Y
+PRD02188,Puma Casual Shirt,Fashion,Biba,73944.41,Y
+PRD02189,HarperCollins The Alchemist,Books,Oxford,86499.01,Y
+PRD02190,Apple Redmi Smartphone,Mobiles & Accessories,Samsung,47047.89,Y
+PRD02191,Aashirvaad Organic Honey 500g,Grocery,Amul,55951.69,Y
+PRD02192,ASUS VivoBook Laptop,Laptops,Dell,28304.6,Y
+PRD02193,Nike Fitness Band,Sports & Fitness,Puma,44310.17,Y
+PRD02194,Dove Whole Wheat Atta 5kg,Grocery,Tata Sampann,8781.93,Y
+PRD02195,Lenovo MacBook Air,Laptops,HP,82690.08,Y
+PRD02196,LG Refrigerator,Home Appliances,Prestige,67168.82,Y
+PRD02197,Maybelline Hair Oil,Beauty & Personal Care,Lakme,50068.17,Y
+PRD02198,Rupa Wings of Fire,Books,Oxford,38833.16,Y
+PRD02199,Lenovo Wireless Mouse,Laptops,Apple,66348.79,Y
+PRD02200,OnePlus Bluetooth Earbuds,Mobiles & Accessories,Apple,32895.56,Y
+PRD02201,Yonex Badminton Racket,Sports & Fitness,Yonex,86108.95,Y
+PRD02202,Samsung Air Fryer,Home Appliances,LG,40820.59,Y
+PRD02203,LG Steam Iron,Home Appliances,LG,74591.74,Y
+PRD02204,Scholastic Python Programming,Books,Penguin,1384.79,Y
+PRD02205,Tata Sampann Almonds 500g,Grocery,Aashirvaad,80498.91,Y
+PRD02206,Tata Sampann Whole Wheat Atta 5kg,Grocery,Aashirvaad,55032.23,Y
+PRD02207,Amul Whole Wheat Atta 5kg,Grocery,Amul,42414.74,Y
+PRD02208,Yonex Cricket Bat,Sports & Fitness,Decathlon,14083.02,Y
+PRD02209,Biba Backpack,Fashion,Adidas,52252.74,Y
+PRD02210,Oxford The Alchemist,Books,Rupa,78927.78,Y
+PRD02211,HarperCollins Wings of Fire,Books,Scholastic,62822.33,Y
+PRD02212,Scholastic Python Programming,Books,Rupa,29410.51,Y
+PRD02213,Adidas Denim Jeans,Fashion,Levi's,79350.82,Y
+PRD02214,Lakme Body Lotion,Beauty & Personal Care,Nivea,11310.41,Y
+PRD02215,Philips Refrigerator,Home Appliances,LG,10107.96,Y
+PRD02216,Puma Denim Jeans,Fashion,Adidas,14416.78,Y
+PRD02217,Mamaearth Shampoo 650ml,Beauty & Personal Care,Maybelline,14416.05,Y
+PRD02218,Oxford The Psychology of Money,Books,Rupa,11183.88,N
+PRD02219,Samsung Fast Charger,Mobiles & Accessories,OnePlus,93254.01,Y
+PRD02220,Adidas Cotton T-Shirt,Fashion,Biba,4894.61,N
+PRD02221,Realme Nord Smartphone,Mobiles & Accessories,Xiaomi,31431.79,Y
+PRD02222,Dell VivoBook Laptop,Laptops,Lenovo,51258.65,Y
+PRD02223,ASUS IdeaPad Laptop,Laptops,Lenovo,81688.16,Y
+PRD02224,Nike Backpack,Fashion,Adidas,66943.15,N
+PRD02225,Philips Air Fryer,Home Appliances,Samsung,77127.0,Y
+PRD02226,Penguin The Alchemist,Books,Oxford,5359.24,Y
+PRD02227,Puma Casual Shirt,Fashion,Biba,49495.64,Y
+PRD02228,Nivea Sunscreen SPF 50,Beauty & Personal Care,Maybelline,87705.61,Y
+PRD02229,HP Pavilion Laptop,Laptops,HP,89562.66,Y
+PRD02230,HP VivoBook Laptop,Laptops,Apple,21800.64,Y
+PRD02231,Puma Yoga Mat,Sports & Fitness,Boldfit,56114.12,Y
+PRD02232,Whirlpool Refrigerator,Home Appliances,LG,60082.89,Y
+PRD02233,Philips Air Fryer,Home Appliances,LG,87662.23,Y
+PRD02234,Decathlon Fitness Band,Sports & Fitness,Decathlon,11895.46,Y
+PRD02235,Fortune Sunflower Oil 1L,Grocery,Amul,93587.27,Y
+PRD02236,Nike Football,Sports & Fitness,Nike,73763.99,Y
+PRD02237,Puma Football,Sports & Fitness,Puma,51414.58,Y
+PRD02238,Nivea Hair Oil,Beauty & Personal Care,Lakme,5821.95,N
+PRD02239,Puma Backpack,Fashion,Puma,21249.77,Y
+PRD02240,Maybelline Body Lotion,Beauty & Personal Care,Mamaearth,52416.55,Y
+PRD02241,Xiaomi Nord Smartphone,Mobiles & Accessories,Realme,20266.69,Y
+PRD02242,LG Mixer Grinder,Home Appliances,Whirlpool,41841.8,Y
+PRD02243,Adidas Denim Jeans,Fashion,Nike,5864.73,Y
+PRD02244,Apple Nord Smartphone,Mobiles & Accessories,Xiaomi,33588.03,Y
+PRD02245,ASUS Inspiron Laptop,Laptops,Dell,42008.84,Y
+PRD02246,Himalaya Shampoo 650ml,Beauty & Personal Care,Himalaya,56217.18,Y
+PRD02247,Levi's Running Shoes,Fashion,Biba,54862.37,Y
+PRD02248,Levi's Cotton T-Shirt,Fashion,Levi's,12457.99,Y
+PRD02249,Biba Cotton T-Shirt,Fashion,Adidas,22429.7,Y
+PRD02250,Realme Protective Phone Case,Mobiles & Accessories,Realme,38611.83,Y
+PRD02251,Prestige Steam Iron,Home Appliances,Prestige,71121.39,Y
+PRD02252,Rupa  ikigai,Books,Penguin,32711.75,Y
+PRD02253,Maybelline Shampoo 650ml,Beauty & Personal Care,Mamaearth,86535.04,N
+PRD02254,LG Refrigerator,Home Appliances,Philips,34824.02,Y
+PRD02255,Himalaya Body Lotion,Beauty & Personal Care,Mamaearth,21369.28,Y
+PRD02256,ASUS Pavilion Laptop,Laptops,ASUS,77358.8,Y
+PRD02257,Aashirvaad Basmati Rice 5kg,Grocery,Amul,90673.46,Y
+PRD02258,OnePlus iPhone,Mobiles & Accessories,Samsung,70691.86,Y
+PRD02259,Fortune Whole Wheat Atta 5kg,Grocery,Aashirvaad,54060.74,Y
+PRD02260,Apple Wireless Mouse,Laptops,HP,48544.58,Y
+PRD02261,Lenovo VivoBook Laptop,Laptops,Lenovo,63239.45,Y
+PRD02262,LG Front Load Washing Machine,Home Appliances,LG,4393.42,Y
+PRD02263,Mamaearth Face Wash,Beauty & Personal Care,Nivea,4095.54,Y
+PRD02264,Nivea Body Lotion,Beauty & Personal Care,Himalaya,55249.96,Y
+PRD02265,Maybelline Sunscreen SPF 50,Beauty & Personal Care,Mamaearth,17036.74,Y
+PRD02266,Maybelline Shampoo 650ml,Beauty & Personal Care,Maybelline,71028.47,Y
+PRD02267,Nivea Body Lotion,Beauty & Personal Care,Himalaya,63852.22,Y
+PRD02268,Penguin  ikigai,Books,Oxford,49009.87,Y
+PRD02269,Mamaearth Body Lotion,Beauty & Personal Care,Lakme,7747.07,Y
+PRD02270,Decathlon Football,Sports & Fitness,Decathlon,4391.13,Y
+PRD02271,Puma Fitness Band,Sports & Fitness,Decathlon,89945.91,Y
+PRD02272,Prestige Steam Iron,Home Appliances,Samsung,4881.39,Y
+PRD02273,Decathlon Cricket Bat,Sports & Fitness,Yonex,27046.68,Y
+PRD02274,Nike Women's Kurta,Fashion,Puma,71566.01,Y
+PRD02275,Samsung Bluetooth Earbuds,Mobiles & Accessories,Realme,33626.01,Y
+PRD02276,HarperCollins The Psychology of Money,Books,Rupa,28649.21,Y
+PRD02277,Prestige Steam Iron,Home Appliances,Whirlpool,76626.13,Y
+PRD02278,Apple Protective Phone Case,Mobiles & Accessories,Realme,61170.81,Y
+PRD02279,Xiaomi Nord Smartphone,Mobiles & Accessories,OnePlus,66405.44,Y
+PRD02280,Decathlon Yoga Mat,Sports & Fitness,Decathlon,67054.57,Y
+PRD02281,Scholastic Atomic Habits,Books,Scholastic,55342.41,Y
+PRD02282,Biba Cotton T-Shirt,Fashion,Nike,54006.78,Y
+PRD02283,Scholastic Atomic Habits,Books,Scholastic,75887.75,Y
+PRD02284,Philips Refrigerator,Home Appliances,Prestige,64403.93,Y
+PRD02285,Lakme Face Moisturizer,Beauty & Personal Care,Himalaya,65935.93,Y
+PRD02286,Whirlpool Air Fryer,Home Appliances,LG,36538.78,Y
+PRD02287,Apple Galaxy Smartphone,Mobiles & Accessories,Xiaomi,20966.5,Y
+PRD02288,HarperCollins The Psychology of Money,Books,Rupa,29084.24,Y
+PRD02289,HP Wireless Mouse,Laptops,ASUS,67623.53,Y
+PRD02290,Tata Sampann Toor Dal 1kg,Grocery,Amul,5738.18,Y
+PRD02291,Rupa Wings of Fire,Books,Scholastic,88684.09,N
+PRD02292,Puma Denim Jeans,Fashion,Nike,4053.75,Y
+PRD02293,Lenovo Pavilion Laptop,Laptops,Dell,48477.3,Y
+PRD02294,Levi's Denim Jeans,Fashion,Adidas,1479.93,N
+PRD02295,Philips Steam Iron,Home Appliances,LG,13684.77,N
+PRD02296,Nike Denim Jeans,Fashion,Puma,42742.08,N
+PRD02297,Boldfit Dumbbell Set,Sports & Fitness,Decathlon,27217.44,Y
+PRD02298,Boldfit Yoga Mat,Sports & Fitness,Puma,68898.7,Y
+PRD02299,Nike Cotton T-Shirt,Fashion,Biba,862.83,Y
+PRD02300,Maybelline Sunscreen SPF 50,Beauty & Personal Care,Maybelline,29804.2,N
+PRD02301,LG Steam Iron,Home Appliances,LG,3415.88,Y
+PRD02302,Apple Nord Smartphone,Mobiles & Accessories,Apple,57125.95,Y
+PRD02303,Decathlon Fitness Band,Sports & Fitness,Decathlon,79412.94,Y
+PRD02304,Prestige Front Load Washing Machine,Home Appliances,Samsung,75403.18,Y
+PRD02305,Fortune Almonds 500g,Grocery,Tata Sampann,16390.66,Y
+PRD02306,Realme Fast Charger,Mobiles & Accessories,Apple,14835.21,Y
+PRD02307,Apple Redmi Smartphone,Mobiles & Accessories,Samsung,16626.77,Y
+PRD02308,Philips Refrigerator,Home Appliances,Samsung,58415.36,Y
+PRD02309,Biba Women's Kurta,Fashion,Levi's,54069.61,Y
+PRD02310,Tata Sampann Basmati Rice 5kg,Grocery,Aashirvaad,85737.2,Y
+PRD02311,Dell IdeaPad Laptop,Laptops,ASUS,72498.34,Y
+PRD02312,Samsung Front Load Washing Machine,Home Appliances,Philips,65460.41,Y
+PRD02313,Decathlon Dumbbell Set,Sports & Fitness,Yonex,56157.94,N
+PRD02314,Dove Sunflower Oil 1L,Grocery,Dove,14021.3,Y
+PRD02315,OnePlus Nord Smartphone,Mobiles & Accessories,OnePlus,64479.7,Y
+PRD02316,Apple Wireless Mouse,Laptops,Apple,30855.62,N
+PRD02317,Himalaya Sunscreen SPF 50,Beauty & Personal Care,Lakme,91444.79,Y
+PRD02318,Apple Galaxy Smartphone,Mobiles & Accessories,Apple,17965.35,Y
+PRD02319,Adidas Running Shoes,Fashion,Levi's,89188.96,Y
+PRD02320,Aashirvaad Organic Honey 500g,Grocery,Fortune,25595.46,Y
+PRD02321,Mamaearth Face Wash,Beauty & Personal Care,Lakme,23079.32,Y
+PRD02322,Philips Front Load Washing Machine,Home Appliances,Whirlpool,74792.32,Y
+PRD02323,Nike Cotton T-Shirt,Fashion,Biba,24148.86,Y
+PRD02324,Oxford Atomic Habits,Books,Scholastic,17726.26,Y
+PRD02325,Penguin The Alchemist,Books,Penguin,37742.94,Y
+PRD02326,LG Mixer Grinder,Home Appliances,Philips,14873.64,Y
+PRD02327,Penguin  ikigai,Books,Penguin,31661.87,Y
+PRD02328,Mamaearth Sunscreen SPF 50,Beauty & Personal Care,Himalaya,15961.5,Y
+PRD02329,Puma Denim Jeans,Fashion,Puma,66761.85,Y
+PRD02330,Samsung Refrigerator,Home Appliances,Samsung,4459.59,Y
+PRD02331,Decathlon Fitness Band,Sports & Fitness,Puma,62163.77,Y
+PRD02332,Apple VivoBook Laptop,Laptops,HP,16635.55,Y
+PRD02333,Apple Galaxy Smartphone,Mobiles & Accessories,Xiaomi,20245.82,Y
+PRD02334,Nike Women's Kurta,Fashion,Nike,63342.41,Y
+PRD02335,Apple Pavilion Laptop,Laptops,ASUS,15614.82,Y
+PRD02336,Oxford  ikigai,Books,Rupa,82455.74,Y
+PRD02337,Himalaya Body Lotion,Beauty & Personal Care,Himalaya,60004.6,Y
+PRD02338,HP Inspiron Laptop,Laptops,HP,8949.68,Y
+PRD02339,Maybelline Sunscreen SPF 50,Beauty & Personal Care,Nivea,15439.93,Y
+PRD02340,Mamaearth Sunscreen SPF 50,Beauty & Personal Care,Himalaya,53282.65,Y
+PRD02341,Aashirvaad Whole Wheat Atta 5kg,Grocery,Amul,22080.98,Y
+PRD02342,Penguin Python Programming,Books,Scholastic,37259.13,Y
+PRD02343,Fortune Almonds 500g,Grocery,Aashirvaad,43798.93,Y
+PRD02344,LG Air Fryer,Home Appliances,LG,7798.3,Y
+PRD02345,Fortune Organic Honey 500g,Grocery,Tata Sampann,56589.55,Y
+PRD02346,Dell IdeaPad Laptop,Laptops,Apple,28865.32,Y
+PRD02347,Samsung Front Load Washing Machine,Home Appliances,Whirlpool,14624.52,Y
+PRD02348,Mamaearth Sunscreen SPF 50,Beauty & Personal Care,Maybelline,55525.11,Y
+PRD02349,OnePlus Redmi Smartphone,Mobiles & Accessories,Apple,21763.34,Y
+PRD02350,Adidas Casual Shirt,Fashion,Puma,87199.41,Y
+PRD02351,Puma Cricket Bat,Sports & Fitness,Nike,1573.29,Y
+PRD02352,Nivea Face Moisturizer,Beauty & Personal Care,Himalaya,21227.21,Y
+PRD02353,OnePlus Redmi Smartphone,Mobiles & Accessories,Xiaomi,9520.42,Y
+PRD02354,Adidas Running Shoes,Fashion,Biba,46616.16,Y
+PRD02355,Samsung Galaxy Smartphone,Mobiles & Accessories,Xiaomi,50133.71,N
+PRD02356,Puma Badminton Racket,Sports & Fitness,Decathlon,94272.01,Y
+PRD02357,LG Mixer Grinder,Home Appliances,Whirlpool,20477.93,Y
+PRD02358,Lakme Hair Oil,Beauty & Personal Care,Himalaya,18862.53,Y
+PRD02359,LG Refrigerator,Home Appliances,Prestige,37011.06,Y
+PRD02360,Mamaearth Hair Oil,Beauty & Personal Care,Maybelline,56844.74,Y
+PRD02361,Apple Protective Phone Case,Mobiles & Accessories,Apple,3611.84,Y
+PRD02362,Amul Sunflower Oil 1L,Grocery,Tata Sampann,16797.27,Y
+PRD02363,Rupa  ikigai,Books,Scholastic,29091.2,Y
+PRD02364,HP Wireless Mouse,Laptops,ASUS,57227.13,Y
+PRD02365,Scholastic Wings of Fire,Books,Rupa,9462.4,Y
+PRD02366,Oxford Atomic Habits,Books,HarperCollins,3214.49,Y
+PRD02367,Rupa  ikigai,Books,HarperCollins,72067.65,Y
+PRD02368,Biba Denim Jeans,Fashion,Levi's,15274.8,Y
+PRD02369,Xiaomi Fast Charger,Mobiles & Accessories,OnePlus,1322.16,Y
+PRD02370,Rupa Python Programming,Books,Oxford,33966.42,Y
+PRD02371,Mamaearth Face Moisturizer,Beauty & Personal Care,Mamaearth,62266.39,Y
+PRD02372,Adidas Cotton T-Shirt,Fashion,Levi's,29097.71,Y
+PRD02373,Apple Nord Smartphone,Mobiles & Accessories,OnePlus,13630.98,Y
+PRD02374,Puma Casual Shirt,Fashion,Puma,8293.53,Y
+PRD02375,Aashirvaad Basmati Rice 5kg,Grocery,Dove,82953.42,Y
+PRD02376,Nivea Body Lotion,Beauty & Personal Care,Maybelline,41072.86,Y
+PRD02377,Lenovo IdeaPad Laptop,Laptops,ASUS,2192.51,Y
+PRD02378,Levi's Backpack,Fashion,Biba,88107.96,Y
+PRD02379,Realme Galaxy Smartphone,Mobiles & Accessories,Apple,67173.82,Y
+PRD02380,Nike Badminton Racket,Sports & Fitness,Nike,47793.66,Y
+PRD02381,Apple iPhone,Mobiles & Accessories,Xiaomi,89410.37,Y
+PRD02382,Lakme Face Wash,Beauty & Personal Care,Himalaya,73189.14,Y
+PRD02383,Biba Denim Jeans,Fashion,Levi's,17099.01,Y
+PRD02384,Mamaearth Face Moisturizer,Beauty & Personal Care,Lakme,85531.94,Y
+PRD02385,Mamaearth Shampoo 650ml,Beauty & Personal Care,Himalaya,52090.93,Y
+PRD02386,Adidas Cotton T-Shirt,Fashion,Levi's,69441.96,Y
+PRD02387,Mamaearth Hair Oil,Beauty & Personal Care,Nivea,13734.6,Y
+PRD02388,Maybelline Sunscreen SPF 50,Beauty & Personal Care,Mamaearth,91643.4,Y
+PRD02389,Apple Pavilion Laptop,Laptops,Apple,39335.96,Y
+PRD02390,Philips Air Fryer,Home Appliances,Whirlpool,74464.45,Y
+PRD02391,Scholastic  ikigai,Books,Oxford,85619.97,Y
+PRD02392,Adidas Casual Shirt,Fashion,Levi's,86446.09,N
+PRD02393,Puma Football,Sports & Fitness,Yonex,12288.82,Y
+PRD02394,Mamaearth Face Wash,Beauty & Personal Care,Mamaearth,71634.74,Y
+PRD02395,Amul Whole Wheat Atta 5kg,Grocery,Dove,32690.45,Y
+PRD02396,Scholastic Wings of Fire,Books,HarperCollins,90991.92,Y
+PRD02397,Tata Sampann Almonds 500g,Grocery,Fortune,70451.27,Y
+PRD02398,Samsung Mixer Grinder,Home Appliances,Samsung,68475.03,Y
+PRD02399,Samsung Refrigerator,Home Appliances,LG,39346.35,Y
+PRD02400,Samsung Air Fryer,Home Appliances,Philips,29774.2,Y
+PRD02401,Philips Front Load Washing Machine,Home Appliances,LG,2911.48,Y
+PRD02402,Adidas Casual Shirt,Fashion,Biba,29354.45,Y
+PRD02403,Rupa  ikigai,Books,Penguin,3228.04,Y
+PRD02404,Puma Cricket Bat,Sports & Fitness,Boldfit,7899.13,Y
+PRD02405,ASUS Wireless Mouse,Laptops,Apple,25508.09,Y
+PRD02406,OnePlus Fast Charger,Mobiles & Accessories,Apple,6808.57,Y
+PRD02407,LG Mixer Grinder,Home Appliances,LG,33664.34,N
+PRD02408,Apple Inspiron Laptop,Laptops,HP,79859.76,Y
+PRD02409,Decathlon Badminton Racket,Sports & Fitness,Boldfit,70545.11,Y
+PRD02410,Lenovo Wireless Mouse,Laptops,Apple,81213.56,Y
+PRD02411,LG Mixer Grinder,Home Appliances,Whirlpool,86305.02,Y
+PRD02412,Oxford Atomic Habits,Books,Rupa,60463.47,Y
+PRD02413,HarperCollins Python Programming,Books,Penguin,60490.29,Y
+PRD02414,Puma Backpack,Fashion,Puma,54903.56,Y
+PRD02415,Adidas Cotton T-Shirt,Fashion,Adidas,22634.17,Y
+PRD02416,Nike Cotton T-Shirt,Fashion,Puma,51504.69,Y
+PRD02417,Samsung Fast Charger,Mobiles & Accessories,OnePlus,63465.2,Y
+PRD02418,Himalaya Sunscreen SPF 50,Beauty & Personal Care,Maybelline,19233.62,Y
+PRD02419,Nivea Face Moisturizer,Beauty & Personal Care,Mamaearth,27948.06,Y
+PRD02420,Decathlon Fitness Band,Sports & Fitness,Puma,51702.1,Y
+PRD02421,HarperCollins Wings of Fire,Books,Oxford,14026.89,Y
+PRD02422,Xiaomi iPhone,Mobiles & Accessories,Realme,40002.56,Y
+PRD02423,HP MacBook Air,Laptops,Lenovo,309.21,Y
+PRD02424,Dove Basmati Rice 5kg,Grocery,Aashirvaad,34899.02,Y
+PRD02425,Nike Casual Shirt,Fashion,Nike,60353.08,Y
+PRD02426,Himalaya Sunscreen SPF 50,Beauty & Personal Care,Mamaearth,70283.87,Y
+PRD02427,Aashirvaad Whole Wheat Atta 5kg,Grocery,Fortune,93104.33,N
+PRD02428,Apple iPhone,Mobiles & Accessories,Xiaomi,39848.23,Y
+PRD02429,Philips Front Load Washing Machine,Home Appliances,Samsung,50766.13,Y
+PRD02430,Nike Football,Sports & Fitness,Boldfit,69346.07,Y
+PRD02431,Rupa Wings of Fire,Books,Rupa,916.8,Y
+PRD02432,Yonex Yoga Mat,Sports & Fitness,Boldfit,93690.91,N
+PRD02433,Rupa  ikigai,Books,Oxford,75075.52,Y
+PRD02434,Lakme Face Wash,Beauty & Personal Care,Lakme,58482.55,Y
+PRD02435,Mamaearth Hair Oil,Beauty & Personal Care,Nivea,93375.62,Y
+PRD02436,Xiaomi Redmi Smartphone,Mobiles & Accessories,Apple,49537.53,Y
+PRD02437,Puma Backpack,Fashion,Adidas,55171.2,Y
+PRD02438,Puma Fitness Band,Sports & Fitness,Nike,5774.19,Y
+PRD02439,Puma Cotton T-Shirt,Fashion,Puma,8248.64,Y
+PRD02440,Adidas Cotton T-Shirt,Fashion,Biba,68654.69,Y
+PRD02441,Aashirvaad Almonds 500g,Grocery,Tata Sampann,6208.11,Y
+PRD02442,LG Refrigerator,Home Appliances,Samsung,88352.44,Y
+PRD02443,Realme Nord Smartphone,Mobiles & Accessories,Samsung,75050.63,Y
+PRD02444,HarperCollins Python Programming,Books,Rupa,35668.82,Y
+PRD02445,Yonex Yoga Mat,Sports & Fitness,Yonex,46487.76,Y
+PRD02446,Nike Cotton T-Shirt,Fashion,Nike,36040.43,Y
+PRD02447,Philips Refrigerator,Home Appliances,Prestige,26721.71,Y
+PRD02448,Adidas Casual Shirt,Fashion,Levi's,24578.2,Y
+PRD02449,Nike Football,Sports & Fitness,Nike,89264.53,Y
+PRD02450,HarperCollins The Psychology of Money,Books,HarperCollins,42469.02,Y
+PRD02451,Levi's Casual Shirt,Fashion,Puma,44315.92,Y
+PRD02452,Prestige Mixer Grinder,Home Appliances,Philips,92828.48,Y
+PRD02453,Fortune Almonds 500g,Grocery,Tata Sampann,91158.34,Y
+PRD02454,Nivea Face Wash,Beauty & Personal Care,Lakme,77184.09,Y
+PRD02455,Apple Nord Smartphone,Mobiles & Accessories,Realme,52784.28,Y
+PRD02456,Oxford Python Programming,Books,Scholastic,41668.0,Y
+PRD02457,Nike Yoga Mat,Sports & Fitness,Puma,14434.75,Y
+PRD02458,Samsung Redmi Smartphone,Mobiles & Accessories,Realme,91987.85,Y
+PRD02459,Dove Sunflower Oil 1L,Grocery,Tata Sampann,6994.48,Y
+PRD02460,Penguin The Psychology of Money,Books,Oxford,3751.59,N
+PRD02461,Mamaearth Face Moisturizer,Beauty & Personal Care,Nivea,16628.99,Y
+PRD02462,Fortune Sunflower Oil 1L,Grocery,Aashirvaad,28769.47,Y
+PRD02463,Biba Running Shoes,Fashion,Levi's,69458.65,Y
+PRD02464,Whirlpool Steam Iron,Home Appliances,Prestige,69324.97,Y
+PRD02465,Lenovo MacBook Air,Laptops,HP,83210.77,N
+PRD02466,Fortune Sunflower Oil 1L,Grocery,Amul,25791.12,Y
+PRD02467,Samsung Mixer Grinder,Home Appliances,Whirlpool,1753.53,Y
+PRD02468,Himalaya Shampoo 650ml,Beauty & Personal Care,Lakme,82910.99,Y
+PRD02469,Philips Steam Iron,Home Appliances,Samsung,40707.93,Y
+PRD02470,Apple Protective Phone Case,Mobiles & Accessories,Xiaomi,49265.7,Y
+PRD02471,Nike Fitness Band,Sports & Fitness,Boldfit,37333.29,Y
+PRD02472,Oxford Python Programming,Books,HarperCollins,19386.69,Y
+PRD02473,HarperCollins The Psychology of Money,Books,Rupa,50173.86,Y
+PRD02474,Fortune Organic Honey 500g,Grocery,Aashirvaad,77854.23,Y
+PRD02475,Aashirvaad Sunflower Oil 1L,Grocery,Aashirvaad,31448.28,Y
+PRD02476,Aashirvaad Basmati Rice 5kg,Grocery,Aashirvaad,39270.2,Y
+PRD02477,Biba Backpack,Fashion,Puma,78382.71,Y
+PRD02478,Mamaearth Shampoo 650ml,Beauty & Personal Care,Nivea,79347.04,Y
+PRD02479,Decathlon Yoga Mat,Sports & Fitness,Nike,39953.11,Y
+PRD02480,Biba Cotton T-Shirt,Fashion,Levi's,91156.26,Y
+PRD02481,ASUS VivoBook Laptop,Laptops,HP,88175.43,Y
+PRD02482,Philips Air Fryer,Home Appliances,LG,66287.49,Y
+PRD02483,OnePlus iPhone,Mobiles & Accessories,Realme,73305.03,Y
+PRD02484,Puma Yoga Mat,Sports & Fitness,Boldfit,53769.72,Y
+PRD02485,Rupa Wings of Fire,Books,HarperCollins,85386.52,Y
+PRD02486,Boldfit Badminton Racket,Sports & Fitness,Decathlon,78575.51,Y
+PRD02487,ASUS Pavilion Laptop,Laptops,Apple,67923.59,Y
+PRD02488,Dove Basmati Rice 5kg,Grocery,Aashirvaad,14761.57,Y
+PRD02489,Nivea Face Moisturizer,Beauty & Personal Care,Mamaearth,20212.25,Y
+PRD02490,Yonex Football,Sports & Fitness,Nike,43729.71,Y
+PRD02491,HP MacBook Air,Laptops,HP,92004.51,Y
+PRD02492,Adidas Running Shoes,Fashion,Biba,92522.6,N
+PRD02493,Himalaya Hair Oil,Beauty & Personal Care,Maybelline,46400.95,Y
+PRD02494,Samsung iPhone,Mobiles & Accessories,Apple,85280.11,Y
+PRD02495,Dove Toor Dal 1kg,Grocery,Tata Sampann,72388.72,Y
+PRD02496,Nike Women's Kurta,Fashion,Adidas,91229.13,Y
+PRD02497,Apple IdeaPad Laptop,Laptops,HP,34308.92,Y
+PRD02498,Puma Football,Sports & Fitness,Yonex,81174.9,Y
+PRD02499,Xiaomi Galaxy Smartphone,Mobiles & Accessories,Xiaomi,7589.89,Y
+PRD02500,Philips Mixer Grinder,Home Appliances,Prestige,46520.47,Y

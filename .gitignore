@@ -1,0 +1,23 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS files
+.DS_Store
+
+# Generated Spark output
+output/
+rejected/
+
+# Log files
+*.log
+
+# Spark-generated metadata
+*.crc
+_SUCCESS
+._*
