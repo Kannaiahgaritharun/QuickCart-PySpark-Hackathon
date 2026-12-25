@@ -1,0 +1,6 @@
+metric,record_count
+Total Payment Records,92000
+Orders Without Payments,8002
+Unmatched Payment Records,3
+Orders With Multiple Payments,1
+Duplicate Payment IDs,0

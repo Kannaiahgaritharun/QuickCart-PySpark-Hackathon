@@ -1,0 +1,36 @@
+category,channel,total_orders,total_revenue
+Fashion,Mobile App,6463,5.4663106152E8
+Books,Mobile App,6098,5.1639421718E8
+Mobiles & Accessories,Mobile App,6122,5.0965985973E8
+Home Appliances,Mobile App,6012,5.0313998247E8
+Laptops,Mobile App,5939,4.9880872552E8
+Sports & Fitness,Mobile App,6009,4.9829820559E8
+Beauty & Personal Care,Mobile App,5879,4.851697959E8
+Grocery,Mobile App,5411,4.4980139194E8
+Fashion,Website,3639,3.0715443084E8
+Sports & Fitness,Website,3621,3.01159288E8
+Books,Website,3537,2.9529268976E8
+Mobiles & Accessories,Website,3537,2.9379982294E8
+Beauty & Personal Care,Website,3499,2.9321744581E8
+Home Appliances,Website,3537,2.9108465686E8
+Laptops,Website,3392,2.8592893693E8
+Grocery,Website,3107,2.6392225811E8
+Fashion,Marketplace,2490,2.1027450132E8
+Sports & Fitness,Marketplace,2374,1.9599540812E8
+Mobiles & Accessories,Marketplace,2355,1.9210074972E8
+Books,Marketplace,2191,1.8572920426E8
+Beauty & Personal Care,Marketplace,2237,1.8491371584E8
+Home Appliances,Marketplace,2245,1.8245144054E8
+Laptops,Marketplace,2157,1.8008265819E8
+Grocery,Marketplace,2105,1.7910317628E8
+Sports & Fitness,Store,798,6.944420167E7
+Fashion,Store,814,6.851975115E7
+Beauty & Personal Care,Store,805,6.570698542E7
+Home Appliances,Store,757,6.417303428E7
+Mobiles & Accessories,Store,731,6.161535155E7
+Laptops,Store,731,5.967143184E7
+Books,Store,722,5.862823529E7
+Grocery,Store,666,5.213113119E7
+,Website,2,158425.23
+,Mobile App,2,47830.44
+,Marketplace,1,8573.7

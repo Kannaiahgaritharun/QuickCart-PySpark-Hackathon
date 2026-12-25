@@ -1,0 +1,5 @@
+validation_check,status
+Source = Accepted + Rejected,PASSED
+Accepted = Integrated Output,PASSED
+Integrated Output = Saved Parquet,PASSED
+Revenue Before = Revenue After,PASSED

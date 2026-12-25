@@ -1,0 +1,9 @@
+metric,record_count
+Source Order Records,100000
+Accepted Order Records,99971
+Rejected Order Records,29
+Integrated Output Records,99971
+Saved Parquet Records,99971
+Cleaning Count Difference,0
+Integration Count Difference,0
+Storage Count Difference,0

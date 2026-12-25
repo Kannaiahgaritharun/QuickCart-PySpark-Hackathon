@@ -1,0 +1,2 @@
+delivery_id,order_id,dispatch_date,delivery_date,delivery_status,courier_partner,parsed_dispatch_date,parsed_delivery_date,delivery_duration_days
+DLV00000008,QC00097229,bad-date,2026-09-20,DELIVERED,Blue Dart,,2026-09-20,

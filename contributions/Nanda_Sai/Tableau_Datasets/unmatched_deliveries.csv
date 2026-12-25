@@ -1,0 +1,4 @@
+order_id,delivery_id,dispatch_date,delivery_date,delivery_status,courier_partner
+QC88888888,DLV00000013,2026-03-04,2026-03-06,IN_TRANSIT,Ecom Express
+QC00018001,DLV00010292,2026-04-11,2026-04-17,DELIVERED,Delhivery
+QC00025002,DLV00031524,2026-07-23,2026-07-29,DELIVERED,Blue Dart
