@@ -1,0 +1,5 @@
+metric,value
+Source Records,100000.0
+Accepted Records,99971.0
+Rejected Records,29.0
+Data Quality Percentage,99.97

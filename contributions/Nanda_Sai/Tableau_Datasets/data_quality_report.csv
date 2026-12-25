@@ -1,0 +1,9 @@
+rejection_reason,rejected_count
+Missing Customer ID,9
+Invalid Quantity,4
+Invalid Product Reference,4
+Invalid Unit Price,3
+Invalid Discount,3
+Invalid or Missing Order Date,3
+Duplicate Order-Line Key,2
+Missing Order ID,1

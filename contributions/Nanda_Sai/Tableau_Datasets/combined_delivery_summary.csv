@@ -1,0 +1,6 @@
+delivery_status,delivery_count,average_delivery_days,valid_duration_count
+DELIVERED,70346,3.99,70345
+IN_TRANSIT,9775,4.03,9774
+RETURNED,4489,3.97,4489
+CANCELLED,3389,3.99,3389
+,1,2.0,1

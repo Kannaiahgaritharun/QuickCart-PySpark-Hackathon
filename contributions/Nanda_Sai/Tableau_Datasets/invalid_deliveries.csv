@@ -1,0 +1,2 @@
+delivery_id,order_id,dispatch_date,delivery_date,delivery_status,courier_partner,parsed_dispatch_date,parsed_delivery_date,delivery_duration_days
+DLV00000003,QC00014208,2026-06-23,2025-01-01,IN_TRANSIT,India Post,2026-06-23,2025-01-01,-538

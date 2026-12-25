@@ -1,0 +1,7 @@
+metric,record_count
+Total Delivery Records,88000
+Valid Delivery Durations,87998
+Invalid Delivery Dates,1
+Malformed Delivery Dates,1
+Orders Without Deliveries,12001
+Unmatched Delivery Records,3

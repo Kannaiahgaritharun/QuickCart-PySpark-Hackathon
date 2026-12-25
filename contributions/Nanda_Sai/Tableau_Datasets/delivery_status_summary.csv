@@ -1,0 +1,6 @@
+delivery_status,total_delivery_records,total_orders
+DELIVERED,70346,70346
+IN_TRANSIT,9775,9775
+RETURNED,4489,4489
+CANCELLED,3389,3389
+,1,1

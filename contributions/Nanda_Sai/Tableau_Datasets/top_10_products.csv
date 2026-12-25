@@ -1,0 +1,81 @@
+category,product_id,product_name,total_orders,total_quantity,total_net_sales,product_rank
+Beauty & Personal Care,PRD02269,Mamaearth Body Lotion,47,125.0,5063366.66,1
+Beauty & Personal Care,PRD01084,Lakme Hair Oil,54,148.0,5043118.19,2
+Beauty & Personal Care,PRD00959,Nivea Hair Oil,55,143.0,4953162.73,3
+Beauty & Personal Care,PRD01408,Himalaya Face Wash,43,124.0,4921447.54,4
+Beauty & Personal Care,PRD01050,Mamaearth Face Moisturizer,49,131.0,4792776.78,5
+Beauty & Personal Care,PRD02197,Maybelline Hair Oil,56,138.0,4788481.02,6
+Beauty & Personal Care,PRD01728,Mamaearth Face Wash,45,113.0,4772123.97,7
+Beauty & Personal Care,PRD02111,Maybelline Shampoo 650ml,49,128.0,4683527.96,8
+Beauty & Personal Care,PRD00215,Nivea Body Lotion,52,139.0,4642545.04,9
+Beauty & Personal Care,PRD02228,Nivea Sunscreen SPF 50,43,119.0,4603799.9,10
+Books,PRD00765,Oxford Atomic Habits,58,146.0,5220889.69,1
+Books,PRD00226,Penguin The Alchemist,57,132.0,5079137.49,2
+Books,PRD00778,Rupa Atomic Habits,49,130.0,4900476.65,3
+Books,PRD00060,Penguin The Psychology of Money,51,132.0,4890562.09,4
+Books,PRD02485,Rupa Wings of Fire,50,125.0,4844192.34,5
+Books,PRD00885,HarperCollins The Psychology of Money,53,130.0,4807031.65,6
+Books,PRD00680,Rupa Python Programming,51,128.0,4806296.67,7
+Books,PRD00349,Penguin  ikigai,41,119.0,4806140.47,8
+Books,PRD01374,Scholastic The Psychology of Money,50,132.0,4781540.3,9
+Books,PRD02212,Scholastic Python Programming,49,137.0,4776096.17,10
+Fashion,PRD00117,Biba Backpack,67,175.0,5515795.97,1
+Fashion,PRD00284,Levi's Running Shoes,51,141.0,5337796.44,2
+Fashion,PRD00665,Levi's Cotton T-Shirt,56,152.0,5019321.75,3
+Fashion,PRD02248,Levi's Cotton T-Shirt,53,141.0,5007528.47,4
+Fashion,PRD01852,Nike Women's Kurta,51,132.0,5000834.11,5
+Fashion,PRD02239,Puma Backpack,55,138.0,4932839.4,6
+Fashion,PRD01464,Adidas Denim Jeans,43,126.0,4816783.68,7
+Fashion,PRD02463,Biba Running Shoes,52,128.0,4761032.03,8
+Fashion,PRD01974,Biba Casual Shirt,42,117.0,4758956.25,9
+Fashion,PRD01900,Adidas Backpack,61,137.0,4696304.1,10
+Grocery,PRD01508,Tata Sampann Organic Honey 500g,58,158.0,5617883.45,1
+Grocery,PRD01396,Amul Toor Dal 1kg,51,134.0,5331126.61,2
+Grocery,PRD00077,Tata Sampann Toor Dal 1kg,45,116.0,4982511.25,3
+Grocery,PRD01701,Amul Sunflower Oil 1L,46,116.0,4872487.11,4
+Grocery,PRD00338,Tata Sampann Toor Dal 1kg,51,135.0,4861698.73,5
+Grocery,PRD00348,Fortune Almonds 500g,49,126.0,4823406.6,6
+Grocery,PRD01764,Aashirvaad Toor Dal 1kg,52,136.0,4803034.83,7
+Grocery,PRD01487,Aashirvaad Toor Dal 1kg,47,118.0,4789091.87,8
+Grocery,PRD00256,Dove Toor Dal 1kg,50,131.0,4778088.28,9
+Grocery,PRD00951,Dove Sunflower Oil 1L,48,129.0,4751693.73,10
+Home Appliances,PRD01008,Whirlpool Front Load Washing Machine,52,138.0,5306399.32,1
+Home Appliances,PRD01839,Prestige Refrigerator,58,138.0,5105332.27,2
+Home Appliances,PRD01432,Philips Steam Iron,44,122.0,4946798.66,3
+Home Appliances,PRD01501,Whirlpool Front Load Washing Machine,52,138.0,4933552.67,4
+Home Appliances,PRD01471,LG Air Fryer,54,130.0,4886985.02,5
+Home Appliances,PRD02066,Prestige Steam Iron,52,142.0,4884254.47,6
+Home Appliances,PRD01968,Samsung LED Television,52,126.0,4791965.03,7
+Home Appliances,PRD00357,Philips LED Television,50,127.0,4774010.94,8
+Home Appliances,PRD00206,Whirlpool Mixer Grinder,46,128.0,4701106.43,9
+Home Appliances,PRD01785,Whirlpool Air Fryer,52,137.0,4676916.27,10
+Laptops,PRD01775,Dell Pavilion Laptop,58,149.0,5383903.53,1
+Laptops,PRD02053,Lenovo MacBook Air,52,139.0,5288610.05,2
+Laptops,PRD01479,Apple MacBook Air,50,140.0,5233645.72,3
+Laptops,PRD02043,Dell Pavilion Laptop,44,128.0,5136255.47,4
+Laptops,PRD02165,Apple Inspiron Laptop,49,122.0,4965071.57,5
+Laptops,PRD00629,ASUS VivoBook Laptop,49,129.0,4955215.57,6
+Laptops,PRD00768,Apple Pavilion Laptop,46,122.0,4685003.92,7
+Laptops,PRD00133,Lenovo Pavilion Laptop,44,113.0,4680011.26,8
+Laptops,PRD01465,ASUS Pavilion Laptop,52,131.0,4614802.69,9
+Laptops,PRD01370,Dell IdeaPad Laptop,44,118.0,4611664.77,10
+Mobiles & Accessories,PRD02118,Apple Redmi Smartphone,48,134.0,5218181.07,1
+Mobiles & Accessories,PRD01640,Realme Galaxy Smartphone,60,155.0,5217752.1,2
+Mobiles & Accessories,PRD00369,Samsung iPhone,52,141.0,5045174.0,3
+Mobiles & Accessories,PRD01769,Apple Protective Phone Case,45,126.0,4798237.68,4
+Mobiles & Accessories,PRD00388,Samsung iPhone,63,157.0,4747667.22,5
+Mobiles & Accessories,PRD02318,Apple Galaxy Smartphone,49,140.0,4703418.52,6
+Mobiles & Accessories,PRD00535,Apple Fast Charger,44,114.0,4597883.47,7
+Mobiles & Accessories,PRD01157,OnePlus Bluetooth Earbuds,47,125.0,4540290.52,8
+Mobiles & Accessories,PRD01108,Xiaomi Galaxy Smartphone,41,107.0,4521838.73,9
+Mobiles & Accessories,PRD00259,Apple Fast Charger,44,115.0,4498335.38,10
+Sports & Fitness,PRD02112,Nike Yoga Mat,66,158.0,5600893.07,1
+Sports & Fitness,PRD01685,Boldfit Yoga Mat,54,141.0,4910998.62,2
+Sports & Fitness,PRD01780,Yonex Football,50,130.0,4875384.12,3
+Sports & Fitness,PRD02083,Nike Yoga Mat,47,126.0,4775207.76,4
+Sports & Fitness,PRD02130,Yonex Yoga Mat,49,128.0,4773189.27,5
+Sports & Fitness,PRD00246,Nike Badminton Racket,44,115.0,4720129.97,6
+Sports & Fitness,PRD02393,Puma Football,44,120.0,4697618.69,7
+Sports & Fitness,PRD01313,Puma Yoga Mat,50,131.0,4680168.97,8
+Sports & Fitness,PRD02420,Decathlon Fitness Band,44,123.0,4657857.79,9
+Sports & Fitness,PRD01261,Yonex Yoga Mat,50,126.0,4605260.21,10
